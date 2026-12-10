@@ -1,0 +1,12 @@
+{
+  "native/stripe-plans.json": "a05985de8d0788518343ccc3b88cb368d030644cdb790a7750080eb190d0a785",
+  "stage2.exe": "c6d850dc59d3806138063311e23713e4b407285354486068d0264c3749a5b47b",
+  "native/bmg.zebin": "dd42d4efdf95d18148ec9cd2b312efde50c17d155a56aec9e8cfd8885db15b0a",
+  "native/receipt.json": "515fa8db91be12a7acf7d280c4225c01f314c7c241586fb393ae857cb5f2514a",
+  "graph.json": "fb1427ad1611bcbf444a0f91fb2aa3e6d346026c6474557f158a070fa0b379c7",
+  "route-plan.tsv": "0b5653e2aa3bc3c205badd6663d30dbdfb0f71eea42ce1ee26dc71c0a2ee9a60",
+  "matrices.tsv": "2a89f02340f3ec7e1f3bd8f0862da89b4f2e3db32fc3ef99569cccf5b460ac31",
+  "pool.tsv": "7b3abf839a04288e2cecbd6bef60dd5d705f4ce1a67e31d944c37d4fd2329eb7",
+  "capture-plan.tsv": "77ff09d10b5d953e9c7895d4db8e1cb6ad8d272dfa3afea5288e7d8240cc196a",
+  "boundary-schema.json": "ac12761faba3496729ee29241cc5674b39cc3c5010ee74f4cc915f17aed74077"
+}

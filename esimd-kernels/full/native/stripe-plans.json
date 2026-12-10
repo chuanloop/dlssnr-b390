@@ -1,0 +1,62 @@
+{
+  "960x540": {
+    "extent": [
+      960,
+      540
+    ],
+    "k": 2,
+    "unstriped_launches": 217,
+    "striped_launches": 225,
+    "plan_dir": "E:\\NR-Workspaces-20261015\\vulkan\\cache\\EXP-L0-ESIMD-STAGE2-20261126-GPU\\round7-acceptance\\geometry\\960x540",
+    "sha256": {
+      "route-plan.tsv": "0b54d8042d585fb1997371fea4204a8a9507c7e7b8401e1699009cfab6bd0902",
+      "pool.tsv": "d6039ef9261e927c9e5e1cf870b842b508265d3be09ea7be9ec4561da694cfc5",
+      "matrices.tsv": "2a89f02340f3ec7e1f3bd8f0862da89b4f2e3db32fc3ef99569cccf5b460ac31"
+    }
+  },
+  "1280x720": {
+    "extent": [
+      1280,
+      720
+    ],
+    "k": 3,
+    "unstriped_launches": 217,
+    "striped_launches": 233,
+    "plan_dir": "E:\\NR-Workspaces-20261015\\vulkan\\work\\EXP-L0-ESIMD-STAGE2-20261126",
+    "sha256": {
+      "route-plan.tsv": "0b5653e2aa3bc3c205badd6663d30dbdfb0f71eea42ce1ee26dc71c0a2ee9a60",
+      "pool.tsv": "7b3abf839a04288e2cecbd6bef60dd5d705f4ce1a67e31d944c37d4fd2329eb7",
+      "matrices.tsv": "2a89f02340f3ec7e1f3bd8f0862da89b4f2e3db32fc3ef99569cccf5b460ac31"
+    }
+  },
+  "1920x1080": {
+    "extent": [
+      1920,
+      1080
+    ],
+    "k": 6,
+    "unstriped_launches": 217,
+    "striped_launches": 257,
+    "plan_dir": "E:\\NR-Workspaces-20261015\\vulkan\\cache\\EXP-L0-ESIMD-STAGE2-20261126-GPU\\round7-acceptance\\geometry\\1920x1080",
+    "sha256": {
+      "route-plan.tsv": "03337c61eedae90ddcedf2cae09ee9113d91486d1ee09eeb8d591eda52df6474",
+      "pool.tsv": "d78493cd51f0e7f9c599efd94afa70e7e816db49b5c845b15d065dac407a10ed",
+      "matrices.tsv": "2a89f02340f3ec7e1f3bd8f0862da89b4f2e3db32fc3ef99569cccf5b460ac31"
+    }
+  },
+  "2560x1440": {
+    "extent": [
+      2560,
+      1440
+    ],
+    "k": 11,
+    "unstriped_launches": 217,
+    "striped_launches": 297,
+    "plan_dir": "E:\\NR-Workspaces-20261015\\vulkan\\cache\\EXP-L0-ESIMD-STAGE2-20261126-GPU\\round7-acceptance\\geometry\\2560x1440",
+    "sha256": {
+      "route-plan.tsv": "aab479ac6edc165b180717ba1e9dbdcb219410bb8c143a5f3f86ba6fdc2bd36d",
+      "pool.tsv": "5382a0e8a28927591d27d315a718681a592470301ebb9238057e16dd759bffd9",
+      "matrices.tsv": "2a89f02340f3ec7e1f3bd8f0862da89b4f2e3db32fc3ef99569cccf5b460ac31"
+    }
+  }
+}

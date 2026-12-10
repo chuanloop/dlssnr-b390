@@ -1,0 +1,84 @@
+# u8_rd4=8 fp16_rd8=0 vector_shl7=64 weight_pf_l3=4 weight_pf_ca_ca=4 uncached_reads=0 l3_uncached=0
+6e125303e922ce96684275d6f66a9670535d591d72d146e93f8ec09b4f6bca6d  native/.text._ZTS11DeepVitHead.asm
+# u8_rd4=2 fp16_rd8=0 vector_shl7=16 weight_pf_l3=0 weight_pf_ca_ca=0 uncached_reads=0 l3_uncached=0
+8a5533e1d27d4635ffe492ffde8af800b2221070a0f4544279e86ecf4783c424  native/.text._ZTS12DeepVitBlend.asm
+# u8_rd4=16 fp16_rd8=0 vector_shl7=128 weight_pf_l3=8 weight_pf_ca_ca=8 uncached_reads=0 l3_uncached=0
+01c8b0c931b2bcda36e60979e05af2aeb3266ffcf9dea43c1413fcfb4b1f4a4e  native/.text._ZTS13DeepSplitDown.asm
+# u8_rd4=0 fp16_rd8=6 vector_shl7=0 weight_pf_l3=4 weight_pf_ca_ca=4 uncached_reads=0 l3_uncached=0
+ce2d1714806021f787326dcd9247033c2d554b1d7ac632bd8fb4cb5d9c7a0a79  native/.text._ZTS14DeepSplitShift.asm
+# u8_rd4=0 fp16_rd8=6 vector_shl7=0 weight_pf_l3=4 weight_pf_ca_ca=4 uncached_reads=0 l3_uncached=0
+b42d3d774673a520812d8ce34f2c50c71fdd7b618f9c74e48a278b3c4b90dc26  native/.text._ZTS16DeepSplitUnshift.asm
+# u8_rd4=8 fp16_rd8=0 vector_shl7=64 weight_pf_l3=4 weight_pf_ca_ca=4 uncached_reads=0 l3_uncached=0
+93865c6a7ea2b48ef2b005c5b21489e87963421077950d5d8efd74dc5728c9fa  native/.text._ZTS5DenseILi0EE.asm
+# u8_rd4=8 fp16_rd8=0 vector_shl7=64 weight_pf_l3=4 weight_pf_ca_ca=4 uncached_reads=0 l3_uncached=0
+c08152ddba0615f26299412fcec6492235394b3702e7ee82cd036dbe62fc95f5  native/.text._ZTS5DenseILi3EE.asm
+# u8_rd4=8 fp16_rd8=0 vector_shl7=64 weight_pf_l3=4 weight_pf_ca_ca=4 uncached_reads=0 l3_uncached=0
+c08152ddba0615f26299412fcec6492235394b3702e7ee82cd036dbe62fc95f5  native/.text._ZTS5DenseILi4EE.asm
+# u8_rd4=16 fp16_rd8=0 vector_shl7=128 weight_pf_l3=8 weight_pf_ca_ca=8 uncached_reads=0 l3_uncached=0
+e689b9fe42d9dc077794702e318a8336454fef3f481bf6125fb1c277dddb2d13  native/.text._ZTS6VitQkvILb0EE.asm
+# u8_rd4=0 fp16_rd8=24 vector_shl7=0 weight_pf_l3=24 weight_pf_ca_ca=24 uncached_reads=0 l3_uncached=0
+2a6fa4055a7c190a7bce9b3f07ea96e9a75bf5b728e9ca33ce489c7c1094c65e  native/.text._ZTS7SplitL0ILi8EE.asm
+# u8_rd4=0 fp16_rd8=0 vector_shl7=0 weight_pf_l3=0 weight_pf_ca_ca=0 uncached_reads=0 l3_uncached=0
+9d49b8d14c417383c7a4b54e04ce7e7358ef9eb6570b205d2a03704af5a0e4da  native/.text._ZTS7VitAttnILi16EE.asm
+# u8_rd4=4 fp16_rd8=0 vector_shl7=32 weight_pf_l3=4 weight_pf_ca_ca=4 uncached_reads=0 l3_uncached=0
+71fa91d7b28a73d9b18594640ab56a9a69d101a2c21adc6c9b4a6c8dae5e0f4a  native/.text._ZTS8DenseN16ILi1ELi32EE.asm
+# u8_rd4=4 fp16_rd8=0 vector_shl7=32 weight_pf_l3=4 weight_pf_ca_ca=4 uncached_reads=0 l3_uncached=0
+e14455e477be74b5232dfa2aa836ba2b2064204a69e8df303575c19e5d1d33f4  native/.text._ZTS8DenseN16ILi2ELi32EE.asm
+# u8_rd4=0 fp16_rd8=19 vector_shl7=0 weight_pf_l3=13 weight_pf_ca_ca=13 uncached_reads=0 l3_uncached=0
+b420991d0342848a00aacd59182ade044a89e743d998c39a4d86041d8b8de73d  native/.text._ZTSN12spatial_deep10GroupedFfnILi128ELb0EEE.asm
+# u8_rd4=0 fp16_rd8=19 vector_shl7=0 weight_pf_l3=13 weight_pf_ca_ca=13 uncached_reads=0 l3_uncached=0
+dd784d7ea1b9db93984a7cadec55c23ca9430fdbe32037a2a008ebc5540b327e  native/.text._ZTSN12spatial_deep10GroupedFfnILi256ELb0EEE.asm
+# u8_rd4=0 fp16_rd8=19 vector_shl7=0 weight_pf_l3=13 weight_pf_ca_ca=13 uncached_reads=0 l3_uncached=0
+9c51299aab2ff893cdc16855e53474598c4b0689242a8634742988f46a3afbda  native/.text._ZTSN12spatial_deep10GroupedFfnILi64ELb0EEE.asm
+# u8_rd4=0 fp16_rd8=11 vector_shl7=0 weight_pf_l3=5 weight_pf_ca_ca=5 uncached_reads=0 l3_uncached=0
+14df6f7a539635560d0570d544a0f5818c119e9f0b22d743289de294e601aa58  native/.text._ZTSN12spatial_deep13GroupedMiddleILi128ELb1EEE.asm
+# u8_rd4=0 fp16_rd8=11 vector_shl7=0 weight_pf_l3=5 weight_pf_ca_ca=5 uncached_reads=0 l3_uncached=0
+eb574f0be3295c5ccf83eef2012aff891942dade5f37634fa122c15f6de1b731  native/.text._ZTSN12spatial_deep13GroupedMiddleILi256ELb0EEE.asm
+# u8_rd4=0 fp16_rd8=4 vector_shl7=0 weight_pf_l3=4 weight_pf_ca_ca=4 uncached_reads=0 l3_uncached=0
+841131403609c092dac95a6c91d38458ce843ec5c160a39f863938728b7d2885  native/.text._ZTSN12spatial_deep13HeadAttentionILi128ELb0ELb0EEE.asm
+# u8_rd4=0 fp16_rd8=4 vector_shl7=0 weight_pf_l3=4 weight_pf_ca_ca=4 uncached_reads=0 l3_uncached=0
+cbbed5cb281ed4c6eb2dd910f9050fd3c92862a160a08fb574337afba1fc3021  native/.text._ZTSN12spatial_deep13HeadAttentionILi256ELb0ELb0EEE.asm
+# u8_rd4=0 fp16_rd8=4 vector_shl7=0 weight_pf_l3=4 weight_pf_ca_ca=4 uncached_reads=0 l3_uncached=0
+25a750f5571f4b353efc3bab083006ef42e03d2aef9023eb6577e816dd1e4dc3  native/.text._ZTSN12spatial_deep13HeadAttentionILi64ELb0ELb0EEE.asm
+# u8_rd4=0 fp16_rd8=8 vector_shl7=0 weight_pf_l3=0 weight_pf_ca_ca=0 uncached_reads=0 l3_uncached=0
+08d9348b189e91d95d1bd82cafd199bad8ab7cf82376165e34e12495442c35fc  native/.text._ZTSN12spatial_deep14DownProjectionILi128EEE.asm
+# u8_rd4=0 fp16_rd8=1 vector_shl7=0 weight_pf_l3=0 weight_pf_ca_ca=0 uncached_reads=0 l3_uncached=0
+b89a8e75df052f2ca94b1e997f95ee596f77d50b35c2851329d3396da0dd565a  native/.text._ZTSN12spatial_deep14DownProjectionILi256EEE.asm
+# u8_rd4=0 fp16_rd8=2 vector_shl7=0 weight_pf_l3=0 weight_pf_ca_ca=0 uncached_reads=0 l3_uncached=0
+584ca9793efc2538e616aabb209449a8707e344c1246bffd4115b5692d01b499  native/.text._ZTSN12spatial_deep14DownProjectionILi32EEE.asm
+# u8_rd4=0 fp16_rd8=4 vector_shl7=0 weight_pf_l3=0 weight_pf_ca_ca=0 uncached_reads=0 l3_uncached=0
+75c271e59b4f10dc289496a2ab055ca8669c87be79f0b932c8a59c39a8b85c24  native/.text._ZTSN12spatial_deep14DownProjectionILi64EEE.asm
+# u8_rd4=0 fp16_rd8=4 vector_shl7=0 weight_pf_l3=4 weight_pf_ca_ca=4 uncached_reads=0 l3_uncached=0
+c735b770ad980300c5e616a5919d6c0d155ba59dbfb9b12f333a4886cb7f5eed  native/.text._ZTSN12spatial_deep6OutputILi128ELb0ELb0EEE.asm
+# u8_rd4=0 fp16_rd8=4 vector_shl7=0 weight_pf_l3=4 weight_pf_ca_ca=4 uncached_reads=0 l3_uncached=0
+6ecc14175c80bec8c18a26a69dbe20f5fea6c82f67850a3a83385dba92b05d96  native/.text._ZTSN12spatial_deep6OutputILi256ELb0ELb0EEE.asm
+# u8_rd4=0 fp16_rd8=4 vector_shl7=0 weight_pf_l3=4 weight_pf_ca_ca=4 uncached_reads=0 l3_uncached=0
+5bfa589a07eaa399da8ee832c5763d51e097a8da863efb91260a635b0ab3d9b8  native/.text._ZTSN12spatial_deep6OutputILi64ELb0ELb0EEE.asm
+# u8_rd4=0 fp16_rd8=1 vector_shl7=0 weight_pf_l3=0 weight_pf_ca_ca=0 uncached_reads=0 l3_uncached=0
+f0836f922b7c19a64330efa5c823a324ce0e27fd8959cfa8085345c4ffc29579  native/.text._ZTSN12spatial_deep7UpBlendILi128EEE.asm
+# u8_rd4=0 fp16_rd8=1 vector_shl7=0 weight_pf_l3=0 weight_pf_ca_ca=0 uncached_reads=0 l3_uncached=0
+b0034f732321b98f04e6f433efc8f8181c1019232b847c06d393e2f7a48c74b5  native/.text._ZTSN12spatial_deep7UpBlendILi256EEE.asm
+# u8_rd4=0 fp16_rd8=1 vector_shl7=0 weight_pf_l3=0 weight_pf_ca_ca=0 uncached_reads=0 l3_uncached=0
+b238a48b192267cede2533f93fbefa1caf182a216bad32605ba303c041826cec  native/.text._ZTSN12spatial_deep7UpBlendILi64EEE.asm
+# u8_rd4=0 fp16_rd8=4 vector_shl7=0 weight_pf_l3=4 weight_pf_ca_ca=4 uncached_reads=0 l3_uncached=0
+c228a7f2c4d09c9dcd54923b3488b34eae719ab74eee550c27a8a405f9c8e916  native/.text._ZTSN12spatial_deep8ContractILi128ELb0ELb1EEE.asm
+# u8_rd4=0 fp16_rd8=4 vector_shl7=0 weight_pf_l3=4 weight_pf_ca_ca=4 uncached_reads=0 l3_uncached=0
+4516a5ab157d13500f19bc470f232abc3bcb1adcc9647391667a94b0f2ff5c2f  native/.text._ZTSN12spatial_deep8ContractILi256ELb0ELb0EEE.asm
+# u8_rd4=0 fp16_rd8=0 vector_shl7=0 weight_pf_l3=0 weight_pf_ca_ca=0 uncached_reads=0 l3_uncached=0
+1f045e680e587eccfbe8021a8ff3bfaf554597b3cc1f83ed35a95b6dcefabcc9  native/.text._ZTSN12spatial_deep8PoolDownILi128EEE.asm
+# u8_rd4=0 fp16_rd8=0 vector_shl7=0 weight_pf_l3=0 weight_pf_ca_ca=0 uncached_reads=0 l3_uncached=0
+8f62e8f8bdc737080b3e33881ba54ebfd92582d573c56a32f0bc7524598b44de  native/.text._ZTSN12spatial_deep8PoolDownILi256EEE.asm
+# u8_rd4=0 fp16_rd8=0 vector_shl7=0 weight_pf_l3=0 weight_pf_ca_ca=0 uncached_reads=0 l3_uncached=0
+a77558a1e7d35e783b2a982a1ac5d804538e3137cb3fdbbce1f08dde61ccb685  native/.text._ZTSN12spatial_deep8PoolDownILi32EEE.asm
+# u8_rd4=0 fp16_rd8=0 vector_shl7=0 weight_pf_l3=0 weight_pf_ca_ca=0 uncached_reads=0 l3_uncached=0
+c0448b03c1ab85e110ac95cfa0418460379ed9718a319f7c52c94055c90f9ccb  native/.text._ZTSN12spatial_deep8PoolDownILi64EEE.asm
+# u8_rd4=0 fp16_rd8=24 vector_shl7=0 weight_pf_l3=0 weight_pf_ca_ca=0 uncached_reads=0 l3_uncached=0
+de49d0975b48a1836e970db2c1b18ee143dc28a37ca1fdcb9e5d2e07cda49937  native/.text._ZTSN5small12ResidentBodyILi32ELNS_6SourceE0ELNS_6OutputE0EEE.asm
+# u8_rd4=0 fp16_rd8=25 vector_shl7=0 weight_pf_l3=0 weight_pf_ca_ca=0 uncached_reads=0 l3_uncached=0
+f40e1ca82f3f46a2eb31f5bbf720e3f35ab5edf03e7d6c3fa06cdd466aa2117b  native/.text._ZTSN5small12ResidentBodyILi32ELNS_6SourceE1ELNS_6OutputE0EEE.asm
+# u8_rd4=0 fp16_rd8=26 vector_shl7=0 weight_pf_l3=0 weight_pf_ca_ca=0 uncached_reads=0 l3_uncached=0
+a1a5c4ab1c62fa598eb63ecb58a15c7014861e498cec0da09ca12c0594bda81e  native/.text._ZTSN5small12ResidentBodyILi32ELNS_6SourceE2ELNS_6OutputE0EEE.asm
+# u8_rd4=0 fp16_rd8=26 vector_shl7=0 weight_pf_l3=0 weight_pf_ca_ca=0 uncached_reads=0 l3_uncached=0
+c2818c61816760f05a6eb6a06159a8f9359c50615c0faa17fd9c5616dcb44e10  native/.text._ZTSN5small12ResidentBodyILi32ELNS_6SourceE3ELNS_6OutputE2EEE.asm
+# u8_rd4=0 fp16_rd8=48 vector_shl7=0 weight_pf_l3=0 weight_pf_ca_ca=0 uncached_reads=0 l3_uncached=0
+897fbcb65f35768d1ead4336608c3dde4fc39ac64f79f9411e436d58c6c15ef9  native/.text._ZTSN5small12ResidentBodyILi64ELNS_6SourceE0ELNS_6OutputE0EEE.asm

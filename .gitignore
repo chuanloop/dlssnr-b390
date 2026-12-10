@@ -1,47 +1,65 @@
-local/
+# Build outputs & intermediates
+build/
+out/
+obj/
+x64/
+Win32/
+Debug/
+Release/
+*.obj
+*.pdb
+*.ipdb
+*.iobj
+*.pch
+*.ilk
+*.tlog
+*.idb
+*.lastbuildstate
+*.lib
+*.exp
+
+# Compiled binaries, shaders, and AOT kernels (source-only repository)
+*.dll
+*.exe
+*.asi
+*.spv
+*.zebin
+*.delta
+*.cubin
+*.addon
+*.addon32
+*.addon64
+
+# Model weights, tensors, and runtime assets (strictly never committed)
 assets/
 models/
 weights/
-build/
+local/
+deps/
 *.bin
-*.spv
-*.dll
-*.asi
-*.exe
-*.cubin
-__pycache__/
-*.pyc
-*.log
-
-.venv/
-.env
-*.zip
-*.7z
+*.safetensors
 *.npz
 *.npy
-*.safetensors
+*.onnx
 *.pt
-# Separate legacy Python runtime, not used by this Vulkan build
-source/bridge/game/
-source/bridge/tests/*.py
-# Stale duplicate; the matched shader is source/bridge/nr_hdr_proxy.hlsl
-source/bridge/shaders/nr_hdr_proxy.hlsl
 
-# NVIDIA 官方 DLSS-NR 运行库（约 263MB，版权文件，严禁上传 GitHub）
-# 各包和游戏目录都要带它，但只能本地复制，不进仓库
+# NVIDIA copyrighted runtime (strictly prohibited)
 nvngx_dlssnr.dll
 nvngx*.dll
 
-# 由 NVIDIA 运行时派生的着色器与权重：一律不入库
-game-files/dlssnr-b390/assets/
-game-files/dlssnr-b390/nr_tune_read.txt
-**/assets/spv/*.spv
-**/assets/cold/*.bin
-
-# 打包与实验残留
+# Archives, logs, dumps, and temporary files
+*.zip
+*.7z
+*.tar.gz
+*.log
+*.dmp
 *.bak
 *.bak-*
-*.pad.txt
-**/_backup/
-*.dmp
+_backup/
+.vs/
+.venv/
+.env
+__pycache__/
+*.pyc
 nr_tune_read.txt
+status.json

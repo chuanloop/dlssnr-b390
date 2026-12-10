@@ -1,0 +1,3410 @@
+PORT_NETWORK_1 152 495 225 1
+BUFFER "swin_1_weights" 33296 "../assets/cold/6d9e9c3ab473381568b14b7f7754b83c8de39135363d5dc784fe7347e88ccec1__swin_1_weights.fp16.bin"
+BUFFER "swin_1_aux" 16400 "../assets/cold/b38beba0acd3a9b9a615481fc7898f28fbe36acaf682691e01e8e6a53b88194d__c32_aux.bin"
+BUFFER "block0_out" 16515072 "-"
+BUFFER "block1_out" 16515072 "-"
+BUFFER "swin_1_debug" 50176 "-"
+BUFFER "swin_2_weights" 33296 "../assets/cold/f65c6517f2ac3a819dde69b6f17f02d6a10d941952fe359c37bf5101196af16c__swin_2_weights.fp16.bin"
+BUFFER "swin_2_aux" 16400 "../assets/cold/6a94779dcd36f96254a99e2c78b91c5c584d68c54e6a4f353aaa1b47be9f63de__c32_aux.bin"
+BUFFER "block2_out" 16515072 "-"
+BUFFER "swin_2_debug" 50176 "-"
+BUFFER "swin_3_weights" 33296 "../assets/cold/6d4031fb05465c01d75b76648646bd19c94597c06616d208170bf9a752474289__swin_3_weights.fp16.bin"
+BUFFER "swin_3_aux" 16400 "../assets/cold/39a293cb46b118bafb152b8ed2cf8b14f93811399217af7cc7955f025de06a65__c32_aux.bin"
+BUFFER "block3_out" 16515072 "-"
+BUFFER "swin_3_debug" 50176 "-"
+BUFFER "swin_4_weights" 33296 "../assets/cold/fda354f1ed999d88948e18fb83e0fe44a674a3f17705a26d4f52fe6770c4402a__swin_4_weights.fp16.bin"
+BUFFER "swin_4_aux" 16400 "../assets/cold/07a25ad5b5831ccd0be70048bea50856095848363102d481282de95d402807d4__c32_aux.bin"
+BUFFER "skip4" 16515072 "-"
+BUFFER "swin_4_debug" 50176 "-"
+BUFFER "swin_5_weights" 107024 "../assets/cold/dad1d7b5428c25e9d38f5951c116cd560de71ad0304690c5c3c712fc9f9c9ef9__swin_5_weights.fp16.bin"
+BUFFER "swin_5_aux" 32784 "../assets/cold/d04bbd6399088d9f0cbea6d450df77af613aa5481ec5cdb791e53b7b936bfaf6__c64_aux.bin"
+BUFFER "block4_out" 8257536 "-"
+BUFFER "block5_out" 8257536 "-"
+BUFFER "swin_5_debug" 229376 "-"
+BUFFER "swin_5_M" 8257536 "-"
+BUFFER "swin_5_Y" 8257536 "-"
+BUFFER "swin_6_weights" 107024 "../assets/cold/f48e687bafd7dd4be82dc82237a7a90c2ecf539b2d5b217192e5d4b8397ad856__swin_6_weights.fp16.bin"
+BUFFER "swin_6_aux" 32784 "../assets/cold/67a0b60990809bb4bedde435a6fe82e9f24d89416ce87d9b26db63b75b0b23fa__c64_aux.bin"
+BUFFER "block6_out" 8257536 "-"
+BUFFER "swin_6_debug" 229376 "-"
+BUFFER "swin_6_M" 8806400 "-"
+BUFFER "swin_6_Y" 8806400 "-"
+BUFFER "swin_7_weights" 107024 "../assets/cold/048cdacede26823e0c70366f8813d26067de431f148197af6416c686dc1aef8c__swin_7_weights.fp16.bin"
+BUFFER "swin_7_aux" 32784 "../assets/cold/0ed9275dcc035be1056d5ec21dc72985ebb7ce0b699b3391c80d708fc473f52f__c64_aux.bin"
+BUFFER "block7_out" 8257536 "-"
+BUFFER "swin_7_debug" 229376 "-"
+BUFFER "swin_7_M" 8454144 "-"
+BUFFER "swin_7_Y" 8454144 "-"
+BUFFER "swin_8_weights" 107024 "../assets/cold/1a10cb2678e6be3f0b451d44d31d4c08e8a359d6d6310d89e0c56a6212bd15be__swin_8_weights.fp16.bin"
+BUFFER "swin_8_aux" 32784 "../assets/cold/cc775611b351769238ae8e6547204376ec185657a5de8f1a9f48b8ec27c46428__c64_aux.bin"
+BUFFER "skip8" 8257536 "-"
+BUFFER "swin_8_debug" 229376 "-"
+BUFFER "swin_8_M" 8601600 "-"
+BUFFER "swin_8_Y" 8601600 "-"
+BUFFER "swin_8_T" 8601600 "-"
+BUFFER "swin_9_weights" 361488 "../assets/cold/01b9948f768d97e28e3730d1e4621d11d3ef3497f0ce5ba761f904975d60ece9__swin_9_weights.fp16.bin"
+BUFFER "swin_9_aux" 65552 "../assets/cold/58a182bf8f4ee789f4095852e8c64c1efc772d2b6460ca493e2a40f7551c57b5__c128_aux.bin"
+BUFFER "block8_out" 4128768 "-"
+BUFFER "block9_out" 4128768 "-"
+BUFFER "swin_9_debug" 458752 "-"
+BUFFER "swin_9_M" 4128768 "-"
+BUFFER "swin_9_Y" 4128768 "-"
+BUFFER "swin_9_T" 4128768 "-"
+BUFFER "swin_10_weights" 361488 "../assets/cold/cc3fc7d41502fa665ee31ab09f0cd2bf6fa63d5139f9286b5d6391a588e22e11__swin_10_weights.fp16.bin"
+BUFFER "swin_10_aux" 65552 "../assets/cold/b517440329223e2eb7357240d9dceff89fa72418edfd417843db56a069c42508__c128_aux.bin"
+BUFFER "block10_out" 4128768 "-"
+BUFFER "swin_10_debug" 458752 "-"
+BUFFER "swin_10_M" 4685824 "-"
+BUFFER "swin_10_Y" 4685824 "-"
+BUFFER "swin_10_T" 4685824 "-"
+BUFFER "swin_11_weights" 361488 "../assets/cold/d9434112580b50db645936e1609064fb186bc6d4959ca0e1877e1639454425c9__swin_11_weights.fp16.bin"
+BUFFER "swin_11_aux" 65552 "../assets/cold/a889907e520d2d7e67f257e78aecc98ef828de37e8b6f9bc94b852d1c80331c2__c128_aux.bin"
+BUFFER "block11_out" 4128768 "-"
+BUFFER "swin_11_debug" 458752 "-"
+BUFFER "swin_11_M" 4325376 "-"
+BUFFER "swin_11_Y" 4325376 "-"
+BUFFER "swin_11_T" 4325376 "-"
+BUFFER "swin_12_weights" 361488 "../assets/cold/5e45198f95dda0c416dce0398417ebb4ab003fc8203aee34eb1837c5023cf9f8__swin_12_weights.fp16.bin"
+BUFFER "swin_12_aux" 65552 "../assets/cold/889b1aedcc7ccef03bf004967ea1d44007c67571a07dd14fdd71936e61e23ab8__c128_aux.bin"
+BUFFER "block12_out" 4128768 "-"
+BUFFER "swin_12_debug" 458752 "-"
+BUFFER "swin_12_M" 4472832 "-"
+BUFFER "swin_12_Y" 4472832 "-"
+BUFFER "swin_12_T" 4472832 "-"
+BUFFER "swin_13_weights" 361488 "../assets/cold/17dedf60fe40e9610e408de801ea3d21cee675f57296fe125fd404780041baff__swin_13_weights.fp16.bin"
+BUFFER "swin_13_aux" 65552 "../assets/cold/9bfcaf686426369958d6c94f6debf9ecc2501f17e9cdb919a48bdb7686da7e01__c128_aux.bin"
+BUFFER "block13_out" 4128768 "-"
+BUFFER "swin_13_debug" 458752 "-"
+BUFFER "swin_13_M" 4128768 "-"
+BUFFER "swin_13_Y" 4128768 "-"
+BUFFER "swin_13_T" 4128768 "-"
+BUFFER "swin_14_weights" 361232 "../assets/cold/e8923e377adcf134751ba66e2e334b0821c719f64c541d71e6be31343e495be4__swin_14_weights.fp16.bin"
+BUFFER "swin_14_aux" 65552 "../assets/cold/31e07a9a4b619b97765110b9da8365556c5ba7fb5084509e7ca466e74320c4db__c128_aux.bin"
+BUFFER "skip14" 4128768 "-"
+BUFFER "swin_14_debug" 458752 "-"
+BUFFER "swin_14_M" 4685824 "-"
+BUFFER "swin_14_Y" 4685824 "-"
+BUFFER "swin_14_T" 4685824 "-"
+BUFFER "swin_15_weights" 1312288 "../assets/cold/df8100f65b1ee727b1a308ef873d24e0e29c14631d3b5b9d5a889ac68d0c334c__swin_15_weights.fp16.bin"
+BUFFER "swin_15_aux" 131104 "../assets/cold/84e44a399e8a886e9cfe39ff87e3726ee6cfeccc4ecf264ab249b35f9bc693ca__c256_aux.bin"
+BUFFER "block14_out" 2162688 "-"
+BUFFER "block15_out" 2162688 "-"
+BUFFER "swin_15_debug" 917504 "-"
+BUFFER "swin_15_M" 2162688 "-"
+BUFFER "swin_15_Y" 2162688 "-"
+BUFFER "swin_15_T" 2162688 "-"
+BUFFER "swin_16_weights" 1312288 "../assets/cold/8a3a74a090a929f209147e656b5a70ce2c2a1a8dde9b51e8e4e41dacfc1c1186__swin_16_weights.fp16.bin"
+BUFFER "swin_16_aux" 131104 "../assets/cold/c265ec657a960716a960c52a0e7a091ed83c6b8f7695fda49c82dd79f851e8ea__c256_aux.bin"
+BUFFER "block16_out" 2162688 "-"
+BUFFER "swin_16_debug" 917504 "-"
+BUFFER "swin_16_M" 2523136 "-"
+BUFFER "swin_16_Y" 2523136 "-"
+BUFFER "swin_16_T" 2523136 "-"
+BUFFER "swin_17_weights" 1312288 "../assets/cold/4d187ec57de0ae11ff0294a0cfbadea632d80a80eb6f604e27a1293548563af3__swin_17_weights.fp16.bin"
+BUFFER "swin_17_aux" 131104 "../assets/cold/7bec31dc42481ed6cddd6c816e37d2a9a5570e371bf32334cb50d8bbd19f8078__c256_aux.bin"
+BUFFER "block17_out" 2162688 "-"
+BUFFER "swin_17_debug" 917504 "-"
+BUFFER "swin_17_M" 2162688 "-"
+BUFFER "swin_17_Y" 2162688 "-"
+BUFFER "swin_17_T" 2162688 "-"
+BUFFER "swin_18_weights" 1312288 "../assets/cold/4d3fa06376081ed47f2a6ee1290ba6eb74619a2386c79e9c02af235f3cd10b31__swin_18_weights.fp16.bin"
+BUFFER "swin_18_aux" 131104 "../assets/cold/86ccfc853647040c47306d6e44193f836678e0db65cc8387a58f0726a489477d__c256_aux.bin"
+BUFFER "block18_out" 2162688 "-"
+BUFFER "swin_18_debug" 917504 "-"
+BUFFER "swin_18_M" 2523136 "-"
+BUFFER "swin_18_Y" 2523136 "-"
+BUFFER "swin_18_T" 2523136 "-"
+BUFFER "swin_19_weights" 1312288 "../assets/cold/39b293927236c2454c496279366f09b28b865a87b946488eb035b48aac046793__swin_19_weights.fp16.bin"
+BUFFER "swin_19_aux" 131104 "../assets/cold/4e3ec5364b1cb9d3f52437f62052162960771088abfd128bc0c79aff154def1a__c256_aux.bin"
+BUFFER "block19_out" 2162688 "-"
+BUFFER "swin_19_debug" 917504 "-"
+BUFFER "swin_19_M" 2162688 "-"
+BUFFER "swin_19_Y" 2162688 "-"
+BUFFER "swin_19_T" 2162688 "-"
+BUFFER "swin_20_weights" 1312288 "../assets/cold/0d30b9e14a9cc903a4b8128d53d88c43d5a18725199a1f655440898cd5e2f975__swin_20_weights.fp16.bin"
+BUFFER "swin_20_aux" 131104 "../assets/cold/7c3770c05617dced3f6a5a499338959847305ceb4adf0531e240f671c277ceac__c256_aux.bin"
+BUFFER "block20_out" 2162688 "-"
+BUFFER "swin_20_debug" 917504 "-"
+BUFFER "swin_20_M" 2523136 "-"
+BUFFER "swin_20_Y" 2523136 "-"
+BUFFER "swin_20_T" 2523136 "-"
+BUFFER "swin_21_weights" 1312288 "../assets/cold/20068d15a208a73e243d43d9ac6f5208bcff38a8773c80ac6a3072d2abfacfb3__swin_21_weights.fp16.bin"
+BUFFER "swin_21_aux" 131104 "../assets/cold/a7d1760315df0ece3902718544ec429845a85db6d01bc8e134b684ec45a41e8f__c256_aux.bin"
+BUFFER "block21_out" 2162688 "-"
+BUFFER "swin_21_debug" 917504 "-"
+BUFFER "swin_21_M" 2162688 "-"
+BUFFER "swin_21_Y" 2162688 "-"
+BUFFER "swin_21_T" 2162688 "-"
+BUFFER "swin_22_weights" 1312032 "../assets/cold/da96567c769e54f59ee980f1291fe53a34350808f5dadd786bce743f0e542d24__swin_22_weights.fp16.bin"
+BUFFER "swin_22_aux" 131104 "../assets/cold/0d2143bf219f59c248075ecba58d3d27588cdf02eaea1229b5ae69006758c0ef__c256_aux.bin"
+BUFFER "skip22" 2162688 "-"
+BUFFER "swin_22_debug" 917504 "-"
+BUFFER "swin_22_M" 2523136 "-"
+BUFFER "swin_22_Y" 2523136 "-"
+BUFFER "swin_22_T" 2523136 "-"
+BUFFER "swin_48_weights" 1312288 "../assets/cold/3505d216280d45a6bfc22d48bcd224be1b5a1faa6e0d0a3ac79554ba8cdc92e3__swin_48_weights.fp16.bin"
+BUFFER "swin_48_aux" 131104 "../assets/cold/dbee4be83cd7a0253d07cc995e83987263d3219630bcc10b418efa787aa04ccf__c256_aux.bin"
+BUFFER "ioport_block48_blend" 2162688 "-"
+BUFFER "block48_out" 2162688 "-"
+BUFFER "swin_48_debug" 917504 "-"
+BUFFER "swin_48_M" 2162688 "-"
+BUFFER "swin_48_Y" 2162688 "-"
+BUFFER "swin_48_T" 2162688 "-"
+BUFFER "swin_49_weights" 1312288 "../assets/cold/b8dc248008e5f4e6c6a1188c4586e4f51c59417746a26e5fffe55156d248a06b__swin_49_weights.fp16.bin"
+BUFFER "swin_49_aux" 131104 "../assets/cold/ca1f9d3b943a863afad525a5e008f722608ee2723ee49cd8b176ee3a36d6fdc5__c256_aux.bin"
+BUFFER "block49_out" 2162688 "-"
+BUFFER "swin_49_debug" 917504 "-"
+BUFFER "swin_49_M" 2523136 "-"
+BUFFER "swin_49_Y" 2523136 "-"
+BUFFER "swin_49_T" 2523136 "-"
+BUFFER "swin_50_weights" 1312288 "../assets/cold/93591a91167cde272590aa1a7dcfd4adca4e065df935ebd3f2bc9c60cf222a13__swin_50_weights.fp16.bin"
+BUFFER "swin_50_aux" 131104 "../assets/cold/b68e7abe52f80759107fc5a8ad8291ca05bf2b6f3e7cffddf2c9b4b50a28704d__c256_aux.bin"
+BUFFER "block50_out" 2162688 "-"
+BUFFER "swin_50_debug" 917504 "-"
+BUFFER "swin_50_M" 2162688 "-"
+BUFFER "swin_50_Y" 2162688 "-"
+BUFFER "swin_50_T" 2162688 "-"
+BUFFER "swin_51_weights" 1312288 "../assets/cold/30c18a1f01becd53a29b7281783d3e34741f71b9fe453ad291c6b81d97c755fb__swin_51_weights.fp16.bin"
+BUFFER "swin_51_aux" 131104 "../assets/cold/194805e5f76b54030613f7c48bb36aaa2135474c745afe1f3719ea5dc0a1e28e__c256_aux.bin"
+BUFFER "block51_out" 2162688 "-"
+BUFFER "swin_51_debug" 917504 "-"
+BUFFER "swin_51_M" 2523136 "-"
+BUFFER "swin_51_Y" 2523136 "-"
+BUFFER "swin_51_T" 2523136 "-"
+BUFFER "swin_52_weights" 1312288 "../assets/cold/5f8d191b291f335ed5f14e0d2c284e814da60797ce74f92b67f58386c124a9d8__swin_52_weights.fp16.bin"
+BUFFER "swin_52_aux" 131104 "../assets/cold/359ee0581bb0d4501263603aafd2b6439a064fcb241f478d5803cb1de36dc584__c256_aux.bin"
+BUFFER "block52_out" 2162688 "-"
+BUFFER "swin_52_debug" 917504 "-"
+BUFFER "swin_52_M" 2162688 "-"
+BUFFER "swin_52_Y" 2162688 "-"
+BUFFER "swin_52_T" 2162688 "-"
+BUFFER "swin_53_weights" 1312288 "../assets/cold/838ab20cf11ac97663fd2650a321e28daab18b7bfca0ea13d4ead9942993f538__swin_53_weights.fp16.bin"
+BUFFER "swin_53_aux" 131104 "../assets/cold/25d94473a9900df6509f166c4a1733487871bc2b8d26e1de6dc3d8f713a47fdd__c256_aux.bin"
+BUFFER "block53_out" 2162688 "-"
+BUFFER "swin_53_debug" 917504 "-"
+BUFFER "swin_53_M" 2523136 "-"
+BUFFER "swin_53_Y" 2523136 "-"
+BUFFER "swin_53_T" 2523136 "-"
+BUFFER "swin_54_weights" 1312288 "../assets/cold/1cefe3bebcb7e32795d1fb8bd8ea6fc9a965e89882f3aec40da5815993831be1__swin_54_weights.fp16.bin"
+BUFFER "swin_54_aux" 131104 "../assets/cold/104c52ea707ddd59f76fce2fddc2cf635c2894eb9a795c083060c23f6644b4d3__c256_aux.bin"
+BUFFER "block54_out" 2162688 "-"
+BUFFER "swin_54_debug" 917504 "-"
+BUFFER "swin_54_M" 2162688 "-"
+BUFFER "swin_54_Y" 2162688 "-"
+BUFFER "swin_54_T" 2162688 "-"
+BUFFER "swin_55_weights" 1312288 "../assets/cold/222ac4c6dcfa6ad61883143cc5fe1f6ee6483bcd7716947fd362993d817efda4__swin_55_weights.fp16.bin"
+BUFFER "swin_55_aux" 131104 "../assets/cold/4bb494f5dba77e86a17ad188f12a086541e2d0629b285e9c93c3d03684a76a46__c256_aux.bin"
+BUFFER "block55_out" 2162688 "-"
+BUFFER "swin_55_debug" 917504 "-"
+BUFFER "swin_55_M" 2523136 "-"
+BUFFER "swin_55_Y" 2523136 "-"
+BUFFER "swin_55_T" 2523136 "-"
+BUFFER "swin_56_weights" 361488 "../assets/cold/83bd75c5d860f75634abf578dae27014d993e9fd8271ca66e53999caa82740ae__swin_56_weights.fp16.bin"
+BUFFER "swin_56_aux" 65552 "../assets/cold/9b67de46d7029ce8aa75e86abebfa6d7f60d55903b395bdecdda9885e57d6f50__c128_aux.bin"
+BUFFER "ioport_block56_blend" 4128768 "-"
+BUFFER "block56_out" 4128768 "-"
+BUFFER "swin_56_debug" 458752 "-"
+BUFFER "swin_56_M" 4325376 "-"
+BUFFER "swin_56_Y" 4325376 "-"
+BUFFER "swin_56_T" 4325376 "-"
+BUFFER "swin_57_weights" 361488 "../assets/cold/2f518ee2b523d00d81d23bd088cddb763183606951666f28beee46b559afe94b__swin_57_weights.fp16.bin"
+BUFFER "swin_57_aux" 65552 "../assets/cold/24d41a9bf796b2cbc6cab7410510d5f6b500357d25335f6acaa4ad15c14c5ce8__c128_aux.bin"
+BUFFER "block57_out" 4128768 "-"
+BUFFER "swin_57_debug" 458752 "-"
+BUFFER "swin_57_M" 4472832 "-"
+BUFFER "swin_57_Y" 4472832 "-"
+BUFFER "swin_57_T" 4472832 "-"
+BUFFER "swin_58_weights" 361488 "../assets/cold/b33c357c2f73c75f300c74b033962c490eda01adcf5ec8b00c61158aed095ac0__swin_58_weights.fp16.bin"
+BUFFER "swin_58_aux" 65552 "../assets/cold/38fc7b89ac89de9e42933ebd4336b1bbbe6276109a0f8b2c82ce4c12068bea14__c128_aux.bin"
+BUFFER "block58_out" 4128768 "-"
+BUFFER "swin_58_debug" 458752 "-"
+BUFFER "swin_58_M" 4128768 "-"
+BUFFER "swin_58_Y" 4128768 "-"
+BUFFER "swin_58_T" 4128768 "-"
+BUFFER "swin_59_weights" 361488 "../assets/cold/64d075a6b81da5d997531dbb62e1efdb83bd2e982497bbb5f5aa0dc3ff4127e6__swin_59_weights.fp16.bin"
+BUFFER "swin_59_aux" 65552 "../assets/cold/1d22821e40c1dce5498f4838980c069ba4d6506389725f5516e0450d6d04dc0f__c128_aux.bin"
+BUFFER "block59_out" 4128768 "-"
+BUFFER "swin_59_debug" 458752 "-"
+BUFFER "swin_59_M" 4685824 "-"
+BUFFER "swin_59_Y" 4685824 "-"
+BUFFER "swin_59_T" 4685824 "-"
+BUFFER "swin_60_weights" 361488 "../assets/cold/705b1ca03290efb0594d005c9aec45fd194bc41ebb5262ea0d8c932cc150e622__swin_60_weights.fp16.bin"
+BUFFER "swin_60_aux" 65552 "../assets/cold/d24c922b5c40026e880adf462502ff316ab90875015fd179d8cc7b0943d0ee39__c128_aux.bin"
+BUFFER "block60_out" 4128768 "-"
+BUFFER "swin_60_debug" 458752 "-"
+BUFFER "swin_60_M" 4325376 "-"
+BUFFER "swin_60_Y" 4325376 "-"
+BUFFER "swin_60_T" 4325376 "-"
+BUFFER "swin_61_weights" 361488 "../assets/cold/b9e4e26719fa6f6789f51872c0049d96412a2b33bbad163787785cdb61c475b3__swin_61_weights.fp16.bin"
+BUFFER "swin_61_aux" 65552 "../assets/cold/4884f09a79fdfda0639fdcae03202432f0f8046a0abc3d0450ba946f0167b105__c128_aux.bin"
+BUFFER "block61_out" 4128768 "-"
+BUFFER "swin_61_debug" 458752 "-"
+BUFFER "swin_61_M" 4472832 "-"
+BUFFER "swin_61_Y" 4472832 "-"
+BUFFER "swin_61_T" 4472832 "-"
+BUFFER "swin_62_weights" 107024 "../assets/cold/2d67cd2af155da10397130d62728c2ee005f6291cdb7b60f5039d6c81edd1ecb__swin_62_weights.fp16.bin"
+BUFFER "swin_62_aux" 32784 "../assets/cold/884347e2ed787faafebec2627fa18ce09315f7f488f77e5cc96a1fc0af7fc5a8__c64_aux.bin"
+BUFFER "ioport_block62_blend" 8257536 "-"
+BUFFER "block62_out" 8257536 "-"
+BUFFER "swin_62_debug" 229376 "-"
+BUFFER "swin_62_M" 8257536 "-"
+BUFFER "swin_62_Y" 8257536 "-"
+BUFFER "swin_63_weights" 107024 "../assets/cold/f0295897f3840aef37dae0dfbc208917937446ce529a997399e6042e8481d560__swin_63_weights.fp16.bin"
+BUFFER "swin_63_aux" 32784 "../assets/cold/d39452ce712184cdfd48dfd3b8e9b0ac9cfebaa50e412c5ce2567eb2e184fa3b__c64_aux.bin"
+BUFFER "block63_out" 8257536 "-"
+BUFFER "swin_63_debug" 229376 "-"
+BUFFER "swin_63_M" 8806400 "-"
+BUFFER "swin_63_Y" 8806400 "-"
+BUFFER "swin_64_weights" 107024 "../assets/cold/c4b612d4278ff7576a397bc03fc02b1d5a0a62c0580943b9736b220f552309ab__swin_64_weights.fp16.bin"
+BUFFER "swin_64_aux" 32784 "../assets/cold/eb3bb20ea11894c142c491c3336cb3ec8ce3e67c792e63e71534ac6053f12639__c64_aux.bin"
+BUFFER "block64_out" 8257536 "-"
+BUFFER "swin_64_debug" 229376 "-"
+BUFFER "swin_64_M" 8454144 "-"
+BUFFER "swin_64_Y" 8454144 "-"
+BUFFER "swin_65_weights" 107024 "../assets/cold/1b1638148428ecbe14035de3030ded5882bb26df07ad9c8fae00f3efe8c2985c__swin_65_weights.fp16.bin"
+BUFFER "swin_65_aux" 32784 "../assets/cold/644102dc8cc17c9c0e433b50076a59a98da331907329ce32c925175049200c31__c64_aux.bin"
+BUFFER "block65_out" 8257536 "-"
+BUFFER "swin_65_debug" 229376 "-"
+BUFFER "swin_65_M" 8601600 "-"
+BUFFER "swin_65_Y" 8601600 "-"
+BUFFER "swin_66_weights" 33296 "../assets/cold/daef1601c6ba51e439a54edb89b853e4780a3d60b6ad532d3809341ac3af626c__swin_66_weights.fp16.bin"
+BUFFER "swin_66_aux" 16400 "../assets/cold/1b55632af29370b8494bde1acc8a1f49a0e210207fb7ba3b3d3ebd3f24562850__c32_aux.bin"
+BUFFER "block66_out" 16515072 "-"
+BUFFER "swin_66_debug" 50176 "-"
+BUFFER "swin_67_weights" 33296 "../assets/cold/ca05454198fe26a5dc12845ee6b476d942a31d5a805999c2a00239b5a1c9b63b__swin_67_weights.fp16.bin"
+BUFFER "swin_67_aux" 16400 "../assets/cold/9774151d553e859507bf27b5f6ad4d1598985fa525c46facca4279e1dd73e5ad__c32_aux.bin"
+BUFFER "block67_out" 16515072 "-"
+BUFFER "swin_67_debug" 50176 "-"
+BUFFER "swin_68_weights" 33296 "../assets/cold/2e21fee98f459f7097f9d1e38fb78012bb2310e571c0c721b55821b049c1323a__swin_68_weights.fp16.bin"
+BUFFER "swin_68_aux" 16400 "../assets/cold/1ea719225e571eda658c4e79dbe372f162999d834f18aa6b4f20cd227f010170__c32_aux.bin"
+BUFFER "block68_out" 16515072 "-"
+BUFFER "swin_68_debug" 50176 "-"
+BUFFER "swin_69_weights" 33296 "../assets/cold/7a67e7fe6b65857d86f8cf3fb39d9d1f65fe9b85c02f17255fa7c2561cd17a70__swin_69_weights.fp16.bin"
+BUFFER "swin_69_aux" 16400 "../assets/cold/fdfc2b4366de48cbc2a53712618c37b7dd69419d732563531b4cb67b09a3fc83__c32_aux.bin"
+BUFFER "block69_out" 16515072 "-"
+BUFFER "swin_69_debug" 50176 "-"
+BUFFER "split16_debug_dummy" 4 "-"
+BUFFER "split16_unused_half" 4 "-"
+BUFFER "split16_b23_weights" 3672064 "../assets/cold/dc46bfff4feb998bcbc318f8ab601c2e5ee9e4a9d50693c5c7518b60abfdb7b9__split16_b23_weights.fp16.bin"
+BUFFER "split16_b23_aux" 262208 "../assets/cold/1dc2462076eadd13d6205bbbd237b8342b7a56d1856a1caca7fe27e78909fb73__split16_aux.bin"
+BUFFER "split16_b23_F" 1179648 "-"
+BUFFER "split16_b23_Y" 1179648 "-"
+BUFFER "split16_b23_T" 1179648 "-"
+BUFFER "block23_out" 1179648 "-"
+BUFFER "block22_out" 1179648 "-"
+BUFFER "split16_b24_weights" 3672064 "../assets/cold/ac45b23a6cf08eef374c318c838442f6001c5a4c93e5ee33f8f70a2f432c7755__split16_b24_weights.fp16.bin"
+BUFFER "split16_b24_aux" 262208 "../assets/cold/776e4287f0b3cc5ed2a9979f1afc0635d5b224910499c57bd919daec4d56ab74__split16_aux.bin"
+BUFFER "split16_b24_F" 1179648 "-"
+BUFFER "split16_b24_Y" 1179648 "-"
+BUFFER "split16_b24_T" 1179648 "-"
+BUFFER "block24_out" 1179648 "-"
+BUFFER "split16_b25_weights" 3672064 "../assets/cold/f47a638ebe4cb97550a4c62c0a2669814ff0df41d407d15729e5c472a46499e0__split16_b25_weights.fp16.bin"
+BUFFER "split16_b25_aux" 262208 "../assets/cold/b30141025f0c8c311790c73c63ea5663f2d0a86f6209a84d8034c49b0501e195__split16_aux.bin"
+BUFFER "split16_b25_F" 1179648 "-"
+BUFFER "split16_b25_Y" 1179648 "-"
+BUFFER "split16_b25_T" 1179648 "-"
+BUFFER "block25_out" 1179648 "-"
+BUFFER "split16_b26_weights" 3672064 "../assets/cold/0f9ad9e0033e04ea54ef133adb8f948f426efa0e8d382062b92c7165da18b0b1__split16_b26_weights.fp16.bin"
+BUFFER "split16_b26_aux" 262208 "../assets/cold/f9f0d1c31d313c95d58ed145cd3084780fbc2966a2552091f89aaa6c15d41c03__split16_aux.bin"
+BUFFER "split16_b26_F" 1179648 "-"
+BUFFER "split16_b26_Y" 1179648 "-"
+BUFFER "split16_b26_T" 1179648 "-"
+BUFFER "block26_out" 1179648 "-"
+BUFFER "split16_b27_weights" 3672064 "../assets/cold/c4ad97f01ad9650f54f9df02dad8e8d27faa9d37112170a1c12a7e778f6108f4__split16_b27_weights.fp16.bin"
+BUFFER "split16_b27_aux" 262208 "../assets/cold/ee0447d5d6d078762b6422ccabc72731dffd8c9e5eec73c82985b15ba0a10a8b__split16_aux.bin"
+BUFFER "split16_b27_F" 1179648 "-"
+BUFFER "split16_b27_Y" 1179648 "-"
+BUFFER "split16_b27_T" 1179648 "-"
+BUFFER "block27_out" 1179648 "-"
+BUFFER "split16_b28_weights" 3672064 "../assets/cold/0423c5f8dcf67c884ce850c96cbc8f68fc46ff3f95394a9562d04236c06a2dcb__split16_b28_weights.fp16.bin"
+BUFFER "split16_b28_aux" 262208 "../assets/cold/58cded939c65939af08cda3aafc87c984b6b1f294fa102c07f36de6cb6cc6e68__split16_aux.bin"
+BUFFER "split16_b28_F" 1179648 "-"
+BUFFER "split16_b28_Y" 1179648 "-"
+BUFFER "split16_b28_T" 1179648 "-"
+BUFFER "block28_out" 1179648 "-"
+BUFFER "split16_b29_weights" 3672064 "../assets/cold/29caa9ba12f101d32fb999124373dab8ceeb62de29561a0222834d20fcf4d14c__split16_b29_weights.fp16.bin"
+BUFFER "split16_b29_aux" 262208 "../assets/cold/e3e0c75e41ca73ecbead78009f4d2836d5f6e6320f4569d53a7371ae01392622__split16_aux.bin"
+BUFFER "split16_b29_F" 1179648 "-"
+BUFFER "split16_b29_Y" 1179648 "-"
+BUFFER "split16_b29_T" 1179648 "-"
+BUFFER "block29_out" 1179648 "-"
+BUFFER "split16_b30_weights" 4720640 "../assets/cold/2b85ed3e45c7e434837d6c0ec75f3f725e90737c631a51e0cc8f855772d4992c__split16_b30_weights.fp16.bin"
+BUFFER "split16_b30_aux" 262208 "../assets/cold/05271d5a22885f8428921a9e699a028e52f032a4d0f9c5acb1315d894ba8457e__split16_aux.bin"
+BUFFER "split16_b30_F" 1179648 "-"
+BUFFER "split16_b30_Y" 1179648 "-"
+BUFFER "split16_b30_T" 1179648 "-"
+BUFFER "skip30_l3" 1179648 "-"
+BUFFER "split16_b30_pool" 294912 "-"
+BUFFER "block30_out" 786432 "-"
+BUFFER "split16_b40_weights" 3672064 "../assets/cold/c25d7f1dea020e693cc0d3d77d80491e352ee182f1a12db8973a5e1b62d04343__split16_b40_weights.fp16.bin"
+BUFFER "split16_b40_aux" 262208 "../assets/cold/ed24d658255036d3782197a5c9f71eb6e0f0b032462f67f795a3e4aadccadbba__split16_aux.bin"
+BUFFER "split16_b40_F" 1179648 "-"
+BUFFER "split16_b40_Y" 1179648 "-"
+BUFFER "split16_b40_T" 1179648 "-"
+BUFFER "block40_out" 1179648 "-"
+BUFFER "block39_out" 1179648 "-"
+BUFFER "split16_b41_weights" 3672064 "../assets/cold/64f5b984bc0f1b041bc5465c15ee42659a161e6787c9d34dfdbc900109f47f5c__split16_b41_weights.fp16.bin"
+BUFFER "split16_b41_aux" 262208 "../assets/cold/d753abeee6fbb50a63c4a12e27f50582cf1baa57306c7a31d14dcee32ea7385a__split16_aux.bin"
+BUFFER "split16_b41_F" 1179648 "-"
+BUFFER "split16_b41_Y" 1179648 "-"
+BUFFER "split16_b41_T" 1179648 "-"
+BUFFER "block41_out" 1179648 "-"
+BUFFER "split16_b42_weights" 3672064 "../assets/cold/bf434fda6d08a1dae888f0283b60c9a29146ecb7de3c813c45643c6d5801d99f__split16_b42_weights.fp16.bin"
+BUFFER "split16_b42_aux" 262208 "../assets/cold/5d78a7c54063f6a95d7c955fc12a08d62ab63428fbac9ae061e68450b4ab5faf__split16_aux.bin"
+BUFFER "split16_b42_F" 1179648 "-"
+BUFFER "split16_b42_Y" 1179648 "-"
+BUFFER "split16_b42_T" 1179648 "-"
+BUFFER "block42_out" 1179648 "-"
+BUFFER "split16_b43_weights" 3672064 "../assets/cold/1caf48e270aae90a538e0d79104739c81f0fbc1bfd3d2749227005b5839d05f6__split16_b43_weights.fp16.bin"
+BUFFER "split16_b43_aux" 262208 "../assets/cold/07eb853edea03add723b7b50234bb52802762b24aa59dd1aa417327de073bf46__split16_aux.bin"
+BUFFER "split16_b43_F" 1179648 "-"
+BUFFER "split16_b43_Y" 1179648 "-"
+BUFFER "split16_b43_T" 1179648 "-"
+BUFFER "block43_out" 1179648 "-"
+BUFFER "split16_b44_weights" 3672064 "../assets/cold/60d675f9361742215762bb206211ee67fbbe0083bbb2e77b1f60f8c7bf0cdeb0__split16_b44_weights.fp16.bin"
+BUFFER "split16_b44_aux" 262208 "../assets/cold/e2d2532a3f5a4ad1befbd5e4636b6a1157d0b6b359fd9df25b83ad424d199cc1__split16_aux.bin"
+BUFFER "split16_b44_F" 1179648 "-"
+BUFFER "split16_b44_Y" 1179648 "-"
+BUFFER "split16_b44_T" 1179648 "-"
+BUFFER "block44_out" 1179648 "-"
+BUFFER "split16_b45_weights" 3672064 "../assets/cold/a3e93f4b3cc0032b076f446a2bc3a4556163c9e251ea392c618c067df615da8a__split16_b45_weights.fp16.bin"
+BUFFER "split16_b45_aux" 262208 "../assets/cold/b750338c0a3c080a596e088e1041dfcb0d67d4cc345d2c6c775b4912288f16e5__split16_aux.bin"
+BUFFER "split16_b45_F" 1179648 "-"
+BUFFER "split16_b45_Y" 1179648 "-"
+BUFFER "split16_b45_T" 1179648 "-"
+BUFFER "block45_out" 1179648 "-"
+BUFFER "split16_b46_weights" 3672064 "../assets/cold/7468be9cbd3355d6ee0c255a8498bcf0fa24400c4c7c021fa2b215f181bbef77__split16_b46_weights.fp16.bin"
+BUFFER "split16_b46_aux" 262208 "../assets/cold/06cdd5385dbf6866a37484caa0acf377eeb2f9338eb16c71936c619336fe8f19__split16_aux.bin"
+BUFFER "split16_b46_F" 1179648 "-"
+BUFFER "split16_b46_Y" 1179648 "-"
+BUFFER "split16_b46_T" 1179648 "-"
+BUFFER "block46_out" 1179648 "-"
+BUFFER "split16_b47_weights" 3672064 "../assets/cold/df94a4a1b394e948a8f3a3495aedf2ba3bd6b321382a26f2d2bcea74c0d467df__split16_b47_weights.fp16.bin"
+BUFFER "split16_b47_aux" 262208 "../assets/cold/75b99252eae2cfc5514d4c51e10f9c9de34fd7f4789c95fd732c3b329adaa44a__split16_aux.bin"
+BUFFER "split16_b47_F" 1179648 "-"
+BUFFER "split16_b47_Y" 1179648 "-"
+BUFFER "split16_b47_T" 1179648 "-"
+BUFFER "block47_out" 1179648 "-"
+BUFFER "vit_debug_dummy" 4 "-"
+BUFFER "block31_out" 589824 "-"
+BUFFER "vit_block31_A" 2359296 "-"
+BUFFER "vit_block31_Y" 589824 "-"
+BUFFER "vit_block31_QKV" 1769472 "-"
+BUFFER "vit_block31_T" 589824 "-"
+BUFFER "vit_block31_weights" 25169920 "../assets/cold/174bf5171d6f0f3876a8cbc226cbca97be5c07582445e0e835ce195878261ea5__vit_weights.fp16.bin"
+BUFFER "vit_block31_scales" 128 "../assets/cold/7abe40e3c5743f47a29a8c33d85741dd5d9caef1f702ab250797a0437f4be968__vit_scales.fp32.bin"
+BUFFER "block32_out" 589824 "-"
+BUFFER "vit_block32_A" 2359296 "-"
+BUFFER "vit_block32_Y" 589824 "-"
+BUFFER "vit_block32_QKV" 1769472 "-"
+BUFFER "vit_block32_T" 589824 "-"
+BUFFER "vit_block32_weights" 25169920 "../assets/cold/f9fd532846ce826487e810429e8e97f85158affa87c8e7308a5231971fe3ced7__vit_weights.fp16.bin"
+BUFFER "vit_block32_scales" 128 "../assets/cold/9f92032ee16460dfcb7b49e8021e70819acdcae6a8fc1cf0929f8a9f3473ecd4__vit_scales.fp32.bin"
+BUFFER "block33_out" 589824 "-"
+BUFFER "vit_block33_A" 2359296 "-"
+BUFFER "vit_block33_Y" 589824 "-"
+BUFFER "vit_block33_QKV" 1769472 "-"
+BUFFER "vit_block33_T" 589824 "-"
+BUFFER "vit_block33_weights" 25169920 "../assets/cold/e5b38f1e6e328a21f13e29b03ccbd719de90c0f98da9b68c0b6a3bf749bcec7d__vit_weights.fp16.bin"
+BUFFER "vit_block33_scales" 128 "../assets/cold/58e293924fa9ff5ae92da8f1b9cddad6fc7fc6d799fbdbebd09444d2e7755b6d__vit_scales.fp32.bin"
+BUFFER "block34_out" 589824 "-"
+BUFFER "vit_block34_A" 2359296 "-"
+BUFFER "vit_block34_Y" 589824 "-"
+BUFFER "vit_block34_QKV" 1769472 "-"
+BUFFER "vit_block34_T" 589824 "-"
+BUFFER "vit_block34_weights" 25169920 "../assets/cold/f80326c3b1f4dffde3293adf61b2c91a20d9910bcd2ee8960dcf3d52ce015202__vit_weights.fp16.bin"
+BUFFER "vit_block34_scales" 128 "../assets/cold/4b18b03312af464f7d8f8ff9adb0fb68f21511e5cbadb6632fc2a6c8bddabf7c__vit_scales.fp32.bin"
+BUFFER "block35_out" 589824 "-"
+BUFFER "vit_block35_A" 2359296 "-"
+BUFFER "vit_block35_Y" 589824 "-"
+BUFFER "vit_block35_QKV" 1769472 "-"
+BUFFER "vit_block35_T" 589824 "-"
+BUFFER "vit_block35_weights" 25169920 "../assets/cold/6b6d1b4b93f855a4f32fc061e25b04d90a767810551eb3e34cdc63a415bdedff__vit_weights.fp16.bin"
+BUFFER "vit_block35_scales" 128 "../assets/cold/041982871e88aa417c5c758bdddebb2c938a8040e528bec1b629508ce8d10cb8__vit_scales.fp32.bin"
+BUFFER "block36_out" 589824 "-"
+BUFFER "vit_block36_A" 2359296 "-"
+BUFFER "vit_block36_Y" 589824 "-"
+BUFFER "vit_block36_QKV" 1769472 "-"
+BUFFER "vit_block36_T" 589824 "-"
+BUFFER "vit_block36_weights" 25169920 "../assets/cold/5cadfa6b547ec184534decb9cfa4febe0a1bdb94408ae8f6b1a830cc439ee560__vit_weights.fp16.bin"
+BUFFER "vit_block36_scales" 128 "../assets/cold/c2fa3132edc7c26f30a5a2574736ff2e7f1a9b643df8be9a371b4d87b87f8ee7__vit_scales.fp32.bin"
+BUFFER "block37_out" 589824 "-"
+BUFFER "vit_block37_A" 2359296 "-"
+BUFFER "vit_block37_Y" 589824 "-"
+BUFFER "vit_block37_QKV" 1769472 "-"
+BUFFER "vit_block37_T" 589824 "-"
+BUFFER "vit_block37_weights" 25169920 "../assets/cold/1a9de4713de1b004c171227aef4ddaf1e1b095a4b22e3d4da697e686724f61bd__vit_weights.fp16.bin"
+BUFFER "vit_block37_scales" 128 "../assets/cold/f28fa44b7f5f945dca685705b67d0263d2206248100b4516abfa0fd6e641ece2__vit_scales.fp32.bin"
+BUFFER "block38_out" 589824 "-"
+BUFFER "vit_block38_A" 2359296 "-"
+BUFFER "vit_block38_Y" 589824 "-"
+BUFFER "vit_block38_QKV" 1769472 "-"
+BUFFER "vit_block38_T" 589824 "-"
+BUFFER "vit_block38_weights" 25169920 "../assets/cold/e1ea053b96290eeb95533fd81708843a1960eb00d03bdcf0be5b4ea004ee17dd__vit_weights.fp16.bin"
+BUFFER "vit_block38_scales" 128 "../assets/cold/875fe2c40ea2c1f9ddd56fb613bd6699b596d4a35dc05fbf9a9375154ed9c5e0__vit_scales.fp32.bin"
+BUFFER "ioport_0_ioport_pack" 34656 "../assets/cold/ffe13e48d3cf4eb5241d3deb21f119cae888a1ab6af3212b7e1dda7adf816049__ioport_0_ioport_pack.fp16.bin"
+BUFFER "ioport_0_ioport_unused" 4 "-"
+BUFFER "ioport_0_ioport_images" 52936784 "-"
+BUFFER "skip0" 66060288 "-"
+BUFFER "ioport_0_ioport_body_aux" 16400 "../assets/cold/b8639716e0da69988fbcb6e886e664828eb20b77b3132b67856dd365c52ac6f6__ioport_aux.f32.bin"
+BUFFER "ioport_0_ioport_body_debug" 50176 "-"
+BUFFER "ioport_4_ioport_pack" 37632 "../assets/cold/aa6c63a6d5dca1363852a141f1837acac96260bbbb8d98e9d90d0c5859d62b74__ioport_4_ioport_pack.fp16.bin"
+BUFFER "ioport_4_ioport_unused" 4 "-"
+BUFFER "ioport_8_ioport_pack" 123648 "../assets/cold/3a908aed27a8a66622ae1389dfeccddbb64e6aaee6e6e62e978c5470cedf3527__ioport_8_ioport_pack.fp16.bin"
+BUFFER "ioport_8_ioport_unused" 4 "-"
+BUFFER "ioport_14_ioport_pack" 427008 "../assets/cold/dc4edb145462e98bf92c190362a3f2263683d7943d9f9bf195b28a66d9bd436a__ioport_14_ioport_pack.fp16.bin"
+BUFFER "ioport_14_ioport_unused" 4 "-"
+BUFFER "ioport_22_ioport_pack" 1574400 "../assets/cold/9f629d26d6be1eca04e9b9019b795f992c7bb8b5097166f5a7743d3570a50060__ioport_22_ioport_pack.fp16.bin"
+BUFFER "ioport_22_ioport_unused" 4 "-"
+BUFFER "ioport_39_ioport_pack" 1049600 "../assets/cold/3bfbf351ae514528a09bc135fd65dbb00fed0525f380c579f9ff5b4f95187252__ioport_39_ioport_pack.fp16.bin"
+BUFFER "ioport_39_ioport_unused" 4 "-"
+BUFFER "ioport_39_ioport_projection" 393216 "-"
+BUFFER "ioport_48_ioport_pack" 1575680 "../assets/cold/cfead300bb47c3e148e99df5861c92d9ba74e06ffc475e5311e793aef034ffdc__ioport_48_ioport_pack.fp16.bin"
+BUFFER "ioport_48_ioport_unused" 4 "-"
+BUFFER "ioport_56_ioport_pack" 427776 "../assets/cold/d6824581b39dc21ea48becc927cea9302d0a3cf28e0bbe6c60ec76183ddccf51__ioport_56_ioport_pack.fp16.bin"
+BUFFER "ioport_56_ioport_unused" 4 "-"
+BUFFER "ioport_62_ioport_pack" 124032 "../assets/cold/9d7c08270a4cf7337dd6aa583b135b13c1b65fc9e5cdf0a4cbd0a900bb0741af__ioport_62_ioport_pack.fp16.bin"
+BUFFER "ioport_62_ioport_unused" 4 "-"
+BUFFER "ioport_66_ioport_pack" 37952 "../assets/cold/eabe399ee9341e8ae79c29cb4cc442fc892f44d0cadbf4a9733274377495b736__ioport_66_ioport_pack.fp16.bin"
+BUFFER "ioport_66_ioport_unused" 4 "-"
+BUFFER "ioport_70_ioport_pack" 35456 "../assets/cold/a5e8a86a379fb68c6702bdb410a1c208597af3d99e21f43f79571046c770e908__ioport_70_ioport_pack.fp16.bin"
+BUFFER "ioport_70_ioport_unused" 4 "-"
+BUFFER "ioport_70_ioport_blend_scale" 4 "../assets/cold/b0b8e401f8df97842c05be07bbb2e20953c8510549f3290d93ad7a2959b0f0dd__ioport_blend_scale.fp16.bin"
+BUFFER "ioport_70_ioport_images" 40550480 "-"
+BUFFER "ioport_70_ioport_blended" 66060288 "-"
+BUFFER "ioport_70_ioport_body" 14745600 "-"
+BUFFER "ioport_70_ioport_body_aux" 16400 "../assets/cold/841624c35538794590bf352a30659b87d8ae42521a7e13405fcb6a9d4e2babe1__ioport_aux.f32.bin"
+BUFFER "ioport_70_ioport_body_debug" 50176 "-"
+BUFFER "frame_out" 29491200 "-"
+BUFFER "c3_x_c64" 8257536 "-"
+BUFFER "c3_x_c128" 4325376 "-"
+BUFFER "c3_x_c256" 2162688 "-"
+BUFFER "swin_15_weights_finaltile" 1312288 "../assets/cold/a855c3e31971d4d1c798229893ff7a5feb820e7bf47b9f539687e61835a27c12__swin_15_weights_finaltile.fp16.bin"
+BUFFER "swin_16_weights_finaltile" 1312288 "../assets/cold/a33880eeee05dfd16a40655c8efd39d7f7a8f4b0113e2daf38b26f5f9ae5a3d3__swin_16_weights_finaltile.fp16.bin"
+BUFFER "swin_17_weights_finaltile" 1312288 "../assets/cold/820069ece45b5b772996194d84a3addb6db2c65207934b0b645d86daabd8198e__swin_17_weights_finaltile.fp16.bin"
+BUFFER "swin_18_weights_finaltile" 1312288 "../assets/cold/dec6c7f9ee54f12678c4114696f4fbd590c45289ee7038a6d5e8bb415f5eb56e__swin_18_weights_finaltile.fp16.bin"
+BUFFER "swin_19_weights_finaltile" 1312288 "../assets/cold/a297e43ca3b87eb1133f1cd68ecf2cce43b37c000bfc66e7b96982bc3bbdd998__swin_19_weights_finaltile.fp16.bin"
+BUFFER "swin_20_weights_finaltile" 1312288 "../assets/cold/c75e21f028e29cc8c7c9c135f6ddb4f96a5df224c26d14742d3fd7285d1240b1__swin_20_weights_finaltile.fp16.bin"
+BUFFER "swin_21_weights_finaltile" 1312288 "../assets/cold/dfd6c571a3d6f234e47995b5aaee57613a1644a3ceac6b93b4569402c1cccc05__swin_21_weights_finaltile.fp16.bin"
+BUFFER "swin_48_weights_finaltile" 1312288 "../assets/cold/a8378c778342bbfaec05e5beeec99e73eccc5454d4c9fbb67458f39b7ae360b7__swin_48_weights_finaltile.fp16.bin"
+BUFFER "swin_49_weights_finaltile" 1312288 "../assets/cold/747b2698552e408cb0c03cc2a62e53044fab056004eb447dd58236e00e7bed5e__swin_49_weights_finaltile.fp16.bin"
+BUFFER "swin_50_weights_finaltile" 1312288 "../assets/cold/95ec92551fae890ff5aec8a0f800de7950fe453699ba6e14a5beea0166912ece__swin_50_weights_finaltile.fp16.bin"
+BUFFER "swin_51_weights_finaltile" 1312288 "../assets/cold/06c5cd3de233b6d631666ad812c868001d8775a41fbf7b531c385deb7ff8c28a__swin_51_weights_finaltile.fp16.bin"
+BUFFER "swin_52_weights_finaltile" 1312288 "../assets/cold/0627866e67c677355714c82638162e2b2e924baeaf6ee93bfe58be17e4764cc1__swin_52_weights_finaltile.fp16.bin"
+BUFFER "swin_53_weights_finaltile" 1312288 "../assets/cold/fe4583c410cc2ce735ea4bd90b27b599ba4829119332e712d6503b6cf0b6cdf5__swin_53_weights_finaltile.fp16.bin"
+BUFFER "swin_54_weights_finaltile" 1312288 "../assets/cold/670ec2d77752d7887dc094316c3a7d8456c51616ea37873d6eb7072487a83006__swin_54_weights_finaltile.fp16.bin"
+BUFFER "swin_55_weights_finaltile" 1312288 "../assets/cold/64436b026a53af7f8c3b189bc2dfe6a8f3948f2e54f1f8d6d56f32f3ee1d5df3__swin_55_weights_finaltile.fp16.bin"
+PASS 0 "f1c32_image_pre" "../assets/spv/e8d4c071053b6c84cd394eb180d6b06ee57e50dbff74edc8051f8741e0b88ab0__f01-c12c0f9d6e04.spv" 32 9216 8 32 168 96 1
+BIND 0 443 0 34656
+BIND 1 447 0 16400
+BIND 2 445 0 52936784
+BIND 3 446 0 66060288
+BIND 4 448 0 50176
+BIND 5 2 0 16515072
+BIND 6 444 0 4
+BIND 7 444 0 4
+PUSH 336 0 0 0 0 4096 8832 16128 17280 17152 4096 0 0 0 192 0 1344 768 0 10137620 1280 720 0 4 3686400 3686420 7372820 9216020 8192 0 0 0
+PASS 1 "block1_swin_body_1" "../assets/spv/4e2fe9c74d75a27b98ee2571be2b9696e646feb88359ee9ed5c0afc7708c10cb__f02-4c034a532ce6.spv" 32 8192 5 32 84 48 1
+BIND 0 0 0 33296
+BIND 1 1 0 16400
+BIND 2 2 0 16515072
+BIND 3 3 0 16515072
+BIND 4 4 0 50176
+PUSH 168 0 0 0 9344 5248 13440 0 16512 5120 4096 0 0 0 96 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+PASS 2 "block2_swin_body_1" "../assets/spv/4e2fe9c74d75a27b98ee2571be2b9696e646feb88359ee9ed5c0afc7708c10cb__f02-4c034a532ce6.spv" 32 8192 5 16 85 49 1
+BIND 0 5 0 33296
+BIND 1 6 0 16400
+BIND 2 3 0 16515072
+BIND 3 7 0 16515072
+BIND 4 8 0 50176
+PUSH 168 4294967295 0 0 9344 5248 13440 0 16512 5120 4096 0 0 0 96 4294967295
+PASS 3 "block3_swin_body_1" "../assets/spv/4e2fe9c74d75a27b98ee2571be2b9696e646feb88359ee9ed5c0afc7708c10cb__f02-4c034a532ce6.spv" 32 8192 5 16 85 48 1
+BIND 0 9 0 33296
+BIND 1 10 0 16400
+BIND 2 7 0 16515072
+BIND 3 11 0 16515072
+BIND 4 12 0 50176
+PUSH 168 4294967295 0 0 9344 5248 13440 0 16512 5120 4096 0 0 0 96 0
+PASS 4 "block4_swin_body_1" "../assets/spv/4e2fe9c74d75a27b98ee2571be2b9696e646feb88359ee9ed5c0afc7708c10cb__f02-4c034a532ce6.spv" 32 8192 5 32 84 49 1
+BIND 0 13 0 33296
+BIND 1 14 0 16400
+BIND 2 11 0 16515072
+BIND 3 15 0 16515072
+BIND 4 16 0 50176
+PUSH 168 0 0 0 9344 5248 13440 0 16512 5120 4096 0 0 0 96 4294967295 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+PASS 4 "ioport_block4_0" "../assets/spv/818bc5e8ada32ec8b7ac781db663f2eb4bbd30392a7dabe0ed70f53a409237e3__f03-06844a2eaca3.spv" 32 0 8 32 8064 2 1
+BIND 0 449 0 37632
+BIND 1 450 0 4
+BIND 2 15 0 16515072
+BIND 3 19 0 8257536
+BIND 4 450 0 4
+BIND 5 450 0 4
+BIND 6 450 0 4
+BIND 7 450 0 4
+PUSH 672 384 336 192 32 64 16768 0 0 0 0 0 0 0 336 192 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+PASS 5 "block5_swin_body_1" "../assets/spv/6a1e52e7061a4a3ca10a102466a56f67d8aaf1cac2975c98067724a7b81a75ab__f04-8aa2595a969b.spv" 32 8192 7 32 42 24 1
+BIND 0 17 0 107024
+BIND 1 18 0 32784
+BIND 2 19 0 8257536
+BIND 3 20 0 8257536
+BIND 4 21 0 229376
+BIND 5 22 0 8257536
+BIND 6 23 0 8257536
+PUSH 84 48 0 0 42 24 0 0 0 0 0 0 16512 32896 12416 41088 0 53384 12288 0 8192 0 0 0 0 0 0 1 0 0 0 0
+PASS 5 "block5_swin_body_3" "../assets/spv/8e5728f5c1db3ba4d478e6d31ffcf428c7d4d04f7cd589b541e653f83d520564__c64-attention-wo.spv" 32 16384 7 32 42 24 1
+BIND 0 17 0 107024
+BIND 1 18 0 32784
+BIND 2 19 0 8257536
+BIND 3 20 0 8257536
+BIND 4 21 0 229376
+BIND 5 22 0 8257536
+BIND 6 23 0 8257536
+PUSH 84 48 0 0 42 24 0 0 0 0 0 0 16512 32896 12416 41088 0 53384 12288 0 8192 0 0 0 0 0 0 1 0 0 0 0
+PASS 6 "block6_swin_body_1" "../assets/spv/6a1e52e7061a4a3ca10a102466a56f67d8aaf1cac2975c98067724a7b81a75ab__f04-8aa2595a969b.spv" 32 8192 7 32 43 25 1
+BIND 0 24 0 107024
+BIND 1 25 0 32784
+BIND 2 20 0 8257536
+BIND 3 26 0 8257536
+BIND 4 27 0 229376
+BIND 5 28 0 8806400
+BIND 6 29 0 8806400
+PUSH 84 48 4294967295 4294967295 43 25 0 0 0 0 0 0 16512 32896 12416 41088 0 53384 12288 0 8192 0 0 0 0 0 0 1 0 0 0 0
+PASS 6 "block6_swin_body_3" "../assets/spv/8e5728f5c1db3ba4d478e6d31ffcf428c7d4d04f7cd589b541e653f83d520564__c64-attention-wo.spv" 32 16384 7 32 43 25 1
+BIND 0 24 0 107024
+BIND 1 25 0 32784
+BIND 2 20 0 8257536
+BIND 3 26 0 8257536
+BIND 4 27 0 229376
+BIND 5 28 0 8806400
+BIND 6 29 0 8806400
+PUSH 84 48 4294967295 4294967295 43 25 0 0 0 0 0 0 16512 32896 12416 41088 0 53384 12288 0 8192 0 0 0 0 0 0 1 0 0 0 0
+PASS 7 "block7_swin_body_1" "../assets/spv/6a1e52e7061a4a3ca10a102466a56f67d8aaf1cac2975c98067724a7b81a75ab__f04-8aa2595a969b.spv" 32 8192 7 32 43 24 1
+BIND 0 30 0 107024
+BIND 1 31 0 32784
+BIND 2 26 0 8257536
+BIND 3 32 0 8257536
+BIND 4 33 0 229376
+BIND 5 34 0 8454144
+BIND 6 35 0 8454144
+PUSH 84 48 4294967295 0 43 24 0 0 0 0 0 0 16512 32896 12416 41088 0 53384 12288 0 8192 0 0 0 0 0 0 1 0 0 0 0
+PASS 7 "block7_swin_body_3" "../assets/spv/8e5728f5c1db3ba4d478e6d31ffcf428c7d4d04f7cd589b541e653f83d520564__c64-attention-wo.spv" 32 16384 7 32 43 24 1
+BIND 0 30 0 107024
+BIND 1 31 0 32784
+BIND 2 26 0 8257536
+BIND 3 32 0 8257536
+BIND 4 33 0 229376
+BIND 5 34 0 8454144
+BIND 6 35 0 8454144
+PUSH 84 48 4294967295 0 43 24 0 0 0 0 0 0 16512 32896 12416 41088 0 53384 12288 0 8192 0 0 0 0 0 0 1 0 0 0 0
+PASS 8 "block8_swin_body_1" "../assets/spv/6a1e52e7061a4a3ca10a102466a56f67d8aaf1cac2975c98067724a7b81a75ab__f04-8aa2595a969b.spv" 32 8192 8 32 42 25 1
+BIND 0 36 0 107024
+BIND 1 37 0 32784
+BIND 2 32 0 8257536
+BIND 3 38 0 8257536
+BIND 4 39 0 229376
+BIND 5 40 0 8601600
+BIND 6 41 0 8601600
+BIND 7 42 0 8601600
+PUSH 84 48 0 4294967295 42 25 0 0 0 0 0 0 16512 32896 12416 41088 0 53384 12288 0 8192 0 0 0 0 0 0 1 0 0 0 0
+PASS 8 "block8_swin_body_3" "../assets/spv/77c63dc928ba73a7cc6c6c29bb9dbcba887223dabcba48c09e89a88877e78e4a__f05-77c63dc928ba.spv" 32 16384 8 32 42 25 1
+BIND 0 36 0 107024
+BIND 1 37 0 32784
+BIND 2 32 0 8257536
+BIND 3 38 0 8257536
+BIND 4 39 0 229376
+BIND 5 40 0 8601600
+BIND 6 41 0 8601600
+BIND 7 42 0 8601600
+PUSH 84 48 0 4294967295 42 25 0 0 0 0 0 0 16512 32896 12416 41088 0 53384 12288 0 8192 0 0 0 0 0 0 1 0 0 0 0
+PASS 8 "f3c64_body_ds" "../assets/spv/3b81c98222fef7841519805f6c06cbfd0329109af74d6666e96427dfb30d6407__f07-e45c8204c243.spv" 32 2048 10 32 42 25 1
+BIND 0 36 0 107024
+BIND 1 37 0 32784
+BIND 2 32 0 8257536
+BIND 3 38 0 8257536
+BIND 4 39 0 229376
+BIND 5 40 0 8601600
+BIND 6 41 0 8601600
+BIND 7 42 0 8601600
+BIND 8 451 0 123648
+BIND 9 45 0 4128768
+PUSH 84 48 0 4294967295 42 25 0 0 0 0 0 0 16512 32896 12416 41088 0 53384 12288 0 8192 168 96 128 64 53632 0 1 168 96 0 0
+PASS 9 "block9_swin_body_1" "../assets/spv/48d675eddb8686b043e6c0f600e89f5e60782050ffb2434edb796011e81861af__f04-958c9719869c.spv" 32 8192 8 32 21 12 2
+BIND 0 43 0 361488
+BIND 1 44 0 65552
+BIND 2 45 0 4128768
+BIND 3 46 0 4128768
+BIND 4 47 0 458752
+BIND 5 48 0 4128768
+BIND 6 49 0 4128768
+BIND 7 50 0 4128768
+PUSH 42 24 0 0 21 12 0 0 0 0 0 0 49408 114944 33024 131328 0 180488 32768 0 16384 0 0 0 0 0 0 1 0 0 0 0
+PASS 9 "block9_swin_body_3" "../assets/spv/75a54dd630d8d2771fa97b41efa1fcf779f498fdab4d31743494205946dda503__f05-3c26fc5338aa.spv" 32 16384 8 32 21 12 2
+BIND 0 43 0 361488
+BIND 1 44 0 65552
+BIND 2 45 0 4128768
+BIND 3 46 0 4128768
+BIND 4 47 0 458752
+BIND 5 48 0 4128768
+BIND 6 49 0 4128768
+BIND 7 50 0 4128768
+PUSH 42 24 0 0 21 12 0 0 0 0 0 0 49408 114944 33024 131328 0 180488 32768 0 16384 0 0 0 0 0 0 1 0 0 0 0
+PASS 9 "block9_swin_body_4" "../assets/spv/7c839f246426e9a5d1ee81aade2b2c5a62a1a8f026999f6a5748d90e03986987__f06-7c839f246426.spv" 32 0 8 32 21 12 1
+BIND 0 43 0 361488
+BIND 1 44 0 65552
+BIND 2 45 0 4128768
+BIND 3 46 0 4128768
+BIND 4 47 0 458752
+BIND 5 48 0 4128768
+BIND 6 49 0 4128768
+BIND 7 50 0 4128768
+PUSH 42 24 0 0 21 12 0 0 0 0 0 0 49408 114944 33024 131328 0 180488 32768 0 16384 0 0 0 0 0 0 1 0 0 0 0
+PASS 10 "block10_swin_body_1" "../assets/spv/48d675eddb8686b043e6c0f600e89f5e60782050ffb2434edb796011e81861af__f04-958c9719869c.spv" 32 8192 8 32 22 13 2
+BIND 0 51 0 361488
+BIND 1 52 0 65552
+BIND 2 46 0 4128768
+BIND 3 53 0 4128768
+BIND 4 54 0 458752
+BIND 5 55 0 4685824
+BIND 6 56 0 4685824
+BIND 7 57 0 4685824
+PUSH 42 24 4294967295 4294967295 22 13 0 0 0 0 0 0 49408 114944 33024 131328 0 180488 32768 0 16384 0 0 0 0 0 0 1 0 0 0 0
+PASS 10 "block10_swin_body_3" "../assets/spv/75a54dd630d8d2771fa97b41efa1fcf779f498fdab4d31743494205946dda503__f05-3c26fc5338aa.spv" 32 16384 8 32 22 13 2
+BIND 0 51 0 361488
+BIND 1 52 0 65552
+BIND 2 46 0 4128768
+BIND 3 53 0 4128768
+BIND 4 54 0 458752
+BIND 5 55 0 4685824
+BIND 6 56 0 4685824
+BIND 7 57 0 4685824
+PUSH 42 24 4294967295 4294967295 22 13 0 0 0 0 0 0 49408 114944 33024 131328 0 180488 32768 0 16384 0 0 0 0 0 0 1 0 0 0 0
+PASS 10 "block10_swin_body_4" "../assets/spv/7c839f246426e9a5d1ee81aade2b2c5a62a1a8f026999f6a5748d90e03986987__f06-7c839f246426.spv" 32 0 8 32 22 13 1
+BIND 0 51 0 361488
+BIND 1 52 0 65552
+BIND 2 46 0 4128768
+BIND 3 53 0 4128768
+BIND 4 54 0 458752
+BIND 5 55 0 4685824
+BIND 6 56 0 4685824
+BIND 7 57 0 4685824
+PUSH 42 24 4294967295 4294967295 22 13 0 0 0 0 0 0 49408 114944 33024 131328 0 180488 32768 0 16384 0 0 0 0 0 0 1 0 0 0 0
+PASS 11 "block11_swin_body_1" "../assets/spv/48d675eddb8686b043e6c0f600e89f5e60782050ffb2434edb796011e81861af__f04-958c9719869c.spv" 32 8192 8 32 22 12 2
+BIND 0 58 0 361488
+BIND 1 59 0 65552
+BIND 2 53 0 4128768
+BIND 3 60 0 4128768
+BIND 4 61 0 458752
+BIND 5 62 0 4325376
+BIND 6 63 0 4325376
+BIND 7 64 0 4325376
+PUSH 42 24 4294967295 0 22 12 0 0 0 0 0 0 49408 114944 33024 131328 0 180488 32768 0 16384 0 0 0 0 0 0 1 0 0 0 0
+PASS 11 "block11_swin_body_3" "../assets/spv/75a54dd630d8d2771fa97b41efa1fcf779f498fdab4d31743494205946dda503__f05-3c26fc5338aa.spv" 32 16384 8 32 22 12 2
+BIND 0 58 0 361488
+BIND 1 59 0 65552
+BIND 2 53 0 4128768
+BIND 3 60 0 4128768
+BIND 4 61 0 458752
+BIND 5 62 0 4325376
+BIND 6 63 0 4325376
+BIND 7 64 0 4325376
+PUSH 42 24 4294967295 0 22 12 0 0 0 0 0 0 49408 114944 33024 131328 0 180488 32768 0 16384 0 0 0 0 0 0 1 0 0 0 0
+PASS 11 "block11_swin_body_4" "../assets/spv/7c839f246426e9a5d1ee81aade2b2c5a62a1a8f026999f6a5748d90e03986987__f06-7c839f246426.spv" 32 0 8 32 22 12 1
+BIND 0 58 0 361488
+BIND 1 59 0 65552
+BIND 2 53 0 4128768
+BIND 3 60 0 4128768
+BIND 4 61 0 458752
+BIND 5 62 0 4325376
+BIND 6 63 0 4325376
+BIND 7 64 0 4325376
+PUSH 42 24 4294967295 0 22 12 0 0 0 0 0 0 49408 114944 33024 131328 0 180488 32768 0 16384 0 0 0 0 0 0 1 0 0 0 0
+PASS 12 "block12_swin_body_1" "../assets/spv/48d675eddb8686b043e6c0f600e89f5e60782050ffb2434edb796011e81861af__f04-958c9719869c.spv" 32 8192 8 32 21 13 2
+BIND 0 65 0 361488
+BIND 1 66 0 65552
+BIND 2 60 0 4128768
+BIND 3 67 0 4128768
+BIND 4 68 0 458752
+BIND 5 69 0 4472832
+BIND 6 70 0 4472832
+BIND 7 71 0 4472832
+PUSH 42 24 0 4294967295 21 13 0 0 0 0 0 0 49408 114944 33024 131328 0 180488 32768 0 16384 0 0 0 0 0 0 1 0 0 0 0
+PASS 12 "block12_swin_body_3" "../assets/spv/75a54dd630d8d2771fa97b41efa1fcf779f498fdab4d31743494205946dda503__f05-3c26fc5338aa.spv" 32 16384 8 32 21 13 2
+BIND 0 65 0 361488
+BIND 1 66 0 65552
+BIND 2 60 0 4128768
+BIND 3 67 0 4128768
+BIND 4 68 0 458752
+BIND 5 69 0 4472832
+BIND 6 70 0 4472832
+BIND 7 71 0 4472832
+PUSH 42 24 0 4294967295 21 13 0 0 0 0 0 0 49408 114944 33024 131328 0 180488 32768 0 16384 0 0 0 0 0 0 1 0 0 0 0
+PASS 12 "block12_swin_body_4" "../assets/spv/7c839f246426e9a5d1ee81aade2b2c5a62a1a8f026999f6a5748d90e03986987__f06-7c839f246426.spv" 32 0 8 32 21 13 1
+BIND 0 65 0 361488
+BIND 1 66 0 65552
+BIND 2 60 0 4128768
+BIND 3 67 0 4128768
+BIND 4 68 0 458752
+BIND 5 69 0 4472832
+BIND 6 70 0 4472832
+BIND 7 71 0 4472832
+PUSH 42 24 0 4294967295 21 13 0 0 0 0 0 0 49408 114944 33024 131328 0 180488 32768 0 16384 0 0 0 0 0 0 1 0 0 0 0
+PASS 13 "block13_swin_body_1" "../assets/spv/48d675eddb8686b043e6c0f600e89f5e60782050ffb2434edb796011e81861af__f04-958c9719869c.spv" 32 8192 8 32 21 12 2
+BIND 0 72 0 361488
+BIND 1 73 0 65552
+BIND 2 67 0 4128768
+BIND 3 74 0 4128768
+BIND 4 75 0 458752
+BIND 5 76 0 4128768
+BIND 6 77 0 4128768
+BIND 7 78 0 4128768
+PUSH 42 24 0 0 21 12 0 0 0 0 0 0 49408 114944 33024 131328 0 180488 32768 0 16384 0 0 0 0 0 0 1 0 0 0 0
+PASS 13 "block13_swin_body_3" "../assets/spv/75a54dd630d8d2771fa97b41efa1fcf779f498fdab4d31743494205946dda503__f05-3c26fc5338aa.spv" 32 16384 8 32 21 12 2
+BIND 0 72 0 361488
+BIND 1 73 0 65552
+BIND 2 67 0 4128768
+BIND 3 74 0 4128768
+BIND 4 75 0 458752
+BIND 5 76 0 4128768
+BIND 6 77 0 4128768
+BIND 7 78 0 4128768
+PUSH 42 24 0 0 21 12 0 0 0 0 0 0 49408 114944 33024 131328 0 180488 32768 0 16384 0 0 0 0 0 0 1 0 0 0 0
+PASS 13 "block13_swin_body_4" "../assets/spv/7c839f246426e9a5d1ee81aade2b2c5a62a1a8f026999f6a5748d90e03986987__f06-7c839f246426.spv" 32 0 8 32 21 12 1
+BIND 0 72 0 361488
+BIND 1 73 0 65552
+BIND 2 67 0 4128768
+BIND 3 74 0 4128768
+BIND 4 75 0 458752
+BIND 5 76 0 4128768
+BIND 6 77 0 4128768
+BIND 7 78 0 4128768
+PUSH 42 24 0 0 21 12 0 0 0 0 0 0 49408 114944 33024 131328 0 180488 32768 0 16384 0 0 0 0 0 0 1 0 0 0 0
+PASS 14 "block14_swin_body_1" "../assets/spv/48d675eddb8686b043e6c0f600e89f5e60782050ffb2434edb796011e81861af__f04-958c9719869c.spv" 32 8192 8 32 22 13 2
+BIND 0 79 0 361232
+BIND 1 80 0 65552
+BIND 2 74 0 4128768
+BIND 3 81 0 4128768
+BIND 4 82 0 458752
+BIND 5 83 0 4685824
+BIND 6 84 0 4685824
+BIND 7 85 0 4685824
+PUSH 42 24 4294967295 4294967295 22 13 0 0 0 0 0 0 49280 114816 32896 131200 0 180360 32768 0 16384 0 0 0 0 0 0 1 0 0 0 0
+PASS 14 "block14_swin_body_3" "../assets/spv/75a54dd630d8d2771fa97b41efa1fcf779f498fdab4d31743494205946dda503__f05-3c26fc5338aa.spv" 32 16384 8 32 22 13 2
+BIND 0 79 0 361232
+BIND 1 80 0 65552
+BIND 2 74 0 4128768
+BIND 3 81 0 4128768
+BIND 4 82 0 458752
+BIND 5 83 0 4685824
+BIND 6 84 0 4685824
+BIND 7 85 0 4685824
+PUSH 42 24 4294967295 4294967295 22 13 0 0 0 0 0 0 49280 114816 32896 131200 0 180360 32768 0 16384 0 0 0 0 0 0 1 0 0 0 0
+PASS 14 "f3c128_body_ds" "../assets/spv/6b5260f6a2a66f2099f4816aee4b50e60ebc5b72fe266a5118e9670d160bd5ef__f07-af2304e5c6e5.spv" 32 4096 10 32 22 13 1
+BIND 0 79 0 361232
+BIND 1 80 0 65552
+BIND 2 74 0 4128768
+BIND 3 81 0 4128768
+BIND 4 82 0 458752
+BIND 5 83 0 4685824
+BIND 6 84 0 4685824
+BIND 7 85 0 4685824
+BIND 8 453 0 427008
+BIND 9 88 0 2162688
+PUSH 42 24 4294967295 4294967295 22 13 0 0 0 0 0 0 49280 114816 32896 131200 0 180360 32768 0 16384 84 48 256 128 180736 0 1 84 48 0 0
+PASS 15 "block15_swin_body_1" "../assets/spv/1d43e42fe973f02376f5c7f48946540ba2571e4645e14eab86927ab8b1ebb796__f04-dc5f1634de7e.spv" 32 8192 8 32 11 6 4
+BIND 0 480 0 1312288
+BIND 1 87 0 131104
+BIND 2 88 0 2162688
+BIND 3 89 0 2162688
+BIND 4 90 0 917504
+BIND 5 91 0 2162688
+BIND 6 92 0 2162688
+BIND 7 93 0 2162688
+PUSH 21 12 0 0 11 6 0 0 0 0 0 0 164224 426368 98688 459136 0 655752 98304 0 32768 0 0 0 0 0 0 1 0 0 0 0
+PASS 15 "block15_swin_body_3" "../assets/spv/a59b807436e9b3dbb3ea891d4efdf58e87272c863627cee42f10a25629c2d719__f05-236aad961967.spv" 32 16384 8 32 11 6 4
+BIND 0 480 0 1312288
+BIND 1 87 0 131104
+BIND 2 88 0 2162688
+BIND 3 89 0 2162688
+BIND 4 90 0 917504
+BIND 5 91 0 2162688
+BIND 6 92 0 2162688
+BIND 7 93 0 2162688
+PUSH 21 12 0 0 11 6 0 0 0 0 0 0 164224 426368 98688 459136 0 655752 98304 0 32768 0 0 0 0 0 0 1 0 0 0 0
+PASS 15 "block15_swin_body_4" "../assets/spv/10cfd7d20aaa75949cd590ef5dc5bcc47e80634c4ce651ec957fce923136668c__f06-8f592cf9576f.spv" 32 0 8 32 11 6 1
+BIND 0 480 0 1312288
+BIND 1 87 0 131104
+BIND 2 88 0 2162688
+BIND 3 89 0 2162688
+BIND 4 90 0 917504
+BIND 5 91 0 2162688
+BIND 6 92 0 2162688
+BIND 7 93 0 2162688
+PUSH 21 12 0 0 11 6 0 0 0 0 0 0 164224 426368 98688 459136 0 655752 98304 0 32768 0 0 0 0 0 0 1 0 0 0 0
+PASS 16 "block16_swin_body_1" "../assets/spv/1d43e42fe973f02376f5c7f48946540ba2571e4645e14eab86927ab8b1ebb796__f04-dc5f1634de7e.spv" 32 8192 8 32 11 7 4
+BIND 0 481 0 1312288
+BIND 1 95 0 131104
+BIND 2 89 0 2162688
+BIND 3 96 0 2162688
+BIND 4 97 0 917504
+BIND 5 98 0 2523136
+BIND 6 99 0 2523136
+BIND 7 100 0 2523136
+PUSH 21 12 4294967295 4294967295 11 7 0 0 0 0 0 0 164224 426368 98688 459136 0 655752 98304 0 32768 0 0 0 0 0 0 1 0 0 0 0
+PASS 16 "block16_swin_body_3" "../assets/spv/a59b807436e9b3dbb3ea891d4efdf58e87272c863627cee42f10a25629c2d719__f05-236aad961967.spv" 32 16384 8 32 11 7 4
+BIND 0 481 0 1312288
+BIND 1 95 0 131104
+BIND 2 89 0 2162688
+BIND 3 96 0 2162688
+BIND 4 97 0 917504
+BIND 5 98 0 2523136
+BIND 6 99 0 2523136
+BIND 7 100 0 2523136
+PUSH 21 12 4294967295 4294967295 11 7 0 0 0 0 0 0 164224 426368 98688 459136 0 655752 98304 0 32768 0 0 0 0 0 0 1 0 0 0 0
+PASS 16 "block16_swin_body_4" "../assets/spv/10cfd7d20aaa75949cd590ef5dc5bcc47e80634c4ce651ec957fce923136668c__f06-8f592cf9576f.spv" 32 0 8 32 11 7 1
+BIND 0 481 0 1312288
+BIND 1 95 0 131104
+BIND 2 89 0 2162688
+BIND 3 96 0 2162688
+BIND 4 97 0 917504
+BIND 5 98 0 2523136
+BIND 6 99 0 2523136
+BIND 7 100 0 2523136
+PUSH 21 12 4294967295 4294967295 11 7 0 0 0 0 0 0 164224 426368 98688 459136 0 655752 98304 0 32768 0 0 0 0 0 0 1 0 0 0 0
+PASS 17 "block17_swin_body_1" "../assets/spv/1d43e42fe973f02376f5c7f48946540ba2571e4645e14eab86927ab8b1ebb796__f04-dc5f1634de7e.spv" 32 8192 8 32 11 6 4
+BIND 0 482 0 1312288
+BIND 1 102 0 131104
+BIND 2 96 0 2162688
+BIND 3 103 0 2162688
+BIND 4 104 0 917504
+BIND 5 105 0 2162688
+BIND 6 106 0 2162688
+BIND 7 107 0 2162688
+PUSH 21 12 4294967295 0 11 6 0 0 0 0 0 0 164224 426368 98688 459136 0 655752 98304 0 32768 0 0 0 0 0 0 1 0 0 0 0
+PASS 17 "block17_swin_body_3" "../assets/spv/a59b807436e9b3dbb3ea891d4efdf58e87272c863627cee42f10a25629c2d719__f05-236aad961967.spv" 32 16384 8 32 11 6 4
+BIND 0 482 0 1312288
+BIND 1 102 0 131104
+BIND 2 96 0 2162688
+BIND 3 103 0 2162688
+BIND 4 104 0 917504
+BIND 5 105 0 2162688
+BIND 6 106 0 2162688
+BIND 7 107 0 2162688
+PUSH 21 12 4294967295 0 11 6 0 0 0 0 0 0 164224 426368 98688 459136 0 655752 98304 0 32768 0 0 0 0 0 0 1 0 0 0 0
+PASS 17 "block17_swin_body_4" "../assets/spv/10cfd7d20aaa75949cd590ef5dc5bcc47e80634c4ce651ec957fce923136668c__f06-8f592cf9576f.spv" 32 0 8 32 11 6 1
+BIND 0 482 0 1312288
+BIND 1 102 0 131104
+BIND 2 96 0 2162688
+BIND 3 103 0 2162688
+BIND 4 104 0 917504
+BIND 5 105 0 2162688
+BIND 6 106 0 2162688
+BIND 7 107 0 2162688
+PUSH 21 12 4294967295 0 11 6 0 0 0 0 0 0 164224 426368 98688 459136 0 655752 98304 0 32768 0 0 0 0 0 0 1 0 0 0 0
+PASS 18 "block18_swin_body_1" "../assets/spv/1d43e42fe973f02376f5c7f48946540ba2571e4645e14eab86927ab8b1ebb796__f04-dc5f1634de7e.spv" 32 8192 8 32 11 7 4
+BIND 0 483 0 1312288
+BIND 1 109 0 131104
+BIND 2 103 0 2162688
+BIND 3 110 0 2162688
+BIND 4 111 0 917504
+BIND 5 112 0 2523136
+BIND 6 113 0 2523136
+BIND 7 114 0 2523136
+PUSH 21 12 0 4294967295 11 7 0 0 0 0 0 0 164224 426368 98688 459136 0 655752 98304 0 32768 0 0 0 0 0 0 1 0 0 0 0
+PASS 18 "block18_swin_body_3" "../assets/spv/a59b807436e9b3dbb3ea891d4efdf58e87272c863627cee42f10a25629c2d719__f05-236aad961967.spv" 32 16384 8 32 11 7 4
+BIND 0 483 0 1312288
+BIND 1 109 0 131104
+BIND 2 103 0 2162688
+BIND 3 110 0 2162688
+BIND 4 111 0 917504
+BIND 5 112 0 2523136
+BIND 6 113 0 2523136
+BIND 7 114 0 2523136
+PUSH 21 12 0 4294967295 11 7 0 0 0 0 0 0 164224 426368 98688 459136 0 655752 98304 0 32768 0 0 0 0 0 0 1 0 0 0 0
+PASS 18 "block18_swin_body_4" "../assets/spv/10cfd7d20aaa75949cd590ef5dc5bcc47e80634c4ce651ec957fce923136668c__f06-8f592cf9576f.spv" 32 0 8 32 11 7 1
+BIND 0 483 0 1312288
+BIND 1 109 0 131104
+BIND 2 103 0 2162688
+BIND 3 110 0 2162688
+BIND 4 111 0 917504
+BIND 5 112 0 2523136
+BIND 6 113 0 2523136
+BIND 7 114 0 2523136
+PUSH 21 12 0 4294967295 11 7 0 0 0 0 0 0 164224 426368 98688 459136 0 655752 98304 0 32768 0 0 0 0 0 0 1 0 0 0 0
+PASS 19 "block19_swin_body_1" "../assets/spv/1d43e42fe973f02376f5c7f48946540ba2571e4645e14eab86927ab8b1ebb796__f04-dc5f1634de7e.spv" 32 8192 8 32 11 6 4
+BIND 0 484 0 1312288
+BIND 1 116 0 131104
+BIND 2 110 0 2162688
+BIND 3 117 0 2162688
+BIND 4 118 0 917504
+BIND 5 119 0 2162688
+BIND 6 120 0 2162688
+BIND 7 121 0 2162688
+PUSH 21 12 0 0 11 6 0 0 0 0 0 0 164224 426368 98688 459136 0 655752 98304 0 32768 0 0 0 0 0 0 1 0 0 0 0
+PASS 19 "block19_swin_body_3" "../assets/spv/a59b807436e9b3dbb3ea891d4efdf58e87272c863627cee42f10a25629c2d719__f05-236aad961967.spv" 32 16384 8 32 11 6 4
+BIND 0 484 0 1312288
+BIND 1 116 0 131104
+BIND 2 110 0 2162688
+BIND 3 117 0 2162688
+BIND 4 118 0 917504
+BIND 5 119 0 2162688
+BIND 6 120 0 2162688
+BIND 7 121 0 2162688
+PUSH 21 12 0 0 11 6 0 0 0 0 0 0 164224 426368 98688 459136 0 655752 98304 0 32768 0 0 0 0 0 0 1 0 0 0 0
+PASS 19 "block19_swin_body_4" "../assets/spv/10cfd7d20aaa75949cd590ef5dc5bcc47e80634c4ce651ec957fce923136668c__f06-8f592cf9576f.spv" 32 0 8 32 11 6 1
+BIND 0 484 0 1312288
+BIND 1 116 0 131104
+BIND 2 110 0 2162688
+BIND 3 117 0 2162688
+BIND 4 118 0 917504
+BIND 5 119 0 2162688
+BIND 6 120 0 2162688
+BIND 7 121 0 2162688
+PUSH 21 12 0 0 11 6 0 0 0 0 0 0 164224 426368 98688 459136 0 655752 98304 0 32768 0 0 0 0 0 0 1 0 0 0 0
+PASS 20 "block20_swin_body_1" "../assets/spv/1d43e42fe973f02376f5c7f48946540ba2571e4645e14eab86927ab8b1ebb796__f04-dc5f1634de7e.spv" 32 8192 8 32 11 7 4
+BIND 0 485 0 1312288
+BIND 1 123 0 131104
+BIND 2 117 0 2162688
+BIND 3 124 0 2162688
+BIND 4 125 0 917504
+BIND 5 126 0 2523136
+BIND 6 127 0 2523136
+BIND 7 128 0 2523136
+PUSH 21 12 4294967295 4294967295 11 7 0 0 0 0 0 0 164224 426368 98688 459136 0 655752 98304 0 32768 0 0 0 0 0 0 1 0 0 0 0
+PASS 20 "block20_swin_body_3" "../assets/spv/a59b807436e9b3dbb3ea891d4efdf58e87272c863627cee42f10a25629c2d719__f05-236aad961967.spv" 32 16384 8 32 11 7 4
+BIND 0 485 0 1312288
+BIND 1 123 0 131104
+BIND 2 117 0 2162688
+BIND 3 124 0 2162688
+BIND 4 125 0 917504
+BIND 5 126 0 2523136
+BIND 6 127 0 2523136
+BIND 7 128 0 2523136
+PUSH 21 12 4294967295 4294967295 11 7 0 0 0 0 0 0 164224 426368 98688 459136 0 655752 98304 0 32768 0 0 0 0 0 0 1 0 0 0 0
+PASS 20 "block20_swin_body_4" "../assets/spv/10cfd7d20aaa75949cd590ef5dc5bcc47e80634c4ce651ec957fce923136668c__f06-8f592cf9576f.spv" 32 0 8 32 11 7 1
+BIND 0 485 0 1312288
+BIND 1 123 0 131104
+BIND 2 117 0 2162688
+BIND 3 124 0 2162688
+BIND 4 125 0 917504
+BIND 5 126 0 2523136
+BIND 6 127 0 2523136
+BIND 7 128 0 2523136
+PUSH 21 12 4294967295 4294967295 11 7 0 0 0 0 0 0 164224 426368 98688 459136 0 655752 98304 0 32768 0 0 0 0 0 0 1 0 0 0 0
+PASS 21 "block21_swin_body_1" "../assets/spv/1d43e42fe973f02376f5c7f48946540ba2571e4645e14eab86927ab8b1ebb796__f04-dc5f1634de7e.spv" 32 8192 8 32 11 6 4
+BIND 0 486 0 1312288
+BIND 1 130 0 131104
+BIND 2 124 0 2162688
+BIND 3 131 0 2162688
+BIND 4 132 0 917504
+BIND 5 133 0 2162688
+BIND 6 134 0 2162688
+BIND 7 135 0 2162688
+PUSH 21 12 4294967295 0 11 6 0 0 0 0 0 0 164224 426368 98688 459136 0 655752 98304 0 32768 0 0 0 0 0 0 1 0 0 0 0
+PASS 21 "block21_swin_body_3" "../assets/spv/a59b807436e9b3dbb3ea891d4efdf58e87272c863627cee42f10a25629c2d719__f05-236aad961967.spv" 32 16384 8 32 11 6 4
+BIND 0 486 0 1312288
+BIND 1 130 0 131104
+BIND 2 124 0 2162688
+BIND 3 131 0 2162688
+BIND 4 132 0 917504
+BIND 5 133 0 2162688
+BIND 6 134 0 2162688
+BIND 7 135 0 2162688
+PUSH 21 12 4294967295 0 11 6 0 0 0 0 0 0 164224 426368 98688 459136 0 655752 98304 0 32768 0 0 0 0 0 0 1 0 0 0 0
+PASS 21 "block21_swin_body_4" "../assets/spv/10cfd7d20aaa75949cd590ef5dc5bcc47e80634c4ce651ec957fce923136668c__f06-8f592cf9576f.spv" 32 0 8 32 11 6 1
+BIND 0 486 0 1312288
+BIND 1 130 0 131104
+BIND 2 124 0 2162688
+BIND 3 131 0 2162688
+BIND 4 132 0 917504
+BIND 5 133 0 2162688
+BIND 6 134 0 2162688
+BIND 7 135 0 2162688
+PUSH 21 12 4294967295 0 11 6 0 0 0 0 0 0 164224 426368 98688 459136 0 655752 98304 0 32768 0 0 0 0 0 0 1 0 0 0 0
+PASS 22 "block22_swin_body_1" "../assets/spv/1d43e42fe973f02376f5c7f48946540ba2571e4645e14eab86927ab8b1ebb796__f04-dc5f1634de7e.spv" 32 8192 8 32 11 7 4
+BIND 0 136 0 1312032
+BIND 1 137 0 131104
+BIND 2 131 0 2162688
+BIND 3 138 0 2162688
+BIND 4 139 0 917504
+BIND 5 140 0 2523136
+BIND 6 141 0 2523136
+BIND 7 142 0 2523136
+PUSH 21 12 0 4294967295 11 7 0 0 0 0 0 0 164096 426240 98560 459008 0 655624 98304 0 32768 0 0 0 0 0 0 1 0 0 0 0
+PASS 22 "block22_swin_body_3" "../assets/spv/a59b807436e9b3dbb3ea891d4efdf58e87272c863627cee42f10a25629c2d719__f05-236aad961967.spv" 32 16384 8 32 11 7 4
+BIND 0 136 0 1312032
+BIND 1 137 0 131104
+BIND 2 131 0 2162688
+BIND 3 138 0 2162688
+BIND 4 139 0 917504
+BIND 5 140 0 2523136
+BIND 6 141 0 2523136
+BIND 7 142 0 2523136
+PUSH 21 12 0 4294967295 11 7 0 0 0 0 0 0 164096 426240 98560 459008 0 655624 98304 0 32768 0 0 0 0 0 0 1 0 0 0 0
+PASS 22 "f3c256_body_ds" "../assets/spv/c2297c97fbc633a5f877b8126ebe9c192b13211a8f6b05c850212f29a1c14664__f07-da0ee2d2f81b.spv" 32 45056 10 32 11 7 1
+BIND 0 136 0 1312032
+BIND 1 137 0 131104
+BIND 2 131 0 2162688
+BIND 3 138 0 2162688
+BIND 4 139 0 917504
+BIND 5 140 0 2523136
+BIND 6 141 0 2523136
+BIND 7 142 0 2523136
+BIND 8 455 0 1574400
+BIND 9 292 0 1179648
+PUSH 21 12 0 4294967295 11 7 0 0 0 0 0 0 164096 426240 98560 459008 0 655624 98304 0 32768 44 24 512 256 656128 0 1 42 24 0 0
+PASS 23 "split16_b23_l0" "../assets/spv/1302caadac8865422d7688e3f9a99e322d00e744aad84de8ea93c14746df0915__f08-32291c7ea61b.spv" 32 8192 10 32 66 2 1
+BIND 0 286 0 3672064
+BIND 1 287 0 262208
+BIND 2 292 0 1179648
+BIND 3 288 0 1179648
+BIND 4 289 0 1179648
+BIND 5 290 0 1179648
+BIND 6 291 0 1179648
+BIND 7 285 0 4
+BIND 8 285 0 4
+BIND 9 284 0 4
+PUSH 44 24 1152 0 6 3 0 0 0 262144 393216 524288 786432 786944 1573376 1835520 0 65536 0 0 0 0 589824 2949120 5308416 0 0 0 24 12 384 0
+PASS 24 "split16_b23_l1" "../assets/spv/05439e1dfb4a8a5c680b42b130ff7adc51df8bf782fdbbf600ab3705939626f2__f09-l1-n32.spv" 32 16384 10 32 66 2 1
+BIND 0 286 0 3672064
+BIND 1 287 0 262208
+BIND 2 292 0 1179648
+BIND 3 288 0 1179648
+BIND 4 289 0 1179648
+BIND 5 290 0 1179648
+BIND 6 291 0 1179648
+BIND 7 285 0 4
+BIND 8 285 0 4
+BIND 9 284 0 4
+PUSH 44 24 1152 0 6 3 0 0 0 262144 393216 524288 786432 786944 1573376 1835520 0 65536 0 0 0 0 589824 2949120 5308416 0 0 0 24 12 384 0
+PASS 25 "split16_b23_l2" "../assets/spv/228dee8a437dd0827c4c7bc770707e645c753d493252fdda0907283889a9eb0e__f10-228dee8a437d.spv" 32 20480 10 32 6 3 16
+BIND 0 286 0 3672064
+BIND 1 287 0 262208
+BIND 2 292 0 1179648
+BIND 3 288 0 1179648
+BIND 4 289 0 1179648
+BIND 5 290 0 1179648
+BIND 6 291 0 1179648
+BIND 7 285 0 4
+BIND 8 285 0 4
+BIND 9 284 0 4
+PUSH 44 24 1152 0 6 3 0 0 0 262144 393216 524288 786432 786944 1573376 1835520 0 65536 0 0 0 0 589824 2949120 5308416 0 0 0 24 12 384 0
+PASS 26 "split16_b23_l3" "../assets/spv/cc70e2d68b85c1d3ba2cff1e22e5dbb32562bdc836e4d0651af889da5ddd0015__f11-cc70e2d68b85.spv" 32 0 10 32 33 8 1
+BIND 0 286 0 3672064
+BIND 1 287 0 262208
+BIND 2 292 0 1179648
+BIND 3 288 0 1179648
+BIND 4 289 0 1179648
+BIND 5 290 0 1179648
+BIND 6 291 0 1179648
+BIND 7 285 0 4
+BIND 8 285 0 4
+BIND 9 284 0 4
+PUSH 44 24 1152 0 6 3 0 0 0 262144 393216 524288 786432 786944 1573376 1835520 0 65536 0 0 0 0 589824 2949120 5308416 0 0 0 24 12 384 0
+PASS 27 "split16_b24_l0" "../assets/spv/1302caadac8865422d7688e3f9a99e322d00e744aad84de8ea93c14746df0915__f08-32291c7ea61b.spv" 32 8192 10 32 66 2 1
+BIND 0 293 0 3672064
+BIND 1 294 0 262208
+BIND 2 291 0 1179648
+BIND 3 295 0 1179648
+BIND 4 296 0 1179648
+BIND 5 297 0 1179648
+BIND 6 298 0 1179648
+BIND 7 285 0 4
+BIND 8 285 0 4
+BIND 9 284 0 4
+PUSH 44 24 1152 0 6 4 4294967295 4294967295 0 262144 393216 524288 786432 786944 1573376 1835520 0 65536 0 0 0 0 589824 2949120 5308416 0 0 0 24 12 384 0
+PASS 28 "split16_b24_l1" "../assets/spv/05439e1dfb4a8a5c680b42b130ff7adc51df8bf782fdbbf600ab3705939626f2__f09-l1-n32.spv" 32 16384 10 32 66 2 1
+BIND 0 293 0 3672064
+BIND 1 294 0 262208
+BIND 2 291 0 1179648
+BIND 3 295 0 1179648
+BIND 4 296 0 1179648
+BIND 5 297 0 1179648
+BIND 6 298 0 1179648
+BIND 7 285 0 4
+BIND 8 285 0 4
+BIND 9 284 0 4
+PUSH 44 24 1152 0 6 4 4294967295 4294967295 0 262144 393216 524288 786432 786944 1573376 1835520 0 65536 0 0 0 0 589824 2949120 5308416 0 0 0 24 12 384 0
+PASS 29 "split16_b24_l2" "../assets/spv/228dee8a437dd0827c4c7bc770707e645c753d493252fdda0907283889a9eb0e__f10-228dee8a437d.spv" 32 20480 10 32 6 4 16
+BIND 0 293 0 3672064
+BIND 1 294 0 262208
+BIND 2 291 0 1179648
+BIND 3 295 0 1179648
+BIND 4 296 0 1179648
+BIND 5 297 0 1179648
+BIND 6 298 0 1179648
+BIND 7 285 0 4
+BIND 8 285 0 4
+BIND 9 284 0 4
+PUSH 44 24 1152 0 6 4 4294967295 4294967295 0 262144 393216 524288 786432 786944 1573376 1835520 0 65536 0 0 0 0 589824 2949120 5308416 0 0 0 24 12 384 0
+PASS 30 "split16_b24_l3" "../assets/spv/cc70e2d68b85c1d3ba2cff1e22e5dbb32562bdc836e4d0651af889da5ddd0015__f11-cc70e2d68b85.spv" 32 0 10 32 33 8 1
+BIND 0 293 0 3672064
+BIND 1 294 0 262208
+BIND 2 291 0 1179648
+BIND 3 295 0 1179648
+BIND 4 296 0 1179648
+BIND 5 297 0 1179648
+BIND 6 298 0 1179648
+BIND 7 285 0 4
+BIND 8 285 0 4
+BIND 9 284 0 4
+PUSH 44 24 1152 0 6 4 4294967295 4294967295 0 262144 393216 524288 786432 786944 1573376 1835520 0 65536 0 0 0 0 589824 2949120 5308416 0 0 0 24 12 384 0
+PASS 31 "split16_b25_l0" "../assets/spv/1302caadac8865422d7688e3f9a99e322d00e744aad84de8ea93c14746df0915__f08-32291c7ea61b.spv" 32 8192 10 32 66 2 1
+BIND 0 299 0 3672064
+BIND 1 300 0 262208
+BIND 2 298 0 1179648
+BIND 3 301 0 1179648
+BIND 4 302 0 1179648
+BIND 5 303 0 1179648
+BIND 6 304 0 1179648
+BIND 7 285 0 4
+BIND 8 285 0 4
+BIND 9 284 0 4
+PUSH 44 24 1152 0 6 3 4294967295 0 0 262144 393216 524288 786432 786944 1573376 1835520 0 65536 0 0 0 0 589824 2949120 5308416 0 0 0 24 12 384 0
+PASS 32 "split16_b25_l1" "../assets/spv/05439e1dfb4a8a5c680b42b130ff7adc51df8bf782fdbbf600ab3705939626f2__f09-l1-n32.spv" 32 16384 10 32 66 2 1
+BIND 0 299 0 3672064
+BIND 1 300 0 262208
+BIND 2 298 0 1179648
+BIND 3 301 0 1179648
+BIND 4 302 0 1179648
+BIND 5 303 0 1179648
+BIND 6 304 0 1179648
+BIND 7 285 0 4
+BIND 8 285 0 4
+BIND 9 284 0 4
+PUSH 44 24 1152 0 6 3 4294967295 0 0 262144 393216 524288 786432 786944 1573376 1835520 0 65536 0 0 0 0 589824 2949120 5308416 0 0 0 24 12 384 0
+PASS 33 "split16_b25_l2" "../assets/spv/228dee8a437dd0827c4c7bc770707e645c753d493252fdda0907283889a9eb0e__f10-228dee8a437d.spv" 32 20480 10 32 6 3 16
+BIND 0 299 0 3672064
+BIND 1 300 0 262208
+BIND 2 298 0 1179648
+BIND 3 301 0 1179648
+BIND 4 302 0 1179648
+BIND 5 303 0 1179648
+BIND 6 304 0 1179648
+BIND 7 285 0 4
+BIND 8 285 0 4
+BIND 9 284 0 4
+PUSH 44 24 1152 0 6 3 4294967295 0 0 262144 393216 524288 786432 786944 1573376 1835520 0 65536 0 0 0 0 589824 2949120 5308416 0 0 0 24 12 384 0
+PASS 34 "split16_b25_l3" "../assets/spv/cc70e2d68b85c1d3ba2cff1e22e5dbb32562bdc836e4d0651af889da5ddd0015__f11-cc70e2d68b85.spv" 32 0 10 32 33 8 1
+BIND 0 299 0 3672064
+BIND 1 300 0 262208
+BIND 2 298 0 1179648
+BIND 3 301 0 1179648
+BIND 4 302 0 1179648
+BIND 5 303 0 1179648
+BIND 6 304 0 1179648
+BIND 7 285 0 4
+BIND 8 285 0 4
+BIND 9 284 0 4
+PUSH 44 24 1152 0 6 3 4294967295 0 0 262144 393216 524288 786432 786944 1573376 1835520 0 65536 0 0 0 0 589824 2949120 5308416 0 0 0 24 12 384 0
+PASS 35 "split16_b26_l0" "../assets/spv/1302caadac8865422d7688e3f9a99e322d00e744aad84de8ea93c14746df0915__f08-32291c7ea61b.spv" 32 8192 10 32 66 2 1
+BIND 0 305 0 3672064
+BIND 1 306 0 262208
+BIND 2 304 0 1179648
+BIND 3 307 0 1179648
+BIND 4 308 0 1179648
+BIND 5 309 0 1179648
+BIND 6 310 0 1179648
+BIND 7 285 0 4
+BIND 8 285 0 4
+BIND 9 284 0 4
+PUSH 44 24 1152 0 6 4 0 4294967295 0 262144 393216 524288 786432 786944 1573376 1835520 0 65536 0 0 0 0 589824 2949120 5308416 0 0 0 24 12 384 0
+PASS 36 "split16_b26_l1" "../assets/spv/05439e1dfb4a8a5c680b42b130ff7adc51df8bf782fdbbf600ab3705939626f2__f09-l1-n32.spv" 32 16384 10 32 66 2 1
+BIND 0 305 0 3672064
+BIND 1 306 0 262208
+BIND 2 304 0 1179648
+BIND 3 307 0 1179648
+BIND 4 308 0 1179648
+BIND 5 309 0 1179648
+BIND 6 310 0 1179648
+BIND 7 285 0 4
+BIND 8 285 0 4
+BIND 9 284 0 4
+PUSH 44 24 1152 0 6 4 0 4294967295 0 262144 393216 524288 786432 786944 1573376 1835520 0 65536 0 0 0 0 589824 2949120 5308416 0 0 0 24 12 384 0
+PASS 37 "split16_b26_l2" "../assets/spv/228dee8a437dd0827c4c7bc770707e645c753d493252fdda0907283889a9eb0e__f10-228dee8a437d.spv" 32 20480 10 32 6 4 16
+BIND 0 305 0 3672064
+BIND 1 306 0 262208
+BIND 2 304 0 1179648
+BIND 3 307 0 1179648
+BIND 4 308 0 1179648
+BIND 5 309 0 1179648
+BIND 6 310 0 1179648
+BIND 7 285 0 4
+BIND 8 285 0 4
+BIND 9 284 0 4
+PUSH 44 24 1152 0 6 4 0 4294967295 0 262144 393216 524288 786432 786944 1573376 1835520 0 65536 0 0 0 0 589824 2949120 5308416 0 0 0 24 12 384 0
+PASS 38 "split16_b26_l3" "../assets/spv/cc70e2d68b85c1d3ba2cff1e22e5dbb32562bdc836e4d0651af889da5ddd0015__f11-cc70e2d68b85.spv" 32 0 10 32 33 8 1
+BIND 0 305 0 3672064
+BIND 1 306 0 262208
+BIND 2 304 0 1179648
+BIND 3 307 0 1179648
+BIND 4 308 0 1179648
+BIND 5 309 0 1179648
+BIND 6 310 0 1179648
+BIND 7 285 0 4
+BIND 8 285 0 4
+BIND 9 284 0 4
+PUSH 44 24 1152 0 6 4 0 4294967295 0 262144 393216 524288 786432 786944 1573376 1835520 0 65536 0 0 0 0 589824 2949120 5308416 0 0 0 24 12 384 0
+PASS 39 "split16_b27_l0" "../assets/spv/1302caadac8865422d7688e3f9a99e322d00e744aad84de8ea93c14746df0915__f08-32291c7ea61b.spv" 32 8192 10 32 66 2 1
+BIND 0 311 0 3672064
+BIND 1 312 0 262208
+BIND 2 310 0 1179648
+BIND 3 313 0 1179648
+BIND 4 314 0 1179648
+BIND 5 315 0 1179648
+BIND 6 316 0 1179648
+BIND 7 285 0 4
+BIND 8 285 0 4
+BIND 9 284 0 4
+PUSH 44 24 1152 0 6 3 0 0 0 262144 393216 524288 786432 786944 1573376 1835520 0 65536 0 0 0 0 589824 2949120 5308416 0 0 0 24 12 384 0
+PASS 40 "split16_b27_l1" "../assets/spv/05439e1dfb4a8a5c680b42b130ff7adc51df8bf782fdbbf600ab3705939626f2__f09-l1-n32.spv" 32 16384 10 32 66 2 1
+BIND 0 311 0 3672064
+BIND 1 312 0 262208
+BIND 2 310 0 1179648
+BIND 3 313 0 1179648
+BIND 4 314 0 1179648
+BIND 5 315 0 1179648
+BIND 6 316 0 1179648
+BIND 7 285 0 4
+BIND 8 285 0 4
+BIND 9 284 0 4
+PUSH 44 24 1152 0 6 3 0 0 0 262144 393216 524288 786432 786944 1573376 1835520 0 65536 0 0 0 0 589824 2949120 5308416 0 0 0 24 12 384 0
+PASS 41 "split16_b27_l2" "../assets/spv/228dee8a437dd0827c4c7bc770707e645c753d493252fdda0907283889a9eb0e__f10-228dee8a437d.spv" 32 20480 10 32 6 3 16
+BIND 0 311 0 3672064
+BIND 1 312 0 262208
+BIND 2 310 0 1179648
+BIND 3 313 0 1179648
+BIND 4 314 0 1179648
+BIND 5 315 0 1179648
+BIND 6 316 0 1179648
+BIND 7 285 0 4
+BIND 8 285 0 4
+BIND 9 284 0 4
+PUSH 44 24 1152 0 6 3 0 0 0 262144 393216 524288 786432 786944 1573376 1835520 0 65536 0 0 0 0 589824 2949120 5308416 0 0 0 24 12 384 0
+PASS 42 "split16_b27_l3" "../assets/spv/cc70e2d68b85c1d3ba2cff1e22e5dbb32562bdc836e4d0651af889da5ddd0015__f11-cc70e2d68b85.spv" 32 0 10 32 33 8 1
+BIND 0 311 0 3672064
+BIND 1 312 0 262208
+BIND 2 310 0 1179648
+BIND 3 313 0 1179648
+BIND 4 314 0 1179648
+BIND 5 315 0 1179648
+BIND 6 316 0 1179648
+BIND 7 285 0 4
+BIND 8 285 0 4
+BIND 9 284 0 4
+PUSH 44 24 1152 0 6 3 0 0 0 262144 393216 524288 786432 786944 1573376 1835520 0 65536 0 0 0 0 589824 2949120 5308416 0 0 0 24 12 384 0
+PASS 43 "split16_b28_l0" "../assets/spv/1302caadac8865422d7688e3f9a99e322d00e744aad84de8ea93c14746df0915__f08-32291c7ea61b.spv" 32 8192 10 32 66 2 1
+BIND 0 317 0 3672064
+BIND 1 318 0 262208
+BIND 2 316 0 1179648
+BIND 3 319 0 1179648
+BIND 4 320 0 1179648
+BIND 5 321 0 1179648
+BIND 6 322 0 1179648
+BIND 7 285 0 4
+BIND 8 285 0 4
+BIND 9 284 0 4
+PUSH 44 24 1152 0 6 4 4294967295 4294967295 0 262144 393216 524288 786432 786944 1573376 1835520 0 65536 0 0 0 0 589824 2949120 5308416 0 0 0 24 12 384 0
+PASS 44 "split16_b28_l1" "../assets/spv/05439e1dfb4a8a5c680b42b130ff7adc51df8bf782fdbbf600ab3705939626f2__f09-l1-n32.spv" 32 16384 10 32 66 2 1
+BIND 0 317 0 3672064
+BIND 1 318 0 262208
+BIND 2 316 0 1179648
+BIND 3 319 0 1179648
+BIND 4 320 0 1179648
+BIND 5 321 0 1179648
+BIND 6 322 0 1179648
+BIND 7 285 0 4
+BIND 8 285 0 4
+BIND 9 284 0 4
+PUSH 44 24 1152 0 6 4 4294967295 4294967295 0 262144 393216 524288 786432 786944 1573376 1835520 0 65536 0 0 0 0 589824 2949120 5308416 0 0 0 24 12 384 0
+PASS 45 "split16_b28_l2" "../assets/spv/228dee8a437dd0827c4c7bc770707e645c753d493252fdda0907283889a9eb0e__f10-228dee8a437d.spv" 32 20480 10 32 6 4 16
+BIND 0 317 0 3672064
+BIND 1 318 0 262208
+BIND 2 316 0 1179648
+BIND 3 319 0 1179648
+BIND 4 320 0 1179648
+BIND 5 321 0 1179648
+BIND 6 322 0 1179648
+BIND 7 285 0 4
+BIND 8 285 0 4
+BIND 9 284 0 4
+PUSH 44 24 1152 0 6 4 4294967295 4294967295 0 262144 393216 524288 786432 786944 1573376 1835520 0 65536 0 0 0 0 589824 2949120 5308416 0 0 0 24 12 384 0
+PASS 46 "split16_b28_l3" "../assets/spv/cc70e2d68b85c1d3ba2cff1e22e5dbb32562bdc836e4d0651af889da5ddd0015__f11-cc70e2d68b85.spv" 32 0 10 32 33 8 1
+BIND 0 317 0 3672064
+BIND 1 318 0 262208
+BIND 2 316 0 1179648
+BIND 3 319 0 1179648
+BIND 4 320 0 1179648
+BIND 5 321 0 1179648
+BIND 6 322 0 1179648
+BIND 7 285 0 4
+BIND 8 285 0 4
+BIND 9 284 0 4
+PUSH 44 24 1152 0 6 4 4294967295 4294967295 0 262144 393216 524288 786432 786944 1573376 1835520 0 65536 0 0 0 0 589824 2949120 5308416 0 0 0 24 12 384 0
+PASS 47 "split16_b29_l0" "../assets/spv/1302caadac8865422d7688e3f9a99e322d00e744aad84de8ea93c14746df0915__f08-32291c7ea61b.spv" 32 8192 10 32 66 2 1
+BIND 0 323 0 3672064
+BIND 1 324 0 262208
+BIND 2 322 0 1179648
+BIND 3 325 0 1179648
+BIND 4 326 0 1179648
+BIND 5 327 0 1179648
+BIND 6 328 0 1179648
+BIND 7 285 0 4
+BIND 8 285 0 4
+BIND 9 284 0 4
+PUSH 44 24 1152 0 6 3 4294967295 0 0 262144 393216 524288 786432 786944 1573376 1835520 0 65536 0 0 0 0 589824 2949120 5308416 0 0 0 24 12 384 0
+PASS 48 "split16_b29_l1" "../assets/spv/05439e1dfb4a8a5c680b42b130ff7adc51df8bf782fdbbf600ab3705939626f2__f09-l1-n32.spv" 32 16384 10 32 66 2 1
+BIND 0 323 0 3672064
+BIND 1 324 0 262208
+BIND 2 322 0 1179648
+BIND 3 325 0 1179648
+BIND 4 326 0 1179648
+BIND 5 327 0 1179648
+BIND 6 328 0 1179648
+BIND 7 285 0 4
+BIND 8 285 0 4
+BIND 9 284 0 4
+PUSH 44 24 1152 0 6 3 4294967295 0 0 262144 393216 524288 786432 786944 1573376 1835520 0 65536 0 0 0 0 589824 2949120 5308416 0 0 0 24 12 384 0
+PASS 49 "split16_b29_l2" "../assets/spv/228dee8a437dd0827c4c7bc770707e645c753d493252fdda0907283889a9eb0e__f10-228dee8a437d.spv" 32 20480 10 32 6 3 16
+BIND 0 323 0 3672064
+BIND 1 324 0 262208
+BIND 2 322 0 1179648
+BIND 3 325 0 1179648
+BIND 4 326 0 1179648
+BIND 5 327 0 1179648
+BIND 6 328 0 1179648
+BIND 7 285 0 4
+BIND 8 285 0 4
+BIND 9 284 0 4
+PUSH 44 24 1152 0 6 3 4294967295 0 0 262144 393216 524288 786432 786944 1573376 1835520 0 65536 0 0 0 0 589824 2949120 5308416 0 0 0 24 12 384 0
+PASS 50 "split16_b29_l3" "../assets/spv/cc70e2d68b85c1d3ba2cff1e22e5dbb32562bdc836e4d0651af889da5ddd0015__f11-cc70e2d68b85.spv" 32 0 10 32 33 8 1
+BIND 0 323 0 3672064
+BIND 1 324 0 262208
+BIND 2 322 0 1179648
+BIND 3 325 0 1179648
+BIND 4 326 0 1179648
+BIND 5 327 0 1179648
+BIND 6 328 0 1179648
+BIND 7 285 0 4
+BIND 8 285 0 4
+BIND 9 284 0 4
+PUSH 44 24 1152 0 6 3 4294967295 0 0 262144 393216 524288 786432 786944 1573376 1835520 0 65536 0 0 0 0 589824 2949120 5308416 0 0 0 24 12 384 0
+PASS 51 "split16_b30_l0" "../assets/spv/1302caadac8865422d7688e3f9a99e322d00e744aad84de8ea93c14746df0915__f08-32291c7ea61b.spv" 32 8192 10 32 66 2 1
+BIND 0 329 0 4720640
+BIND 1 330 0 262208
+BIND 2 328 0 1179648
+BIND 3 331 0 1179648
+BIND 4 332 0 1179648
+BIND 5 333 0 1179648
+BIND 6 334 0 1179648
+BIND 7 335 0 294912
+BIND 8 336 0 786432
+BIND 9 284 0 4
+PUSH 44 24 1152 2 6 4 0 4294967295 0 262144 393216 524288 786432 786944 1573376 1835520 0 65536 1836032 0 0 0 589824 2949120 5308416 0 0 0 24 12 384 0
+PASS 52 "split16_b30_l1" "../assets/spv/05439e1dfb4a8a5c680b42b130ff7adc51df8bf782fdbbf600ab3705939626f2__f09-l1-n32.spv" 32 16384 10 32 66 2 1
+BIND 0 329 0 4720640
+BIND 1 330 0 262208
+BIND 2 328 0 1179648
+BIND 3 331 0 1179648
+BIND 4 332 0 1179648
+BIND 5 333 0 1179648
+BIND 6 334 0 1179648
+BIND 7 335 0 294912
+BIND 8 336 0 786432
+BIND 9 284 0 4
+PUSH 44 24 1152 2 6 4 0 4294967295 0 262144 393216 524288 786432 786944 1573376 1835520 0 65536 1836032 0 0 0 589824 2949120 5308416 0 0 0 24 12 384 0
+PASS 53 "split16_b30_l2" "../assets/spv/228dee8a437dd0827c4c7bc770707e645c753d493252fdda0907283889a9eb0e__f10-228dee8a437d.spv" 32 20480 10 32 6 4 16
+BIND 0 329 0 4720640
+BIND 1 330 0 262208
+BIND 2 328 0 1179648
+BIND 3 331 0 1179648
+BIND 4 332 0 1179648
+BIND 5 333 0 1179648
+BIND 6 334 0 1179648
+BIND 7 335 0 294912
+BIND 8 336 0 786432
+BIND 9 284 0 4
+PUSH 44 24 1152 2 6 4 0 4294967295 0 262144 393216 524288 786432 786944 1573376 1835520 0 65536 1836032 0 0 0 589824 2949120 5308416 0 0 0 24 12 384 0
+PASS 54 "split16_b30_l3" "../assets/spv/d9f2ac3eb45e31d7a3a3600833a33ee5cc5652a5efc3057eb57a6698cdcd9638__f12-d9f2ac3eb45e.spv" 32 0 10 32 66 4 1
+BIND 0 329 0 4720640
+BIND 1 330 0 262208
+BIND 2 328 0 1179648
+BIND 3 331 0 1179648
+BIND 4 332 0 1179648
+BIND 5 333 0 1179648
+BIND 6 334 0 1179648
+BIND 7 335 0 294912
+BIND 8 336 0 786432
+BIND 9 284 0 4
+PUSH 44 24 1152 2 6 4 0 4294967295 0 262144 393216 524288 786432 786944 1573376 1835520 0 65536 1836032 0 0 0 589824 2949120 5308416 0 0 0 24 12 384 0
+PASS 55 "split16_b30_l4" "../assets/spv/7407f93cd5185d7bbba060e3a5fe705d641de31b934e76251527e1674ade62d5__f12-7407f93cd518.spv" 32 0 10 32 18 8 1
+BIND 0 329 0 4720640
+BIND 1 330 0 262208
+BIND 2 328 0 1179648
+BIND 3 331 0 1179648
+BIND 4 332 0 1179648
+BIND 5 333 0 1179648
+BIND 6 334 0 1179648
+BIND 7 335 0 294912
+BIND 8 336 0 786432
+BIND 9 284 0 4
+PUSH 44 24 1152 2 6 4 0 4294967295 0 262144 393216 524288 786432 786944 1573376 1835520 0 65536 1836032 0 0 0 589824 2949120 5308416 0 0 0 24 12 384 0
+PASS 56 "vit_block31_ffn_expand" "../assets/spv/e8747d59afef4bdd97625e4d627b442517a22197c1f98503a51ab3d5bb144fda__f13-e8747d59afef.spv" 32 0 9 32 9 32 1
+BIND 0 392 0 25169920
+BIND 1 393 0 128
+BIND 2 336 0 589824
+BIND 3 387 0 589824
+BIND 4 388 0 2359296
+BIND 5 389 0 589824
+BIND 6 390 0 1769472
+BIND 7 391 0 589824
+BIND 8 386 0 4
+PUSH 288 320 0 0 0 4194304 8388608 11534336 12582912 12583936 0 31 0 1179648 1032192 7962624 10911744 10920960 11215872 0 0 0 0 0 0 0 0 0 22450176 1 0 0
+PASS 57 "vit_block31_ffn_contract" "../assets/spv/c1585d56bd0b0183638172af94cb0f8a22f9d1f6c20d768e9ba60177f767cf71__f13-bc629c9b8e24.spv" 32 0 9 32 5 32 1
+BIND 0 392 0 25169920
+BIND 1 393 0 128
+BIND 2 336 0 589824
+BIND 3 387 0 589824
+BIND 4 388 0 2359296
+BIND 5 389 0 589824
+BIND 6 390 0 1769472
+BIND 7 391 0 589824
+BIND 8 386 0 4
+PUSH 288 320 1 0 0 4194304 8388608 11534336 12582912 12583936 0 31 0 1179648 1032192 7962624 10911744 10920960 11215872 0 0 0 0 0 0 0 0 0 22450176 1 0 0
+PASS 58 "vit_block31_qkv" "../assets/spv/feeedafaedf30b47fe98de1c0e2f5a6dabaf9fa1a5f19f756c3628362e1396d5__f14-72e2df7c7b1e.spv" 32 0 9 32 3 96 1
+BIND 0 392 0 25169920
+BIND 1 393 0 128
+BIND 2 336 0 589824
+BIND 3 387 0 589824
+BIND 4 388 0 2359296
+BIND 5 389 0 589824
+BIND 6 390 0 1769472
+BIND 7 391 0 589824
+BIND 8 386 0 4
+PUSH 288 320 2 0 0 4194304 8388608 11534336 12582912 12583936 0 31 0 1179648 1032192 7962624 10911744 10920960 11215872 0 0 0 0 0 0 0 0 0 22450176 1 0 0
+PASS 59 "vit_block31_attention" "../assets/spv/d98e907d7f37715d4fa48e4d6b559e92fc7ec49ce31633faa1da51f008395197__f15-c9971af497d2.spv" 32 8192 9 32 5 32 1
+BIND 0 392 0 25169920
+BIND 1 393 0 128
+BIND 2 336 0 589824
+BIND 3 387 0 589824
+BIND 4 388 0 2359296
+BIND 5 389 0 589824
+BIND 6 390 0 1769472
+BIND 7 391 0 589824
+BIND 8 386 0 4
+PUSH 288 320 3 0 0 4194304 8388608 11534336 12582912 12583936 0 31 0 1179648 1032192 7962624 10911744 10920960 11215872 0 0 0 0 0 0 0 0 0 22450176 1 0 0
+PASS 60 "vit_block31_projection" "../assets/spv/2039e5c7ab2f77eb7f9702c06d4cd4168c331650a4b2ad899370fd488c540a9f__f16-55e04be51248.spv" 32 0 9 32 3 32 1
+BIND 0 392 0 25169920
+BIND 1 393 0 128
+BIND 2 336 0 589824
+BIND 3 387 0 589824
+BIND 4 388 0 2359296
+BIND 5 389 0 589824
+BIND 6 390 0 1769472
+BIND 7 391 0 589824
+BIND 8 386 0 4
+PUSH 288 320 4 0 0 4194304 8388608 11534336 12582912 12583936 0 31 0 1179648 1032192 7962624 10911744 10920960 11215872 0 0 0 0 0 0 0 0 0 22450176 1 0 0
+PASS 61 "vit_block32_ffn_expand" "../assets/spv/e8747d59afef4bdd97625e4d627b442517a22197c1f98503a51ab3d5bb144fda__f13-e8747d59afef.spv" 32 0 9 32 9 32 1
+BIND 0 399 0 25169920
+BIND 1 400 0 128
+BIND 2 387 0 589824
+BIND 3 394 0 589824
+BIND 4 395 0 2359296
+BIND 5 396 0 589824
+BIND 6 397 0 1769472
+BIND 7 398 0 589824
+BIND 8 386 0 4
+PUSH 288 320 0 0 0 4194304 8388608 11534336 12582912 12583936 0 32 0 1179648 1032192 7962624 10911744 10920960 11215872 0 0 0 0 0 0 0 0 0 22450176 1 0 0
+PASS 62 "vit_block32_ffn_contract" "../assets/spv/c1585d56bd0b0183638172af94cb0f8a22f9d1f6c20d768e9ba60177f767cf71__f13-bc629c9b8e24.spv" 32 0 9 32 5 32 1
+BIND 0 399 0 25169920
+BIND 1 400 0 128
+BIND 2 387 0 589824
+BIND 3 394 0 589824
+BIND 4 395 0 2359296
+BIND 5 396 0 589824
+BIND 6 397 0 1769472
+BIND 7 398 0 589824
+BIND 8 386 0 4
+PUSH 288 320 1 0 0 4194304 8388608 11534336 12582912 12583936 0 32 0 1179648 1032192 7962624 10911744 10920960 11215872 0 0 0 0 0 0 0 0 0 22450176 1 0 0
+PASS 63 "vit_block32_qkv" "../assets/spv/feeedafaedf30b47fe98de1c0e2f5a6dabaf9fa1a5f19f756c3628362e1396d5__f14-72e2df7c7b1e.spv" 32 0 9 32 3 96 1
+BIND 0 399 0 25169920
+BIND 1 400 0 128
+BIND 2 387 0 589824
+BIND 3 394 0 589824
+BIND 4 395 0 2359296
+BIND 5 396 0 589824
+BIND 6 397 0 1769472
+BIND 7 398 0 589824
+BIND 8 386 0 4
+PUSH 288 320 2 0 0 4194304 8388608 11534336 12582912 12583936 0 32 0 1179648 1032192 7962624 10911744 10920960 11215872 0 0 0 0 0 0 0 0 0 22450176 1 0 0
+PASS 64 "vit_block32_attention" "../assets/spv/d98e907d7f37715d4fa48e4d6b559e92fc7ec49ce31633faa1da51f008395197__f15-c9971af497d2.spv" 32 8192 9 32 5 32 1
+BIND 0 399 0 25169920
+BIND 1 400 0 128
+BIND 2 387 0 589824
+BIND 3 394 0 589824
+BIND 4 395 0 2359296
+BIND 5 396 0 589824
+BIND 6 397 0 1769472
+BIND 7 398 0 589824
+BIND 8 386 0 4
+PUSH 288 320 3 0 0 4194304 8388608 11534336 12582912 12583936 0 32 0 1179648 1032192 7962624 10911744 10920960 11215872 0 0 0 0 0 0 0 0 0 22450176 1 0 0
+PASS 65 "vit_block32_projection" "../assets/spv/2039e5c7ab2f77eb7f9702c06d4cd4168c331650a4b2ad899370fd488c540a9f__f16-55e04be51248.spv" 32 0 9 32 3 32 1
+BIND 0 399 0 25169920
+BIND 1 400 0 128
+BIND 2 387 0 589824
+BIND 3 394 0 589824
+BIND 4 395 0 2359296
+BIND 5 396 0 589824
+BIND 6 397 0 1769472
+BIND 7 398 0 589824
+BIND 8 386 0 4
+PUSH 288 320 4 0 0 4194304 8388608 11534336 12582912 12583936 0 32 0 1179648 1032192 7962624 10911744 10920960 11215872 0 0 0 0 0 0 0 0 0 22450176 1 0 0
+PASS 66 "vit_block33_ffn_expand" "../assets/spv/e8747d59afef4bdd97625e4d627b442517a22197c1f98503a51ab3d5bb144fda__f13-e8747d59afef.spv" 32 0 9 32 9 32 1
+BIND 0 406 0 25169920
+BIND 1 407 0 128
+BIND 2 394 0 589824
+BIND 3 401 0 589824
+BIND 4 402 0 2359296
+BIND 5 403 0 589824
+BIND 6 404 0 1769472
+BIND 7 405 0 589824
+BIND 8 386 0 4
+PUSH 288 320 0 0 0 4194304 8388608 11534336 12582912 12583936 0 33 0 1179648 1032192 7962624 10911744 10920960 11215872 0 0 0 0 0 0 0 0 0 22450176 1 0 0
+PASS 67 "vit_block33_ffn_contract" "../assets/spv/c1585d56bd0b0183638172af94cb0f8a22f9d1f6c20d768e9ba60177f767cf71__f13-bc629c9b8e24.spv" 32 0 9 32 5 32 1
+BIND 0 406 0 25169920
+BIND 1 407 0 128
+BIND 2 394 0 589824
+BIND 3 401 0 589824
+BIND 4 402 0 2359296
+BIND 5 403 0 589824
+BIND 6 404 0 1769472
+BIND 7 405 0 589824
+BIND 8 386 0 4
+PUSH 288 320 1 0 0 4194304 8388608 11534336 12582912 12583936 0 33 0 1179648 1032192 7962624 10911744 10920960 11215872 0 0 0 0 0 0 0 0 0 22450176 1 0 0
+PASS 68 "vit_block33_qkv" "../assets/spv/feeedafaedf30b47fe98de1c0e2f5a6dabaf9fa1a5f19f756c3628362e1396d5__f14-72e2df7c7b1e.spv" 32 0 9 32 3 96 1
+BIND 0 406 0 25169920
+BIND 1 407 0 128
+BIND 2 394 0 589824
+BIND 3 401 0 589824
+BIND 4 402 0 2359296
+BIND 5 403 0 589824
+BIND 6 404 0 1769472
+BIND 7 405 0 589824
+BIND 8 386 0 4
+PUSH 288 320 2 0 0 4194304 8388608 11534336 12582912 12583936 0 33 0 1179648 1032192 7962624 10911744 10920960 11215872 0 0 0 0 0 0 0 0 0 22450176 1 0 0
+PASS 69 "vit_block33_attention" "../assets/spv/d98e907d7f37715d4fa48e4d6b559e92fc7ec49ce31633faa1da51f008395197__f15-c9971af497d2.spv" 32 8192 9 32 5 32 1
+BIND 0 406 0 25169920
+BIND 1 407 0 128
+BIND 2 394 0 589824
+BIND 3 401 0 589824
+BIND 4 402 0 2359296
+BIND 5 403 0 589824
+BIND 6 404 0 1769472
+BIND 7 405 0 589824
+BIND 8 386 0 4
+PUSH 288 320 3 0 0 4194304 8388608 11534336 12582912 12583936 0 33 0 1179648 1032192 7962624 10911744 10920960 11215872 0 0 0 0 0 0 0 0 0 22450176 1 0 0
+PASS 70 "vit_block33_projection" "../assets/spv/2039e5c7ab2f77eb7f9702c06d4cd4168c331650a4b2ad899370fd488c540a9f__f16-55e04be51248.spv" 32 0 9 32 3 32 1
+BIND 0 406 0 25169920
+BIND 1 407 0 128
+BIND 2 394 0 589824
+BIND 3 401 0 589824
+BIND 4 402 0 2359296
+BIND 5 403 0 589824
+BIND 6 404 0 1769472
+BIND 7 405 0 589824
+BIND 8 386 0 4
+PUSH 288 320 4 0 0 4194304 8388608 11534336 12582912 12583936 0 33 0 1179648 1032192 7962624 10911744 10920960 11215872 0 0 0 0 0 0 0 0 0 22450176 1 0 0
+PASS 71 "vit_block34_ffn_expand" "../assets/spv/e8747d59afef4bdd97625e4d627b442517a22197c1f98503a51ab3d5bb144fda__f13-e8747d59afef.spv" 32 0 9 32 9 32 1
+BIND 0 413 0 25169920
+BIND 1 414 0 128
+BIND 2 401 0 589824
+BIND 3 408 0 589824
+BIND 4 409 0 2359296
+BIND 5 410 0 589824
+BIND 6 411 0 1769472
+BIND 7 412 0 589824
+BIND 8 386 0 4
+PUSH 288 320 0 0 0 4194304 8388608 11534336 12582912 12583936 0 34 0 1179648 1032192 7962624 10911744 10920960 11215872 0 0 0 0 0 0 0 0 0 22450176 1 0 0
+PASS 72 "vit_block34_ffn_contract" "../assets/spv/c1585d56bd0b0183638172af94cb0f8a22f9d1f6c20d768e9ba60177f767cf71__f13-bc629c9b8e24.spv" 32 0 9 32 5 32 1
+BIND 0 413 0 25169920
+BIND 1 414 0 128
+BIND 2 401 0 589824
+BIND 3 408 0 589824
+BIND 4 409 0 2359296
+BIND 5 410 0 589824
+BIND 6 411 0 1769472
+BIND 7 412 0 589824
+BIND 8 386 0 4
+PUSH 288 320 1 0 0 4194304 8388608 11534336 12582912 12583936 0 34 0 1179648 1032192 7962624 10911744 10920960 11215872 0 0 0 0 0 0 0 0 0 22450176 1 0 0
+PASS 73 "vit_block34_qkv" "../assets/spv/feeedafaedf30b47fe98de1c0e2f5a6dabaf9fa1a5f19f756c3628362e1396d5__f14-72e2df7c7b1e.spv" 32 0 9 32 3 96 1
+BIND 0 413 0 25169920
+BIND 1 414 0 128
+BIND 2 401 0 589824
+BIND 3 408 0 589824
+BIND 4 409 0 2359296
+BIND 5 410 0 589824
+BIND 6 411 0 1769472
+BIND 7 412 0 589824
+BIND 8 386 0 4
+PUSH 288 320 2 0 0 4194304 8388608 11534336 12582912 12583936 0 34 0 1179648 1032192 7962624 10911744 10920960 11215872 0 0 0 0 0 0 0 0 0 22450176 1 0 0
+PASS 74 "vit_block34_attention" "../assets/spv/d98e907d7f37715d4fa48e4d6b559e92fc7ec49ce31633faa1da51f008395197__f15-c9971af497d2.spv" 32 8192 9 32 5 32 1
+BIND 0 413 0 25169920
+BIND 1 414 0 128
+BIND 2 401 0 589824
+BIND 3 408 0 589824
+BIND 4 409 0 2359296
+BIND 5 410 0 589824
+BIND 6 411 0 1769472
+BIND 7 412 0 589824
+BIND 8 386 0 4
+PUSH 288 320 3 0 0 4194304 8388608 11534336 12582912 12583936 0 34 0 1179648 1032192 7962624 10911744 10920960 11215872 0 0 0 0 0 0 0 0 0 22450176 1 0 0
+PASS 75 "vit_block34_projection" "../assets/spv/2039e5c7ab2f77eb7f9702c06d4cd4168c331650a4b2ad899370fd488c540a9f__f16-55e04be51248.spv" 32 0 9 32 3 32 1
+BIND 0 413 0 25169920
+BIND 1 414 0 128
+BIND 2 401 0 589824
+BIND 3 408 0 589824
+BIND 4 409 0 2359296
+BIND 5 410 0 589824
+BIND 6 411 0 1769472
+BIND 7 412 0 589824
+BIND 8 386 0 4
+PUSH 288 320 4 0 0 4194304 8388608 11534336 12582912 12583936 0 34 0 1179648 1032192 7962624 10911744 10920960 11215872 0 0 0 0 0 0 0 0 0 22450176 1 0 0
+PASS 76 "vit_block35_ffn_expand" "../assets/spv/e8747d59afef4bdd97625e4d627b442517a22197c1f98503a51ab3d5bb144fda__f13-e8747d59afef.spv" 32 0 9 32 9 32 1
+BIND 0 420 0 25169920
+BIND 1 421 0 128
+BIND 2 408 0 589824
+BIND 3 415 0 589824
+BIND 4 416 0 2359296
+BIND 5 417 0 589824
+BIND 6 418 0 1769472
+BIND 7 419 0 589824
+BIND 8 386 0 4
+PUSH 288 320 0 0 0 4194304 8388608 11534336 12582912 12583936 0 35 0 1179648 1032192 7962624 10911744 10920960 11215872 0 0 0 0 0 0 0 0 0 22450176 1 0 0
+PASS 77 "vit_block35_ffn_contract" "../assets/spv/c1585d56bd0b0183638172af94cb0f8a22f9d1f6c20d768e9ba60177f767cf71__f13-bc629c9b8e24.spv" 32 0 9 32 5 32 1
+BIND 0 420 0 25169920
+BIND 1 421 0 128
+BIND 2 408 0 589824
+BIND 3 415 0 589824
+BIND 4 416 0 2359296
+BIND 5 417 0 589824
+BIND 6 418 0 1769472
+BIND 7 419 0 589824
+BIND 8 386 0 4
+PUSH 288 320 1 0 0 4194304 8388608 11534336 12582912 12583936 0 35 0 1179648 1032192 7962624 10911744 10920960 11215872 0 0 0 0 0 0 0 0 0 22450176 1 0 0
+PASS 78 "vit_block35_qkv" "../assets/spv/feeedafaedf30b47fe98de1c0e2f5a6dabaf9fa1a5f19f756c3628362e1396d5__f14-72e2df7c7b1e.spv" 32 0 9 32 3 96 1
+BIND 0 420 0 25169920
+BIND 1 421 0 128
+BIND 2 408 0 589824
+BIND 3 415 0 589824
+BIND 4 416 0 2359296
+BIND 5 417 0 589824
+BIND 6 418 0 1769472
+BIND 7 419 0 589824
+BIND 8 386 0 4
+PUSH 288 320 2 0 0 4194304 8388608 11534336 12582912 12583936 0 35 0 1179648 1032192 7962624 10911744 10920960 11215872 0 0 0 0 0 0 0 0 0 22450176 1 0 0
+PASS 79 "vit_block35_attention" "../assets/spv/d98e907d7f37715d4fa48e4d6b559e92fc7ec49ce31633faa1da51f008395197__f15-c9971af497d2.spv" 32 8192 9 32 5 32 1
+BIND 0 420 0 25169920
+BIND 1 421 0 128
+BIND 2 408 0 589824
+BIND 3 415 0 589824
+BIND 4 416 0 2359296
+BIND 5 417 0 589824
+BIND 6 418 0 1769472
+BIND 7 419 0 589824
+BIND 8 386 0 4
+PUSH 288 320 3 0 0 4194304 8388608 11534336 12582912 12583936 0 35 0 1179648 1032192 7962624 10911744 10920960 11215872 0 0 0 0 0 0 0 0 0 22450176 1 0 0
+PASS 80 "vit_block35_projection" "../assets/spv/2039e5c7ab2f77eb7f9702c06d4cd4168c331650a4b2ad899370fd488c540a9f__f16-55e04be51248.spv" 32 0 9 32 3 32 1
+BIND 0 420 0 25169920
+BIND 1 421 0 128
+BIND 2 408 0 589824
+BIND 3 415 0 589824
+BIND 4 416 0 2359296
+BIND 5 417 0 589824
+BIND 6 418 0 1769472
+BIND 7 419 0 589824
+BIND 8 386 0 4
+PUSH 288 320 4 0 0 4194304 8388608 11534336 12582912 12583936 0 35 0 1179648 1032192 7962624 10911744 10920960 11215872 0 0 0 0 0 0 0 0 0 22450176 1 0 0
+PASS 81 "vit_block36_ffn_expand" "../assets/spv/e8747d59afef4bdd97625e4d627b442517a22197c1f98503a51ab3d5bb144fda__f13-e8747d59afef.spv" 32 0 9 32 9 32 1
+BIND 0 427 0 25169920
+BIND 1 428 0 128
+BIND 2 415 0 589824
+BIND 3 422 0 589824
+BIND 4 423 0 2359296
+BIND 5 424 0 589824
+BIND 6 425 0 1769472
+BIND 7 426 0 589824
+BIND 8 386 0 4
+PUSH 288 320 0 0 0 4194304 8388608 11534336 12582912 12583936 0 36 0 1179648 1032192 7962624 10911744 10920960 11215872 0 0 0 0 0 0 0 0 0 22450176 1 0 0
+PASS 82 "vit_block36_ffn_contract" "../assets/spv/c1585d56bd0b0183638172af94cb0f8a22f9d1f6c20d768e9ba60177f767cf71__f13-bc629c9b8e24.spv" 32 0 9 32 5 32 1
+BIND 0 427 0 25169920
+BIND 1 428 0 128
+BIND 2 415 0 589824
+BIND 3 422 0 589824
+BIND 4 423 0 2359296
+BIND 5 424 0 589824
+BIND 6 425 0 1769472
+BIND 7 426 0 589824
+BIND 8 386 0 4
+PUSH 288 320 1 0 0 4194304 8388608 11534336 12582912 12583936 0 36 0 1179648 1032192 7962624 10911744 10920960 11215872 0 0 0 0 0 0 0 0 0 22450176 1 0 0
+PASS 83 "vit_block36_qkv" "../assets/spv/feeedafaedf30b47fe98de1c0e2f5a6dabaf9fa1a5f19f756c3628362e1396d5__f14-72e2df7c7b1e.spv" 32 0 9 32 3 96 1
+BIND 0 427 0 25169920
+BIND 1 428 0 128
+BIND 2 415 0 589824
+BIND 3 422 0 589824
+BIND 4 423 0 2359296
+BIND 5 424 0 589824
+BIND 6 425 0 1769472
+BIND 7 426 0 589824
+BIND 8 386 0 4
+PUSH 288 320 2 0 0 4194304 8388608 11534336 12582912 12583936 0 36 0 1179648 1032192 7962624 10911744 10920960 11215872 0 0 0 0 0 0 0 0 0 22450176 1 0 0
+PASS 84 "vit_block36_attention" "../assets/spv/d98e907d7f37715d4fa48e4d6b559e92fc7ec49ce31633faa1da51f008395197__f15-c9971af497d2.spv" 32 8192 9 32 5 32 1
+BIND 0 427 0 25169920
+BIND 1 428 0 128
+BIND 2 415 0 589824
+BIND 3 422 0 589824
+BIND 4 423 0 2359296
+BIND 5 424 0 589824
+BIND 6 425 0 1769472
+BIND 7 426 0 589824
+BIND 8 386 0 4
+PUSH 288 320 3 0 0 4194304 8388608 11534336 12582912 12583936 0 36 0 1179648 1032192 7962624 10911744 10920960 11215872 0 0 0 0 0 0 0 0 0 22450176 1 0 0
+PASS 85 "vit_block36_projection" "../assets/spv/2039e5c7ab2f77eb7f9702c06d4cd4168c331650a4b2ad899370fd488c540a9f__f16-55e04be51248.spv" 32 0 9 32 3 32 1
+BIND 0 427 0 25169920
+BIND 1 428 0 128
+BIND 2 415 0 589824
+BIND 3 422 0 589824
+BIND 4 423 0 2359296
+BIND 5 424 0 589824
+BIND 6 425 0 1769472
+BIND 7 426 0 589824
+BIND 8 386 0 4
+PUSH 288 320 4 0 0 4194304 8388608 11534336 12582912 12583936 0 36 0 1179648 1032192 7962624 10911744 10920960 11215872 0 0 0 0 0 0 0 0 0 22450176 1 0 0
+PASS 86 "vit_block37_ffn_expand" "../assets/spv/e8747d59afef4bdd97625e4d627b442517a22197c1f98503a51ab3d5bb144fda__f13-e8747d59afef.spv" 32 0 9 32 9 32 1
+BIND 0 434 0 25169920
+BIND 1 435 0 128
+BIND 2 422 0 589824
+BIND 3 429 0 589824
+BIND 4 430 0 2359296
+BIND 5 431 0 589824
+BIND 6 432 0 1769472
+BIND 7 433 0 589824
+BIND 8 386 0 4
+PUSH 288 320 0 0 0 4194304 8388608 11534336 12582912 12583936 0 37 0 1179648 1032192 7962624 10911744 10920960 11215872 0 0 0 0 0 0 0 0 0 22450176 1 0 0
+PASS 87 "vit_block37_ffn_contract" "../assets/spv/c1585d56bd0b0183638172af94cb0f8a22f9d1f6c20d768e9ba60177f767cf71__f13-bc629c9b8e24.spv" 32 0 9 32 5 32 1
+BIND 0 434 0 25169920
+BIND 1 435 0 128
+BIND 2 422 0 589824
+BIND 3 429 0 589824
+BIND 4 430 0 2359296
+BIND 5 431 0 589824
+BIND 6 432 0 1769472
+BIND 7 433 0 589824
+BIND 8 386 0 4
+PUSH 288 320 1 0 0 4194304 8388608 11534336 12582912 12583936 0 37 0 1179648 1032192 7962624 10911744 10920960 11215872 0 0 0 0 0 0 0 0 0 22450176 1 0 0
+PASS 88 "vit_block37_qkv" "../assets/spv/feeedafaedf30b47fe98de1c0e2f5a6dabaf9fa1a5f19f756c3628362e1396d5__f14-72e2df7c7b1e.spv" 32 0 9 32 3 96 1
+BIND 0 434 0 25169920
+BIND 1 435 0 128
+BIND 2 422 0 589824
+BIND 3 429 0 589824
+BIND 4 430 0 2359296
+BIND 5 431 0 589824
+BIND 6 432 0 1769472
+BIND 7 433 0 589824
+BIND 8 386 0 4
+PUSH 288 320 2 0 0 4194304 8388608 11534336 12582912 12583936 0 37 0 1179648 1032192 7962624 10911744 10920960 11215872 0 0 0 0 0 0 0 0 0 22450176 1 0 0
+PASS 89 "vit_block37_attention" "../assets/spv/d98e907d7f37715d4fa48e4d6b559e92fc7ec49ce31633faa1da51f008395197__f15-c9971af497d2.spv" 32 8192 9 32 5 32 1
+BIND 0 434 0 25169920
+BIND 1 435 0 128
+BIND 2 422 0 589824
+BIND 3 429 0 589824
+BIND 4 430 0 2359296
+BIND 5 431 0 589824
+BIND 6 432 0 1769472
+BIND 7 433 0 589824
+BIND 8 386 0 4
+PUSH 288 320 3 0 0 4194304 8388608 11534336 12582912 12583936 0 37 0 1179648 1032192 7962624 10911744 10920960 11215872 0 0 0 0 0 0 0 0 0 22450176 1 0 0
+PASS 90 "vit_block37_projection" "../assets/spv/2039e5c7ab2f77eb7f9702c06d4cd4168c331650a4b2ad899370fd488c540a9f__f16-55e04be51248.spv" 32 0 9 32 3 32 1
+BIND 0 434 0 25169920
+BIND 1 435 0 128
+BIND 2 422 0 589824
+BIND 3 429 0 589824
+BIND 4 430 0 2359296
+BIND 5 431 0 589824
+BIND 6 432 0 1769472
+BIND 7 433 0 589824
+BIND 8 386 0 4
+PUSH 288 320 4 0 0 4194304 8388608 11534336 12582912 12583936 0 37 0 1179648 1032192 7962624 10911744 10920960 11215872 0 0 0 0 0 0 0 0 0 22450176 1 0 0
+PASS 91 "vit_block38_ffn_expand" "../assets/spv/e8747d59afef4bdd97625e4d627b442517a22197c1f98503a51ab3d5bb144fda__f13-e8747d59afef.spv" 32 0 9 32 9 32 1
+BIND 0 441 0 25169920
+BIND 1 442 0 128
+BIND 2 429 0 589824
+BIND 3 436 0 589824
+BIND 4 437 0 2359296
+BIND 5 438 0 589824
+BIND 6 439 0 1769472
+BIND 7 440 0 589824
+BIND 8 386 0 4
+PUSH 288 320 0 0 0 4194304 8388608 11534336 12582912 12583936 0 38 0 1179648 1032192 7962624 10911744 10920960 11215872 0 0 0 0 0 0 0 0 0 22450176 1 0 0
+PASS 92 "vit_block38_ffn_contract" "../assets/spv/c1585d56bd0b0183638172af94cb0f8a22f9d1f6c20d768e9ba60177f767cf71__f13-bc629c9b8e24.spv" 32 0 9 32 5 32 1
+BIND 0 441 0 25169920
+BIND 1 442 0 128
+BIND 2 429 0 589824
+BIND 3 436 0 589824
+BIND 4 437 0 2359296
+BIND 5 438 0 589824
+BIND 6 439 0 1769472
+BIND 7 440 0 589824
+BIND 8 386 0 4
+PUSH 288 320 1 0 0 4194304 8388608 11534336 12582912 12583936 0 38 0 1179648 1032192 7962624 10911744 10920960 11215872 0 0 0 0 0 0 0 0 0 22450176 1 0 0
+PASS 93 "vit_block38_qkv" "../assets/spv/feeedafaedf30b47fe98de1c0e2f5a6dabaf9fa1a5f19f756c3628362e1396d5__f14-72e2df7c7b1e.spv" 32 0 9 32 3 96 1
+BIND 0 441 0 25169920
+BIND 1 442 0 128
+BIND 2 429 0 589824
+BIND 3 436 0 589824
+BIND 4 437 0 2359296
+BIND 5 438 0 589824
+BIND 6 439 0 1769472
+BIND 7 440 0 589824
+BIND 8 386 0 4
+PUSH 288 320 2 0 0 4194304 8388608 11534336 12582912 12583936 0 38 0 1179648 1032192 7962624 10911744 10920960 11215872 0 0 0 0 0 0 0 0 0 22450176 1 0 0
+PASS 94 "vit_block38_attention" "../assets/spv/d98e907d7f37715d4fa48e4d6b559e92fc7ec49ce31633faa1da51f008395197__f15-c9971af497d2.spv" 32 8192 9 32 5 32 1
+BIND 0 441 0 25169920
+BIND 1 442 0 128
+BIND 2 429 0 589824
+BIND 3 436 0 589824
+BIND 4 437 0 2359296
+BIND 5 438 0 589824
+BIND 6 439 0 1769472
+BIND 7 440 0 589824
+BIND 8 386 0 4
+PUSH 288 320 3 0 0 4194304 8388608 11534336 12582912 12583936 0 38 0 1179648 1032192 7962624 10911744 10920960 11215872 0 0 0 0 0 0 0 0 0 22450176 1 0 0
+PASS 95 "vit_block38_projection" "../assets/spv/2039e5c7ab2f77eb7f9702c06d4cd4168c331650a4b2ad899370fd488c540a9f__f16-55e04be51248.spv" 32 0 9 32 3 32 1
+BIND 0 441 0 25169920
+BIND 1 442 0 128
+BIND 2 429 0 589824
+BIND 3 436 0 589824
+BIND 4 437 0 2359296
+BIND 5 438 0 589824
+BIND 6 439 0 1769472
+BIND 7 440 0 589824
+BIND 8 386 0 4
+PUSH 288 320 4 0 0 4194304 8388608 11534336 12582912 12583936 0 38 0 1179648 1032192 7962624 10911744 10920960 11215872 0 0 0 0 0 0 0 0 0 22450176 1 0 0
+PASS 96 "t3_b39_project_blend" "../assets/spv/24f71b5a9202b0a3421d420d6ed3e0ee25d7b7e6a6733ce4f353cd7bb9aacb81__f17-8f3be14045d6.spv" 32 0 8 32 36 16 1
+BIND 0 457 0 1049600
+BIND 1 458 0 4
+BIND 2 436 0 589824
+BIND 3 343 0 1179648
+BIND 4 458 0 4
+BIND 5 458 0 4
+BIND 6 334 0 1179648
+BIND 7 458 0 4
+PUSH 24 12 24 12 1024 512 0 524288 2 0 0 44 24 0 0 0 0 0 0 0 44 24 2 2 0 0 0 0 0 0 0 0
+PASS 97 "split16_b40_l0" "../assets/spv/1302caadac8865422d7688e3f9a99e322d00e744aad84de8ea93c14746df0915__f08-32291c7ea61b.spv" 32 8192 10 32 66 2 1
+BIND 0 337 0 3672064
+BIND 1 338 0 262208
+BIND 2 343 0 1179648
+BIND 3 339 0 1179648
+BIND 4 340 0 1179648
+BIND 5 341 0 1179648
+BIND 6 342 0 1179648
+BIND 7 285 0 4
+BIND 8 285 0 4
+BIND 9 284 0 4
+PUSH 44 24 1152 0 6 3 0 0 0 262144 393216 524288 786432 786944 1573376 1835520 0 65536 0 0 0 0 589824 2949120 5308416 0 0 0 24 12 384 0
+PASS 98 "split16_b40_l1" "../assets/spv/05439e1dfb4a8a5c680b42b130ff7adc51df8bf782fdbbf600ab3705939626f2__f09-l1-n32.spv" 32 16384 10 32 66 2 1
+BIND 0 337 0 3672064
+BIND 1 338 0 262208
+BIND 2 343 0 1179648
+BIND 3 339 0 1179648
+BIND 4 340 0 1179648
+BIND 5 341 0 1179648
+BIND 6 342 0 1179648
+BIND 7 285 0 4
+BIND 8 285 0 4
+BIND 9 284 0 4
+PUSH 44 24 1152 0 6 3 0 0 0 262144 393216 524288 786432 786944 1573376 1835520 0 65536 0 0 0 0 589824 2949120 5308416 0 0 0 24 12 384 0
+PASS 99 "split16_b40_l2" "../assets/spv/228dee8a437dd0827c4c7bc770707e645c753d493252fdda0907283889a9eb0e__f10-228dee8a437d.spv" 32 20480 10 32 6 3 16
+BIND 0 337 0 3672064
+BIND 1 338 0 262208
+BIND 2 343 0 1179648
+BIND 3 339 0 1179648
+BIND 4 340 0 1179648
+BIND 5 341 0 1179648
+BIND 6 342 0 1179648
+BIND 7 285 0 4
+BIND 8 285 0 4
+BIND 9 284 0 4
+PUSH 44 24 1152 0 6 3 0 0 0 262144 393216 524288 786432 786944 1573376 1835520 0 65536 0 0 0 0 589824 2949120 5308416 0 0 0 24 12 384 0
+PASS 100 "split16_b40_l3" "../assets/spv/cc70e2d68b85c1d3ba2cff1e22e5dbb32562bdc836e4d0651af889da5ddd0015__f11-cc70e2d68b85.spv" 32 0 10 32 33 8 1
+BIND 0 337 0 3672064
+BIND 1 338 0 262208
+BIND 2 343 0 1179648
+BIND 3 339 0 1179648
+BIND 4 340 0 1179648
+BIND 5 341 0 1179648
+BIND 6 342 0 1179648
+BIND 7 285 0 4
+BIND 8 285 0 4
+BIND 9 284 0 4
+PUSH 44 24 1152 0 6 3 0 0 0 262144 393216 524288 786432 786944 1573376 1835520 0 65536 0 0 0 0 589824 2949120 5308416 0 0 0 24 12 384 0
+PASS 101 "split16_b41_l0" "../assets/spv/1302caadac8865422d7688e3f9a99e322d00e744aad84de8ea93c14746df0915__f08-32291c7ea61b.spv" 32 8192 10 32 66 2 1
+BIND 0 344 0 3672064
+BIND 1 345 0 262208
+BIND 2 342 0 1179648
+BIND 3 346 0 1179648
+BIND 4 347 0 1179648
+BIND 5 348 0 1179648
+BIND 6 349 0 1179648
+BIND 7 285 0 4
+BIND 8 285 0 4
+BIND 9 284 0 4
+PUSH 44 24 1152 0 6 4 4294967295 4294967295 0 262144 393216 524288 786432 786944 1573376 1835520 0 65536 0 0 0 0 589824 2949120 5308416 0 0 0 24 12 384 0
+PASS 102 "split16_b41_l1" "../assets/spv/05439e1dfb4a8a5c680b42b130ff7adc51df8bf782fdbbf600ab3705939626f2__f09-l1-n32.spv" 32 16384 10 32 66 2 1
+BIND 0 344 0 3672064
+BIND 1 345 0 262208
+BIND 2 342 0 1179648
+BIND 3 346 0 1179648
+BIND 4 347 0 1179648
+BIND 5 348 0 1179648
+BIND 6 349 0 1179648
+BIND 7 285 0 4
+BIND 8 285 0 4
+BIND 9 284 0 4
+PUSH 44 24 1152 0 6 4 4294967295 4294967295 0 262144 393216 524288 786432 786944 1573376 1835520 0 65536 0 0 0 0 589824 2949120 5308416 0 0 0 24 12 384 0
+PASS 103 "split16_b41_l2" "../assets/spv/228dee8a437dd0827c4c7bc770707e645c753d493252fdda0907283889a9eb0e__f10-228dee8a437d.spv" 32 20480 10 32 6 4 16
+BIND 0 344 0 3672064
+BIND 1 345 0 262208
+BIND 2 342 0 1179648
+BIND 3 346 0 1179648
+BIND 4 347 0 1179648
+BIND 5 348 0 1179648
+BIND 6 349 0 1179648
+BIND 7 285 0 4
+BIND 8 285 0 4
+BIND 9 284 0 4
+PUSH 44 24 1152 0 6 4 4294967295 4294967295 0 262144 393216 524288 786432 786944 1573376 1835520 0 65536 0 0 0 0 589824 2949120 5308416 0 0 0 24 12 384 0
+PASS 104 "split16_b41_l3" "../assets/spv/cc70e2d68b85c1d3ba2cff1e22e5dbb32562bdc836e4d0651af889da5ddd0015__f11-cc70e2d68b85.spv" 32 0 10 32 33 8 1
+BIND 0 344 0 3672064
+BIND 1 345 0 262208
+BIND 2 342 0 1179648
+BIND 3 346 0 1179648
+BIND 4 347 0 1179648
+BIND 5 348 0 1179648
+BIND 6 349 0 1179648
+BIND 7 285 0 4
+BIND 8 285 0 4
+BIND 9 284 0 4
+PUSH 44 24 1152 0 6 4 4294967295 4294967295 0 262144 393216 524288 786432 786944 1573376 1835520 0 65536 0 0 0 0 589824 2949120 5308416 0 0 0 24 12 384 0
+PASS 105 "split16_b42_l0" "../assets/spv/1302caadac8865422d7688e3f9a99e322d00e744aad84de8ea93c14746df0915__f08-32291c7ea61b.spv" 32 8192 10 32 66 2 1
+BIND 0 350 0 3672064
+BIND 1 351 0 262208
+BIND 2 349 0 1179648
+BIND 3 352 0 1179648
+BIND 4 353 0 1179648
+BIND 5 354 0 1179648
+BIND 6 355 0 1179648
+BIND 7 285 0 4
+BIND 8 285 0 4
+BIND 9 284 0 4
+PUSH 44 24 1152 0 6 3 4294967295 0 0 262144 393216 524288 786432 786944 1573376 1835520 0 65536 0 0 0 0 589824 2949120 5308416 0 0 0 24 12 384 0
+PASS 106 "split16_b42_l1" "../assets/spv/05439e1dfb4a8a5c680b42b130ff7adc51df8bf782fdbbf600ab3705939626f2__f09-l1-n32.spv" 32 16384 10 32 66 2 1
+BIND 0 350 0 3672064
+BIND 1 351 0 262208
+BIND 2 349 0 1179648
+BIND 3 352 0 1179648
+BIND 4 353 0 1179648
+BIND 5 354 0 1179648
+BIND 6 355 0 1179648
+BIND 7 285 0 4
+BIND 8 285 0 4
+BIND 9 284 0 4
+PUSH 44 24 1152 0 6 3 4294967295 0 0 262144 393216 524288 786432 786944 1573376 1835520 0 65536 0 0 0 0 589824 2949120 5308416 0 0 0 24 12 384 0
+PASS 107 "split16_b42_l2" "../assets/spv/228dee8a437dd0827c4c7bc770707e645c753d493252fdda0907283889a9eb0e__f10-228dee8a437d.spv" 32 20480 10 32 6 3 16
+BIND 0 350 0 3672064
+BIND 1 351 0 262208
+BIND 2 349 0 1179648
+BIND 3 352 0 1179648
+BIND 4 353 0 1179648
+BIND 5 354 0 1179648
+BIND 6 355 0 1179648
+BIND 7 285 0 4
+BIND 8 285 0 4
+BIND 9 284 0 4
+PUSH 44 24 1152 0 6 3 4294967295 0 0 262144 393216 524288 786432 786944 1573376 1835520 0 65536 0 0 0 0 589824 2949120 5308416 0 0 0 24 12 384 0
+PASS 108 "split16_b42_l3" "../assets/spv/cc70e2d68b85c1d3ba2cff1e22e5dbb32562bdc836e4d0651af889da5ddd0015__f11-cc70e2d68b85.spv" 32 0 10 32 33 8 1
+BIND 0 350 0 3672064
+BIND 1 351 0 262208
+BIND 2 349 0 1179648
+BIND 3 352 0 1179648
+BIND 4 353 0 1179648
+BIND 5 354 0 1179648
+BIND 6 355 0 1179648
+BIND 7 285 0 4
+BIND 8 285 0 4
+BIND 9 284 0 4
+PUSH 44 24 1152 0 6 3 4294967295 0 0 262144 393216 524288 786432 786944 1573376 1835520 0 65536 0 0 0 0 589824 2949120 5308416 0 0 0 24 12 384 0
+PASS 109 "split16_b43_l0" "../assets/spv/1302caadac8865422d7688e3f9a99e322d00e744aad84de8ea93c14746df0915__f08-32291c7ea61b.spv" 32 8192 10 32 66 2 1
+BIND 0 356 0 3672064
+BIND 1 357 0 262208
+BIND 2 355 0 1179648
+BIND 3 358 0 1179648
+BIND 4 359 0 1179648
+BIND 5 360 0 1179648
+BIND 6 361 0 1179648
+BIND 7 285 0 4
+BIND 8 285 0 4
+BIND 9 284 0 4
+PUSH 44 24 1152 0 6 4 0 4294967295 0 262144 393216 524288 786432 786944 1573376 1835520 0 65536 0 0 0 0 589824 2949120 5308416 0 0 0 24 12 384 0
+PASS 110 "split16_b43_l1" "../assets/spv/05439e1dfb4a8a5c680b42b130ff7adc51df8bf782fdbbf600ab3705939626f2__f09-l1-n32.spv" 32 16384 10 32 66 2 1
+BIND 0 356 0 3672064
+BIND 1 357 0 262208
+BIND 2 355 0 1179648
+BIND 3 358 0 1179648
+BIND 4 359 0 1179648
+BIND 5 360 0 1179648
+BIND 6 361 0 1179648
+BIND 7 285 0 4
+BIND 8 285 0 4
+BIND 9 284 0 4
+PUSH 44 24 1152 0 6 4 0 4294967295 0 262144 393216 524288 786432 786944 1573376 1835520 0 65536 0 0 0 0 589824 2949120 5308416 0 0 0 24 12 384 0
+PASS 111 "split16_b43_l2" "../assets/spv/228dee8a437dd0827c4c7bc770707e645c753d493252fdda0907283889a9eb0e__f10-228dee8a437d.spv" 32 20480 10 32 6 4 16
+BIND 0 356 0 3672064
+BIND 1 357 0 262208
+BIND 2 355 0 1179648
+BIND 3 358 0 1179648
+BIND 4 359 0 1179648
+BIND 5 360 0 1179648
+BIND 6 361 0 1179648
+BIND 7 285 0 4
+BIND 8 285 0 4
+BIND 9 284 0 4
+PUSH 44 24 1152 0 6 4 0 4294967295 0 262144 393216 524288 786432 786944 1573376 1835520 0 65536 0 0 0 0 589824 2949120 5308416 0 0 0 24 12 384 0
+PASS 112 "split16_b43_l3" "../assets/spv/cc70e2d68b85c1d3ba2cff1e22e5dbb32562bdc836e4d0651af889da5ddd0015__f11-cc70e2d68b85.spv" 32 0 10 32 33 8 1
+BIND 0 356 0 3672064
+BIND 1 357 0 262208
+BIND 2 355 0 1179648
+BIND 3 358 0 1179648
+BIND 4 359 0 1179648
+BIND 5 360 0 1179648
+BIND 6 361 0 1179648
+BIND 7 285 0 4
+BIND 8 285 0 4
+BIND 9 284 0 4
+PUSH 44 24 1152 0 6 4 0 4294967295 0 262144 393216 524288 786432 786944 1573376 1835520 0 65536 0 0 0 0 589824 2949120 5308416 0 0 0 24 12 384 0
+PASS 113 "split16_b44_l0" "../assets/spv/1302caadac8865422d7688e3f9a99e322d00e744aad84de8ea93c14746df0915__f08-32291c7ea61b.spv" 32 8192 10 32 66 2 1
+BIND 0 362 0 3672064
+BIND 1 363 0 262208
+BIND 2 361 0 1179648
+BIND 3 364 0 1179648
+BIND 4 365 0 1179648
+BIND 5 366 0 1179648
+BIND 6 367 0 1179648
+BIND 7 285 0 4
+BIND 8 285 0 4
+BIND 9 284 0 4
+PUSH 44 24 1152 0 6 3 0 0 0 262144 393216 524288 786432 786944 1573376 1835520 0 65536 0 0 0 0 589824 2949120 5308416 0 0 0 24 12 384 0
+PASS 114 "split16_b44_l1" "../assets/spv/05439e1dfb4a8a5c680b42b130ff7adc51df8bf782fdbbf600ab3705939626f2__f09-l1-n32.spv" 32 16384 10 32 66 2 1
+BIND 0 362 0 3672064
+BIND 1 363 0 262208
+BIND 2 361 0 1179648
+BIND 3 364 0 1179648
+BIND 4 365 0 1179648
+BIND 5 366 0 1179648
+BIND 6 367 0 1179648
+BIND 7 285 0 4
+BIND 8 285 0 4
+BIND 9 284 0 4
+PUSH 44 24 1152 0 6 3 0 0 0 262144 393216 524288 786432 786944 1573376 1835520 0 65536 0 0 0 0 589824 2949120 5308416 0 0 0 24 12 384 0
+PASS 115 "split16_b44_l2" "../assets/spv/228dee8a437dd0827c4c7bc770707e645c753d493252fdda0907283889a9eb0e__f10-228dee8a437d.spv" 32 20480 10 32 6 3 16
+BIND 0 362 0 3672064
+BIND 1 363 0 262208
+BIND 2 361 0 1179648
+BIND 3 364 0 1179648
+BIND 4 365 0 1179648
+BIND 5 366 0 1179648
+BIND 6 367 0 1179648
+BIND 7 285 0 4
+BIND 8 285 0 4
+BIND 9 284 0 4
+PUSH 44 24 1152 0 6 3 0 0 0 262144 393216 524288 786432 786944 1573376 1835520 0 65536 0 0 0 0 589824 2949120 5308416 0 0 0 24 12 384 0
+PASS 116 "split16_b44_l3" "../assets/spv/cc70e2d68b85c1d3ba2cff1e22e5dbb32562bdc836e4d0651af889da5ddd0015__f11-cc70e2d68b85.spv" 32 0 10 32 33 8 1
+BIND 0 362 0 3672064
+BIND 1 363 0 262208
+BIND 2 361 0 1179648
+BIND 3 364 0 1179648
+BIND 4 365 0 1179648
+BIND 5 366 0 1179648
+BIND 6 367 0 1179648
+BIND 7 285 0 4
+BIND 8 285 0 4
+BIND 9 284 0 4
+PUSH 44 24 1152 0 6 3 0 0 0 262144 393216 524288 786432 786944 1573376 1835520 0 65536 0 0 0 0 589824 2949120 5308416 0 0 0 24 12 384 0
+PASS 117 "split16_b45_l0" "../assets/spv/1302caadac8865422d7688e3f9a99e322d00e744aad84de8ea93c14746df0915__f08-32291c7ea61b.spv" 32 8192 10 32 66 2 1
+BIND 0 368 0 3672064
+BIND 1 369 0 262208
+BIND 2 367 0 1179648
+BIND 3 370 0 1179648
+BIND 4 371 0 1179648
+BIND 5 372 0 1179648
+BIND 6 373 0 1179648
+BIND 7 285 0 4
+BIND 8 285 0 4
+BIND 9 284 0 4
+PUSH 44 24 1152 0 6 4 4294967295 4294967295 0 262144 393216 524288 786432 786944 1573376 1835520 0 65536 0 0 0 0 589824 2949120 5308416 0 0 0 24 12 384 0
+PASS 118 "split16_b45_l1" "../assets/spv/05439e1dfb4a8a5c680b42b130ff7adc51df8bf782fdbbf600ab3705939626f2__f09-l1-n32.spv" 32 16384 10 32 66 2 1
+BIND 0 368 0 3672064
+BIND 1 369 0 262208
+BIND 2 367 0 1179648
+BIND 3 370 0 1179648
+BIND 4 371 0 1179648
+BIND 5 372 0 1179648
+BIND 6 373 0 1179648
+BIND 7 285 0 4
+BIND 8 285 0 4
+BIND 9 284 0 4
+PUSH 44 24 1152 0 6 4 4294967295 4294967295 0 262144 393216 524288 786432 786944 1573376 1835520 0 65536 0 0 0 0 589824 2949120 5308416 0 0 0 24 12 384 0
+PASS 119 "split16_b45_l2" "../assets/spv/228dee8a437dd0827c4c7bc770707e645c753d493252fdda0907283889a9eb0e__f10-228dee8a437d.spv" 32 20480 10 32 6 4 16
+BIND 0 368 0 3672064
+BIND 1 369 0 262208
+BIND 2 367 0 1179648
+BIND 3 370 0 1179648
+BIND 4 371 0 1179648
+BIND 5 372 0 1179648
+BIND 6 373 0 1179648
+BIND 7 285 0 4
+BIND 8 285 0 4
+BIND 9 284 0 4
+PUSH 44 24 1152 0 6 4 4294967295 4294967295 0 262144 393216 524288 786432 786944 1573376 1835520 0 65536 0 0 0 0 589824 2949120 5308416 0 0 0 24 12 384 0
+PASS 120 "split16_b45_l3" "../assets/spv/cc70e2d68b85c1d3ba2cff1e22e5dbb32562bdc836e4d0651af889da5ddd0015__f11-cc70e2d68b85.spv" 32 0 10 32 33 8 1
+BIND 0 368 0 3672064
+BIND 1 369 0 262208
+BIND 2 367 0 1179648
+BIND 3 370 0 1179648
+BIND 4 371 0 1179648
+BIND 5 372 0 1179648
+BIND 6 373 0 1179648
+BIND 7 285 0 4
+BIND 8 285 0 4
+BIND 9 284 0 4
+PUSH 44 24 1152 0 6 4 4294967295 4294967295 0 262144 393216 524288 786432 786944 1573376 1835520 0 65536 0 0 0 0 589824 2949120 5308416 0 0 0 24 12 384 0
+PASS 121 "split16_b46_l0" "../assets/spv/1302caadac8865422d7688e3f9a99e322d00e744aad84de8ea93c14746df0915__f08-32291c7ea61b.spv" 32 8192 10 32 66 2 1
+BIND 0 374 0 3672064
+BIND 1 375 0 262208
+BIND 2 373 0 1179648
+BIND 3 376 0 1179648
+BIND 4 377 0 1179648
+BIND 5 378 0 1179648
+BIND 6 379 0 1179648
+BIND 7 285 0 4
+BIND 8 285 0 4
+BIND 9 284 0 4
+PUSH 44 24 1152 0 6 3 4294967295 0 0 262144 393216 524288 786432 786944 1573376 1835520 0 65536 0 0 0 0 589824 2949120 5308416 0 0 0 24 12 384 0
+PASS 122 "split16_b46_l1" "../assets/spv/05439e1dfb4a8a5c680b42b130ff7adc51df8bf782fdbbf600ab3705939626f2__f09-l1-n32.spv" 32 16384 10 32 66 2 1
+BIND 0 374 0 3672064
+BIND 1 375 0 262208
+BIND 2 373 0 1179648
+BIND 3 376 0 1179648
+BIND 4 377 0 1179648
+BIND 5 378 0 1179648
+BIND 6 379 0 1179648
+BIND 7 285 0 4
+BIND 8 285 0 4
+BIND 9 284 0 4
+PUSH 44 24 1152 0 6 3 4294967295 0 0 262144 393216 524288 786432 786944 1573376 1835520 0 65536 0 0 0 0 589824 2949120 5308416 0 0 0 24 12 384 0
+PASS 123 "split16_b46_l2" "../assets/spv/228dee8a437dd0827c4c7bc770707e645c753d493252fdda0907283889a9eb0e__f10-228dee8a437d.spv" 32 20480 10 32 6 3 16
+BIND 0 374 0 3672064
+BIND 1 375 0 262208
+BIND 2 373 0 1179648
+BIND 3 376 0 1179648
+BIND 4 377 0 1179648
+BIND 5 378 0 1179648
+BIND 6 379 0 1179648
+BIND 7 285 0 4
+BIND 8 285 0 4
+BIND 9 284 0 4
+PUSH 44 24 1152 0 6 3 4294967295 0 0 262144 393216 524288 786432 786944 1573376 1835520 0 65536 0 0 0 0 589824 2949120 5308416 0 0 0 24 12 384 0
+PASS 124 "split16_b46_l3" "../assets/spv/cc70e2d68b85c1d3ba2cff1e22e5dbb32562bdc836e4d0651af889da5ddd0015__f11-cc70e2d68b85.spv" 32 0 10 32 33 8 1
+BIND 0 374 0 3672064
+BIND 1 375 0 262208
+BIND 2 373 0 1179648
+BIND 3 376 0 1179648
+BIND 4 377 0 1179648
+BIND 5 378 0 1179648
+BIND 6 379 0 1179648
+BIND 7 285 0 4
+BIND 8 285 0 4
+BIND 9 284 0 4
+PUSH 44 24 1152 0 6 3 4294967295 0 0 262144 393216 524288 786432 786944 1573376 1835520 0 65536 0 0 0 0 589824 2949120 5308416 0 0 0 24 12 384 0
+PASS 125 "split16_b47_l0" "../assets/spv/1302caadac8865422d7688e3f9a99e322d00e744aad84de8ea93c14746df0915__f08-32291c7ea61b.spv" 32 8192 10 32 66 2 1
+BIND 0 380 0 3672064
+BIND 1 381 0 262208
+BIND 2 379 0 1179648
+BIND 3 382 0 1179648
+BIND 4 383 0 1179648
+BIND 5 384 0 1179648
+BIND 6 385 0 1179648
+BIND 7 285 0 4
+BIND 8 285 0 4
+BIND 9 284 0 4
+PUSH 44 24 1152 4 6 4 0 4294967295 0 262144 393216 524288 786432 786944 1573376 1835520 0 65536 0 0 0 0 589824 2949120 5308416 0 0 0 24 12 384 0
+PASS 126 "split16_b47_l1" "../assets/spv/05439e1dfb4a8a5c680b42b130ff7adc51df8bf782fdbbf600ab3705939626f2__f09-l1-n32.spv" 32 16384 10 32 66 2 1
+BIND 0 380 0 3672064
+BIND 1 381 0 262208
+BIND 2 379 0 1179648
+BIND 3 382 0 1179648
+BIND 4 383 0 1179648
+BIND 5 384 0 1179648
+BIND 6 385 0 1179648
+BIND 7 285 0 4
+BIND 8 285 0 4
+BIND 9 284 0 4
+PUSH 44 24 1152 4 6 4 0 4294967295 0 262144 393216 524288 786432 786944 1573376 1835520 0 65536 0 0 0 0 589824 2949120 5308416 0 0 0 24 12 384 0
+PASS 127 "split16_b47_l2" "../assets/spv/228dee8a437dd0827c4c7bc770707e645c753d493252fdda0907283889a9eb0e__f10-228dee8a437d.spv" 32 20480 10 32 6 4 16
+BIND 0 380 0 3672064
+BIND 1 381 0 262208
+BIND 2 379 0 1179648
+BIND 3 382 0 1179648
+BIND 4 383 0 1179648
+BIND 5 384 0 1179648
+BIND 6 385 0 1179648
+BIND 7 285 0 4
+BIND 8 285 0 4
+BIND 9 284 0 4
+PUSH 44 24 1152 4 6 4 0 4294967295 0 262144 393216 524288 786432 786944 1573376 1835520 0 65536 0 0 0 0 589824 2949120 5308416 0 0 0 24 12 384 0
+PASS 128 "split16_b47_l3" "../assets/spv/cc70e2d68b85c1d3ba2cff1e22e5dbb32562bdc836e4d0651af889da5ddd0015__f11-cc70e2d68b85.spv" 32 0 10 32 33 8 1
+BIND 0 380 0 3672064
+BIND 1 381 0 262208
+BIND 2 379 0 1179648
+BIND 3 382 0 1179648
+BIND 4 383 0 1179648
+BIND 5 384 0 1179648
+BIND 6 385 0 1179648
+BIND 7 285 0 4
+BIND 8 285 0 4
+BIND 9 284 0 4
+PUSH 44 24 1152 0 6 4 0 4294967295 0 262144 393216 524288 786432 786944 1573376 1835520 0 65536 0 0 0 0 589824 2949120 5308416 0 0 0 24 12 384 0
+PASS 129 "c3x_pre_c256" "../assets/spv/6b0c6aeb8c720c7d80510ee1db22328dc9933ada925fb2c977d138e9479aac13__f18-c27fa8c9e2e1.spv" 32 8192 13 32 11 6 2
+BIND 0 487 0 1312288
+BIND 1 144 0 131104
+BIND 2 145 0 2162688
+BIND 3 146 0 2162688
+BIND 4 147 0 917504
+BIND 5 148 0 2162688
+BIND 6 149 0 2162688
+BIND 7 150 0 2162688
+BIND 8 460 0 1575680
+BIND 9 138 0 2162688
+BIND 10 145 0 2162688
+BIND 11 385 0 1179648
+BIND 12 479 0 2162688
+PUSH 21 12 0 0 11 6 0 0 0 0 0 0 164224 426368 98688 459136 0 360448 0 11 512 256 787584 0 84 48 44 24 0 0 0 0
+PASS 129 "c3x_body_c256" "../assets/spv/eff2f4ca834269335e3ba8f86dac63d6971e7981088e6c690d68c24625d560b9__f18-572009f4c09f.spv" 32 8192 13 32 11 6 16
+BIND 0 487 0 1312288
+BIND 1 144 0 131104
+BIND 2 145 0 2162688
+BIND 3 146 0 2162688
+BIND 4 147 0 917504
+BIND 5 148 0 2162688
+BIND 6 149 0 2162688
+BIND 7 150 0 2162688
+BIND 8 460 0 1575680
+BIND 9 138 0 2162688
+BIND 10 145 0 2162688
+BIND 11 385 0 1179648
+BIND 12 479 0 2162688
+PUSH 21 12 0 0 11 6 0 0 0 0 0 0 164224 426368 98688 459136 0 360448 0 11 512 256 787584 0 84 48 44 24 0 0 0 0
+PASS 129 "block48_swin_body_2" "../assets/spv/47b20f2fe57d8f3e59dcc2bb982acfec67c9138a5ad4009412217f495c6b2ff0__f18-47b20f2fe57d.spv" 32 0 8 32 11 6 1
+BIND 0 487 0 1312288
+BIND 1 144 0 131104
+BIND 2 145 0 2162688
+BIND 3 146 0 2162688
+BIND 4 147 0 917504
+BIND 5 148 0 2162688
+BIND 6 149 0 2162688
+BIND 7 150 0 2162688
+PUSH 21 12 0 0 11 6 0 0 0 0 0 0 164224 426368 98688 459136 0 655744 98304 0 32768 0 0 0 0 0 0 1 0 0 0 0
+PASS 129 "block48_swin_body_3" "../assets/spv/a59b807436e9b3dbb3ea891d4efdf58e87272c863627cee42f10a25629c2d719__f05-236aad961967.spv" 32 16384 8 32 11 6 4
+BIND 0 487 0 1312288
+BIND 1 144 0 131104
+BIND 2 145 0 2162688
+BIND 3 146 0 2162688
+BIND 4 147 0 917504
+BIND 5 148 0 2162688
+BIND 6 149 0 2162688
+BIND 7 150 0 2162688
+PUSH 21 12 0 0 11 6 0 0 0 0 0 0 164224 426368 98688 459136 0 655744 98304 0 32768 0 0 0 0 0 0 1 0 0 0 0
+PASS 129 "block48_swin_body_4" "../assets/spv/10cfd7d20aaa75949cd590ef5dc5bcc47e80634c4ce651ec957fce923136668c__f06-8f592cf9576f.spv" 32 0 8 32 11 6 1
+BIND 0 487 0 1312288
+BIND 1 144 0 131104
+BIND 2 145 0 2162688
+BIND 3 146 0 2162688
+BIND 4 147 0 917504
+BIND 5 148 0 2162688
+BIND 6 149 0 2162688
+BIND 7 150 0 2162688
+PUSH 21 12 0 0 11 6 0 0 0 0 0 0 164224 426368 98688 459136 0 655744 98304 0 32768 0 0 0 0 0 0 1 0 0 0 0
+PASS 130 "block49_swin_body_1" "../assets/spv/1d43e42fe973f02376f5c7f48946540ba2571e4645e14eab86927ab8b1ebb796__f04-dc5f1634de7e.spv" 32 8192 8 32 11 7 4
+BIND 0 488 0 1312288
+BIND 1 152 0 131104
+BIND 2 146 0 2162688
+BIND 3 153 0 2162688
+BIND 4 154 0 917504
+BIND 5 155 0 2523136
+BIND 6 156 0 2523136
+BIND 7 157 0 2523136
+PUSH 21 12 4294967295 4294967295 11 7 0 0 0 0 0 0 164224 426368 98688 459136 0 655752 98304 0 32768 0 0 0 0 0 0 1 0 0 0 0
+PASS 130 "block49_swin_body_3" "../assets/spv/a59b807436e9b3dbb3ea891d4efdf58e87272c863627cee42f10a25629c2d719__f05-236aad961967.spv" 32 16384 8 32 11 7 4
+BIND 0 488 0 1312288
+BIND 1 152 0 131104
+BIND 2 146 0 2162688
+BIND 3 153 0 2162688
+BIND 4 154 0 917504
+BIND 5 155 0 2523136
+BIND 6 156 0 2523136
+BIND 7 157 0 2523136
+PUSH 21 12 4294967295 4294967295 11 7 0 0 0 0 0 0 164224 426368 98688 459136 0 655752 98304 0 32768 0 0 0 0 0 0 1 0 0 0 0
+PASS 130 "block49_swin_body_4" "../assets/spv/10cfd7d20aaa75949cd590ef5dc5bcc47e80634c4ce651ec957fce923136668c__f06-8f592cf9576f.spv" 32 0 8 32 11 7 1
+BIND 0 488 0 1312288
+BIND 1 152 0 131104
+BIND 2 146 0 2162688
+BIND 3 153 0 2162688
+BIND 4 154 0 917504
+BIND 5 155 0 2523136
+BIND 6 156 0 2523136
+BIND 7 157 0 2523136
+PUSH 21 12 4294967295 4294967295 11 7 0 0 0 0 0 0 164224 426368 98688 459136 0 655752 98304 0 32768 0 0 0 0 0 0 1 0 0 0 0
+PASS 131 "block50_swin_body_1" "../assets/spv/1d43e42fe973f02376f5c7f48946540ba2571e4645e14eab86927ab8b1ebb796__f04-dc5f1634de7e.spv" 32 8192 8 32 11 6 4
+BIND 0 489 0 1312288
+BIND 1 159 0 131104
+BIND 2 153 0 2162688
+BIND 3 160 0 2162688
+BIND 4 161 0 917504
+BIND 5 162 0 2162688
+BIND 6 163 0 2162688
+BIND 7 164 0 2162688
+PUSH 21 12 4294967295 0 11 6 0 0 0 0 0 0 164224 426368 98688 459136 0 655752 98304 0 32768 0 0 0 0 0 0 1 0 0 0 0
+PASS 131 "block50_swin_body_3" "../assets/spv/a59b807436e9b3dbb3ea891d4efdf58e87272c863627cee42f10a25629c2d719__f05-236aad961967.spv" 32 16384 8 32 11 6 4
+BIND 0 489 0 1312288
+BIND 1 159 0 131104
+BIND 2 153 0 2162688
+BIND 3 160 0 2162688
+BIND 4 161 0 917504
+BIND 5 162 0 2162688
+BIND 6 163 0 2162688
+BIND 7 164 0 2162688
+PUSH 21 12 4294967295 0 11 6 0 0 0 0 0 0 164224 426368 98688 459136 0 655752 98304 0 32768 0 0 0 0 0 0 1 0 0 0 0
+PASS 131 "block50_swin_body_4" "../assets/spv/10cfd7d20aaa75949cd590ef5dc5bcc47e80634c4ce651ec957fce923136668c__f06-8f592cf9576f.spv" 32 0 8 32 11 6 1
+BIND 0 489 0 1312288
+BIND 1 159 0 131104
+BIND 2 153 0 2162688
+BIND 3 160 0 2162688
+BIND 4 161 0 917504
+BIND 5 162 0 2162688
+BIND 6 163 0 2162688
+BIND 7 164 0 2162688
+PUSH 21 12 4294967295 0 11 6 0 0 0 0 0 0 164224 426368 98688 459136 0 655752 98304 0 32768 0 0 0 0 0 0 1 0 0 0 0
+PASS 132 "block51_swin_body_1" "../assets/spv/1d43e42fe973f02376f5c7f48946540ba2571e4645e14eab86927ab8b1ebb796__f04-dc5f1634de7e.spv" 32 8192 8 32 11 7 4
+BIND 0 490 0 1312288
+BIND 1 166 0 131104
+BIND 2 160 0 2162688
+BIND 3 167 0 2162688
+BIND 4 168 0 917504
+BIND 5 169 0 2523136
+BIND 6 170 0 2523136
+BIND 7 171 0 2523136
+PUSH 21 12 0 4294967295 11 7 0 0 0 0 0 0 164224 426368 98688 459136 0 655752 98304 0 32768 0 0 0 0 0 0 1 0 0 0 0
+PASS 132 "block51_swin_body_3" "../assets/spv/a59b807436e9b3dbb3ea891d4efdf58e87272c863627cee42f10a25629c2d719__f05-236aad961967.spv" 32 16384 8 32 11 7 4
+BIND 0 490 0 1312288
+BIND 1 166 0 131104
+BIND 2 160 0 2162688
+BIND 3 167 0 2162688
+BIND 4 168 0 917504
+BIND 5 169 0 2523136
+BIND 6 170 0 2523136
+BIND 7 171 0 2523136
+PUSH 21 12 0 4294967295 11 7 0 0 0 0 0 0 164224 426368 98688 459136 0 655752 98304 0 32768 0 0 0 0 0 0 1 0 0 0 0
+PASS 132 "block51_swin_body_4" "../assets/spv/10cfd7d20aaa75949cd590ef5dc5bcc47e80634c4ce651ec957fce923136668c__f06-8f592cf9576f.spv" 32 0 8 32 11 7 1
+BIND 0 490 0 1312288
+BIND 1 166 0 131104
+BIND 2 160 0 2162688
+BIND 3 167 0 2162688
+BIND 4 168 0 917504
+BIND 5 169 0 2523136
+BIND 6 170 0 2523136
+BIND 7 171 0 2523136
+PUSH 21 12 0 4294967295 11 7 0 0 0 0 0 0 164224 426368 98688 459136 0 655752 98304 0 32768 0 0 0 0 0 0 1 0 0 0 0
+PASS 133 "block52_swin_body_1" "../assets/spv/1d43e42fe973f02376f5c7f48946540ba2571e4645e14eab86927ab8b1ebb796__f04-dc5f1634de7e.spv" 32 8192 8 32 11 6 4
+BIND 0 491 0 1312288
+BIND 1 173 0 131104
+BIND 2 167 0 2162688
+BIND 3 174 0 2162688
+BIND 4 175 0 917504
+BIND 5 176 0 2162688
+BIND 6 177 0 2162688
+BIND 7 178 0 2162688
+PUSH 21 12 0 0 11 6 0 0 0 0 0 0 164224 426368 98688 459136 0 655752 98304 0 32768 0 0 0 0 0 0 1 0 0 0 0
+PASS 133 "block52_swin_body_3" "../assets/spv/a59b807436e9b3dbb3ea891d4efdf58e87272c863627cee42f10a25629c2d719__f05-236aad961967.spv" 32 16384 8 32 11 6 4
+BIND 0 491 0 1312288
+BIND 1 173 0 131104
+BIND 2 167 0 2162688
+BIND 3 174 0 2162688
+BIND 4 175 0 917504
+BIND 5 176 0 2162688
+BIND 6 177 0 2162688
+BIND 7 178 0 2162688
+PUSH 21 12 0 0 11 6 0 0 0 0 0 0 164224 426368 98688 459136 0 655752 98304 0 32768 0 0 0 0 0 0 1 0 0 0 0
+PASS 133 "block52_swin_body_4" "../assets/spv/10cfd7d20aaa75949cd590ef5dc5bcc47e80634c4ce651ec957fce923136668c__f06-8f592cf9576f.spv" 32 0 8 32 11 6 1
+BIND 0 491 0 1312288
+BIND 1 173 0 131104
+BIND 2 167 0 2162688
+BIND 3 174 0 2162688
+BIND 4 175 0 917504
+BIND 5 176 0 2162688
+BIND 6 177 0 2162688
+BIND 7 178 0 2162688
+PUSH 21 12 0 0 11 6 0 0 0 0 0 0 164224 426368 98688 459136 0 655752 98304 0 32768 0 0 0 0 0 0 1 0 0 0 0
+PASS 134 "block53_swin_body_1" "../assets/spv/1d43e42fe973f02376f5c7f48946540ba2571e4645e14eab86927ab8b1ebb796__f04-dc5f1634de7e.spv" 32 8192 8 32 11 7 4
+BIND 0 492 0 1312288
+BIND 1 180 0 131104
+BIND 2 174 0 2162688
+BIND 3 181 0 2162688
+BIND 4 182 0 917504
+BIND 5 183 0 2523136
+BIND 6 184 0 2523136
+BIND 7 185 0 2523136
+PUSH 21 12 4294967295 4294967295 11 7 0 0 0 0 0 0 164224 426368 98688 459136 0 655752 98304 0 32768 0 0 0 0 0 0 1 0 0 0 0
+PASS 134 "block53_swin_body_3" "../assets/spv/a59b807436e9b3dbb3ea891d4efdf58e87272c863627cee42f10a25629c2d719__f05-236aad961967.spv" 32 16384 8 32 11 7 4
+BIND 0 492 0 1312288
+BIND 1 180 0 131104
+BIND 2 174 0 2162688
+BIND 3 181 0 2162688
+BIND 4 182 0 917504
+BIND 5 183 0 2523136
+BIND 6 184 0 2523136
+BIND 7 185 0 2523136
+PUSH 21 12 4294967295 4294967295 11 7 0 0 0 0 0 0 164224 426368 98688 459136 0 655752 98304 0 32768 0 0 0 0 0 0 1 0 0 0 0
+PASS 134 "block53_swin_body_4" "../assets/spv/10cfd7d20aaa75949cd590ef5dc5bcc47e80634c4ce651ec957fce923136668c__f06-8f592cf9576f.spv" 32 0 8 32 11 7 1
+BIND 0 492 0 1312288
+BIND 1 180 0 131104
+BIND 2 174 0 2162688
+BIND 3 181 0 2162688
+BIND 4 182 0 917504
+BIND 5 183 0 2523136
+BIND 6 184 0 2523136
+BIND 7 185 0 2523136
+PUSH 21 12 4294967295 4294967295 11 7 0 0 0 0 0 0 164224 426368 98688 459136 0 655752 98304 0 32768 0 0 0 0 0 0 1 0 0 0 0
+PASS 135 "block54_swin_body_1" "../assets/spv/1d43e42fe973f02376f5c7f48946540ba2571e4645e14eab86927ab8b1ebb796__f04-dc5f1634de7e.spv" 32 8192 8 32 11 6 4
+BIND 0 493 0 1312288
+BIND 1 187 0 131104
+BIND 2 181 0 2162688
+BIND 3 188 0 2162688
+BIND 4 189 0 917504
+BIND 5 190 0 2162688
+BIND 6 191 0 2162688
+BIND 7 192 0 2162688
+PUSH 21 12 4294967295 0 11 6 0 0 0 0 0 0 164224 426368 98688 459136 0 655752 98304 0 32768 0 0 0 0 0 0 1 0 0 0 0
+PASS 135 "block54_swin_body_3" "../assets/spv/a59b807436e9b3dbb3ea891d4efdf58e87272c863627cee42f10a25629c2d719__f05-236aad961967.spv" 32 16384 8 32 11 6 4
+BIND 0 493 0 1312288
+BIND 1 187 0 131104
+BIND 2 181 0 2162688
+BIND 3 188 0 2162688
+BIND 4 189 0 917504
+BIND 5 190 0 2162688
+BIND 6 191 0 2162688
+BIND 7 192 0 2162688
+PUSH 21 12 4294967295 0 11 6 0 0 0 0 0 0 164224 426368 98688 459136 0 655752 98304 0 32768 0 0 0 0 0 0 1 0 0 0 0
+PASS 135 "block54_swin_body_4" "../assets/spv/10cfd7d20aaa75949cd590ef5dc5bcc47e80634c4ce651ec957fce923136668c__f06-8f592cf9576f.spv" 32 0 8 32 11 6 1
+BIND 0 493 0 1312288
+BIND 1 187 0 131104
+BIND 2 181 0 2162688
+BIND 3 188 0 2162688
+BIND 4 189 0 917504
+BIND 5 190 0 2162688
+BIND 6 191 0 2162688
+BIND 7 192 0 2162688
+PUSH 21 12 4294967295 0 11 6 0 0 0 0 0 0 164224 426368 98688 459136 0 655752 98304 0 32768 0 0 0 0 0 0 1 0 0 0 0
+PASS 136 "block55_swin_body_1" "../assets/spv/1d43e42fe973f02376f5c7f48946540ba2571e4645e14eab86927ab8b1ebb796__f04-dc5f1634de7e.spv" 32 8192 8 32 11 7 4
+BIND 0 494 0 1312288
+BIND 1 194 0 131104
+BIND 2 188 0 2162688
+BIND 3 195 0 2162688
+BIND 4 196 0 917504
+BIND 5 197 0 2523136
+BIND 6 198 0 2523136
+BIND 7 199 0 2523136
+PUSH 21 12 0 4294967295 11 7 0 0 0 0 0 0 164224 426368 98688 459136 0 655752 98304 0 32768 0 0 0 0 0 0 1 0 0 0 0
+PASS 136 "block55_swin_body_3" "../assets/spv/a59b807436e9b3dbb3ea891d4efdf58e87272c863627cee42f10a25629c2d719__f05-236aad961967.spv" 32 16384 8 32 11 7 4
+BIND 0 494 0 1312288
+BIND 1 194 0 131104
+BIND 2 188 0 2162688
+BIND 3 195 0 2162688
+BIND 4 196 0 917504
+BIND 5 197 0 2523136
+BIND 6 198 0 2523136
+BIND 7 199 0 2523136
+PUSH 21 12 0 4294967295 11 7 0 0 0 0 0 0 164224 426368 98688 459136 0 655752 98304 0 32768 0 0 0 0 0 0 1 0 0 0 0
+PASS 136 "block55_swin_body_4" "../assets/spv/10cfd7d20aaa75949cd590ef5dc5bcc47e80634c4ce651ec957fce923136668c__f06-8f592cf9576f.spv" 32 0 8 32 11 7 1
+BIND 0 494 0 1312288
+BIND 1 194 0 131104
+BIND 2 188 0 2162688
+BIND 3 195 0 2162688
+BIND 4 196 0 917504
+BIND 5 197 0 2523136
+BIND 6 198 0 2523136
+BIND 7 199 0 2523136
+PUSH 21 12 0 4294967295 11 7 0 0 0 0 0 0 164224 426368 98688 459136 0 655752 98304 0 32768 0 0 0 0 0 0 1 0 0 0 0
+PASS 137 "c3x_pre_c128" "../assets/spv/574726f96ab5c77a352954f563c81140fed5f7a6931b1b95eab7b5a926af40f5__f18-eb82244a26dc.spv" 32 8192 13 32 22 12 1
+BIND 0 200 0 361488
+BIND 1 201 0 65552
+BIND 2 202 0 4128768
+BIND 3 203 0 4128768
+BIND 4 204 0 458752
+BIND 5 205 0 4325376
+BIND 6 206 0 4325376
+BIND 7 207 0 4325376
+BIND 8 462 0 427776
+BIND 9 81 0 4128768
+BIND 10 202 0 4128768
+BIND 11 195 0 2162688
+BIND 12 478 0 4325376
+PUSH 42 24 4294967295 0 22 12 0 0 0 0 0 0 49408 114944 33024 131328 0 98304 0 21 256 128 213760 0 168 96 84 48 0 0 0 0
+PASS 137 "c3x_body_c128" "../assets/spv/bfe7f896332ebd9502c644110dcc539f6f83e591df9c8e0e5c50f907dfd3b6d1__f18-12569d767adf.spv" 32 32768 13 32 22 12 4
+BIND 0 200 0 361488
+BIND 1 201 0 65552
+BIND 2 202 0 4128768
+BIND 3 203 0 4128768
+BIND 4 204 0 458752
+BIND 5 205 0 4325376
+BIND 6 206 0 4325376
+BIND 7 207 0 4325376
+BIND 8 462 0 427776
+BIND 9 81 0 4128768
+BIND 10 202 0 4128768
+BIND 11 195 0 2162688
+BIND 12 478 0 4325376
+PUSH 42 24 4294967295 0 22 12 0 0 0 0 0 0 49408 114944 33024 131328 0 98304 0 21 256 128 213760 0 168 96 84 48 0 0 0 0
+PASS 137 "block56_swin_body_2" "../assets/spv/7f4caa589198a2f137f54cae9a9d71b36a9864c15957075819595ec55f69af6f__f18-ffde3c3d2379.spv" 32 0 8 32 22 12 1
+BIND 0 200 0 361488
+BIND 1 201 0 65552
+BIND 2 202 0 4128768
+BIND 3 203 0 4128768
+BIND 4 204 0 458752
+BIND 5 205 0 4325376
+BIND 6 206 0 4325376
+BIND 7 207 0 4325376
+PUSH 42 24 4294967295 0 22 12 0 0 0 0 0 0 49408 114944 33024 131328 0 180480 32768 0 16384 0 0 0 0 0 0 1 0 0 0 0
+PASS 137 "block56_swin_body_3" "../assets/spv/75a54dd630d8d2771fa97b41efa1fcf779f498fdab4d31743494205946dda503__f05-3c26fc5338aa.spv" 32 16384 8 32 22 12 2
+BIND 0 200 0 361488
+BIND 1 201 0 65552
+BIND 2 202 0 4128768
+BIND 3 203 0 4128768
+BIND 4 204 0 458752
+BIND 5 205 0 4325376
+BIND 6 206 0 4325376
+BIND 7 207 0 4325376
+PUSH 42 24 4294967295 0 22 12 0 0 0 0 0 0 49408 114944 33024 131328 0 180480 32768 0 16384 0 0 0 0 0 0 1 0 0 0 0
+PASS 137 "block56_swin_body_4" "../assets/spv/7c839f246426e9a5d1ee81aade2b2c5a62a1a8f026999f6a5748d90e03986987__f06-7c839f246426.spv" 32 0 8 32 22 12 1
+BIND 0 200 0 361488
+BIND 1 201 0 65552
+BIND 2 202 0 4128768
+BIND 3 203 0 4128768
+BIND 4 204 0 458752
+BIND 5 205 0 4325376
+BIND 6 206 0 4325376
+BIND 7 207 0 4325376
+PUSH 42 24 4294967295 0 22 12 0 0 0 0 0 0 49408 114944 33024 131328 0 180480 32768 0 16384 0 0 0 0 0 0 1 0 0 0 0
+PASS 138 "block57_swin_body_1" "../assets/spv/48d675eddb8686b043e6c0f600e89f5e60782050ffb2434edb796011e81861af__f04-958c9719869c.spv" 32 8192 8 32 21 13 2
+BIND 0 208 0 361488
+BIND 1 209 0 65552
+BIND 2 203 0 4128768
+BIND 3 210 0 4128768
+BIND 4 211 0 458752
+BIND 5 212 0 4472832
+BIND 6 213 0 4472832
+BIND 7 214 0 4472832
+PUSH 42 24 0 4294967295 21 13 0 0 0 0 0 0 49408 114944 33024 131328 0 180488 32768 0 16384 0 0 0 0 0 0 1 0 0 0 0
+PASS 138 "block57_swin_body_3" "../assets/spv/75a54dd630d8d2771fa97b41efa1fcf779f498fdab4d31743494205946dda503__f05-3c26fc5338aa.spv" 32 16384 8 32 21 13 2
+BIND 0 208 0 361488
+BIND 1 209 0 65552
+BIND 2 203 0 4128768
+BIND 3 210 0 4128768
+BIND 4 211 0 458752
+BIND 5 212 0 4472832
+BIND 6 213 0 4472832
+BIND 7 214 0 4472832
+PUSH 42 24 0 4294967295 21 13 0 0 0 0 0 0 49408 114944 33024 131328 0 180488 32768 0 16384 0 0 0 0 0 0 1 0 0 0 0
+PASS 138 "block57_swin_body_4" "../assets/spv/7c839f246426e9a5d1ee81aade2b2c5a62a1a8f026999f6a5748d90e03986987__f06-7c839f246426.spv" 32 0 8 32 21 13 1
+BIND 0 208 0 361488
+BIND 1 209 0 65552
+BIND 2 203 0 4128768
+BIND 3 210 0 4128768
+BIND 4 211 0 458752
+BIND 5 212 0 4472832
+BIND 6 213 0 4472832
+BIND 7 214 0 4472832
+PUSH 42 24 0 4294967295 21 13 0 0 0 0 0 0 49408 114944 33024 131328 0 180488 32768 0 16384 0 0 0 0 0 0 1 0 0 0 0
+PASS 139 "block58_swin_body_1" "../assets/spv/48d675eddb8686b043e6c0f600e89f5e60782050ffb2434edb796011e81861af__f04-958c9719869c.spv" 32 8192 8 32 21 12 2
+BIND 0 215 0 361488
+BIND 1 216 0 65552
+BIND 2 210 0 4128768
+BIND 3 217 0 4128768
+BIND 4 218 0 458752
+BIND 5 219 0 4128768
+BIND 6 220 0 4128768
+BIND 7 221 0 4128768
+PUSH 42 24 0 0 21 12 0 0 0 0 0 0 49408 114944 33024 131328 0 180488 32768 0 16384 0 0 0 0 0 0 1 0 0 0 0
+PASS 139 "block58_swin_body_3" "../assets/spv/75a54dd630d8d2771fa97b41efa1fcf779f498fdab4d31743494205946dda503__f05-3c26fc5338aa.spv" 32 16384 8 32 21 12 2
+BIND 0 215 0 361488
+BIND 1 216 0 65552
+BIND 2 210 0 4128768
+BIND 3 217 0 4128768
+BIND 4 218 0 458752
+BIND 5 219 0 4128768
+BIND 6 220 0 4128768
+BIND 7 221 0 4128768
+PUSH 42 24 0 0 21 12 0 0 0 0 0 0 49408 114944 33024 131328 0 180488 32768 0 16384 0 0 0 0 0 0 1 0 0 0 0
+PASS 139 "block58_swin_body_4" "../assets/spv/7c839f246426e9a5d1ee81aade2b2c5a62a1a8f026999f6a5748d90e03986987__f06-7c839f246426.spv" 32 0 8 32 21 12 1
+BIND 0 215 0 361488
+BIND 1 216 0 65552
+BIND 2 210 0 4128768
+BIND 3 217 0 4128768
+BIND 4 218 0 458752
+BIND 5 219 0 4128768
+BIND 6 220 0 4128768
+BIND 7 221 0 4128768
+PUSH 42 24 0 0 21 12 0 0 0 0 0 0 49408 114944 33024 131328 0 180488 32768 0 16384 0 0 0 0 0 0 1 0 0 0 0
+PASS 140 "block59_swin_body_1" "../assets/spv/48d675eddb8686b043e6c0f600e89f5e60782050ffb2434edb796011e81861af__f04-958c9719869c.spv" 32 8192 8 32 22 13 2
+BIND 0 222 0 361488
+BIND 1 223 0 65552
+BIND 2 217 0 4128768
+BIND 3 224 0 4128768
+BIND 4 225 0 458752
+BIND 5 226 0 4685824
+BIND 6 227 0 4685824
+BIND 7 228 0 4685824
+PUSH 42 24 4294967295 4294967295 22 13 0 0 0 0 0 0 49408 114944 33024 131328 0 180488 32768 0 16384 0 0 0 0 0 0 1 0 0 0 0
+PASS 140 "block59_swin_body_3" "../assets/spv/75a54dd630d8d2771fa97b41efa1fcf779f498fdab4d31743494205946dda503__f05-3c26fc5338aa.spv" 32 16384 8 32 22 13 2
+BIND 0 222 0 361488
+BIND 1 223 0 65552
+BIND 2 217 0 4128768
+BIND 3 224 0 4128768
+BIND 4 225 0 458752
+BIND 5 226 0 4685824
+BIND 6 227 0 4685824
+BIND 7 228 0 4685824
+PUSH 42 24 4294967295 4294967295 22 13 0 0 0 0 0 0 49408 114944 33024 131328 0 180488 32768 0 16384 0 0 0 0 0 0 1 0 0 0 0
+PASS 140 "block59_swin_body_4" "../assets/spv/7c839f246426e9a5d1ee81aade2b2c5a62a1a8f026999f6a5748d90e03986987__f06-7c839f246426.spv" 32 0 8 32 22 13 1
+BIND 0 222 0 361488
+BIND 1 223 0 65552
+BIND 2 217 0 4128768
+BIND 3 224 0 4128768
+BIND 4 225 0 458752
+BIND 5 226 0 4685824
+BIND 6 227 0 4685824
+BIND 7 228 0 4685824
+PUSH 42 24 4294967295 4294967295 22 13 0 0 0 0 0 0 49408 114944 33024 131328 0 180488 32768 0 16384 0 0 0 0 0 0 1 0 0 0 0
+PASS 141 "block60_swin_body_1" "../assets/spv/48d675eddb8686b043e6c0f600e89f5e60782050ffb2434edb796011e81861af__f04-958c9719869c.spv" 32 8192 8 32 22 12 2
+BIND 0 229 0 361488
+BIND 1 230 0 65552
+BIND 2 224 0 4128768
+BIND 3 231 0 4128768
+BIND 4 232 0 458752
+BIND 5 233 0 4325376
+BIND 6 234 0 4325376
+BIND 7 235 0 4325376
+PUSH 42 24 4294967295 0 22 12 0 0 0 0 0 0 49408 114944 33024 131328 0 180488 32768 0 16384 0 0 0 0 0 0 1 0 0 0 0
+PASS 141 "block60_swin_body_3" "../assets/spv/75a54dd630d8d2771fa97b41efa1fcf779f498fdab4d31743494205946dda503__f05-3c26fc5338aa.spv" 32 16384 8 32 22 12 2
+BIND 0 229 0 361488
+BIND 1 230 0 65552
+BIND 2 224 0 4128768
+BIND 3 231 0 4128768
+BIND 4 232 0 458752
+BIND 5 233 0 4325376
+BIND 6 234 0 4325376
+BIND 7 235 0 4325376
+PUSH 42 24 4294967295 0 22 12 0 0 0 0 0 0 49408 114944 33024 131328 0 180488 32768 0 16384 0 0 0 0 0 0 1 0 0 0 0
+PASS 141 "block60_swin_body_4" "../assets/spv/7c839f246426e9a5d1ee81aade2b2c5a62a1a8f026999f6a5748d90e03986987__f06-7c839f246426.spv" 32 0 8 32 22 12 1
+BIND 0 229 0 361488
+BIND 1 230 0 65552
+BIND 2 224 0 4128768
+BIND 3 231 0 4128768
+BIND 4 232 0 458752
+BIND 5 233 0 4325376
+BIND 6 234 0 4325376
+BIND 7 235 0 4325376
+PUSH 42 24 4294967295 0 22 12 0 0 0 0 0 0 49408 114944 33024 131328 0 180488 32768 0 16384 0 0 0 0 0 0 1 0 0 0 0
+PASS 142 "block61_swin_body_1" "../assets/spv/48d675eddb8686b043e6c0f600e89f5e60782050ffb2434edb796011e81861af__f04-958c9719869c.spv" 32 8192 8 32 21 13 2
+BIND 0 236 0 361488
+BIND 1 237 0 65552
+BIND 2 231 0 4128768
+BIND 3 238 0 4128768
+BIND 4 239 0 458752
+BIND 5 240 0 4472832
+BIND 6 241 0 4472832
+BIND 7 242 0 4472832
+PUSH 42 24 0 4294967295 21 13 0 0 0 0 0 0 49408 114944 33024 131328 0 180488 32768 0 16384 0 0 0 0 0 0 1 0 0 0 0
+PASS 142 "block61_swin_body_3" "../assets/spv/75a54dd630d8d2771fa97b41efa1fcf779f498fdab4d31743494205946dda503__f05-3c26fc5338aa.spv" 32 16384 8 32 21 13 2
+BIND 0 236 0 361488
+BIND 1 237 0 65552
+BIND 2 231 0 4128768
+BIND 3 238 0 4128768
+BIND 4 239 0 458752
+BIND 5 240 0 4472832
+BIND 6 241 0 4472832
+BIND 7 242 0 4472832
+PUSH 42 24 0 4294967295 21 13 0 0 0 0 0 0 49408 114944 33024 131328 0 180488 32768 0 16384 0 0 0 0 0 0 1 0 0 0 0
+PASS 142 "block61_swin_body_4" "../assets/spv/7c839f246426e9a5d1ee81aade2b2c5a62a1a8f026999f6a5748d90e03986987__f06-7c839f246426.spv" 32 0 8 32 21 13 1
+BIND 0 236 0 361488
+BIND 1 237 0 65552
+BIND 2 231 0 4128768
+BIND 3 238 0 4128768
+BIND 4 239 0 458752
+BIND 5 240 0 4472832
+BIND 6 241 0 4472832
+BIND 7 242 0 4472832
+PUSH 42 24 0 4294967295 21 13 0 0 0 0 0 0 49408 114944 33024 131328 0 180488 32768 0 16384 0 0 0 0 0 0 1 0 0 0 0
+PASS 143 "c3x_pre_c64" "../assets/spv/ada00b9e6194934c05364337c42dc945c93e394d371167d1a236195cbe8205d9__f18-c690b9aa292b.spv" 32 2048 12 32 42 24 1
+BIND 0 243 0 107024
+BIND 1 244 0 32784
+BIND 2 245 0 8257536
+BIND 3 246 0 8257536
+BIND 4 247 0 229376
+BIND 5 248 0 8257536
+BIND 6 249 0 8257536
+BIND 8 464 0 124032
+BIND 9 38 0 8257536
+BIND 10 245 0 8257536
+BIND 11 238 0 4128768
+BIND 12 477 0 8257536
+PUSH 84 48 0 0 42 24 0 0 0 0 0 0 16512 32896 12416 41088 0 28672 0 42 128 64 61952 0 336 192 168 96 0 0 0 0
+PASS 143 "c3x_body_c64" "../assets/spv/b9d34483ee3c0e31de1dd6f80b1a5faa1a60c7ed23e51218968f29c479d46327__f18-542231a6d6f7.spv" 32 16384 12 32 42 24 2
+BIND 0 243 0 107024
+BIND 1 244 0 32784
+BIND 2 245 0 8257536
+BIND 3 246 0 8257536
+BIND 4 247 0 229376
+BIND 5 248 0 8257536
+BIND 6 249 0 8257536
+BIND 8 464 0 124032
+BIND 9 38 0 8257536
+BIND 10 245 0 8257536
+BIND 11 238 0 4128768
+BIND 12 477 0 8257536
+PUSH 84 48 0 0 42 24 0 0 0 0 0 0 16512 32896 12416 41088 0 28672 0 42 128 64 61952 0 336 192 168 96 0 0 0 0
+PASS 143 "block62_swin_body_2" "../assets/spv/af74ba2043c4b82a416d937b18b73fee17bdc1988fcfa259a03d8285f1c4babf__f18-af74ba2043c4.spv" 32 0 7 32 42 24 1
+BIND 0 243 0 107024
+BIND 1 244 0 32784
+BIND 2 245 0 8257536
+BIND 3 246 0 8257536
+BIND 4 247 0 229376
+BIND 5 248 0 8257536
+BIND 6 249 0 8257536
+PUSH 84 48 0 0 42 24 0 0 0 0 0 0 16512 32896 12416 41088 0 53376 12288 0 8192 0 0 0 0 0 0 1 0 0 0 0
+PASS 143 "block62_swin_body_3" "../assets/spv/8e5728f5c1db3ba4d478e6d31ffcf428c7d4d04f7cd589b541e653f83d520564__c64-attention-wo.spv" 32 16384 7 32 42 24 1
+BIND 0 243 0 107024
+BIND 1 244 0 32784
+BIND 2 245 0 8257536
+BIND 3 246 0 8257536
+BIND 4 247 0 229376
+BIND 5 248 0 8257536
+BIND 6 249 0 8257536
+PUSH 84 48 0 0 42 24 0 0 0 0 0 0 16512 32896 12416 41088 0 53376 12288 0 8192 0 0 0 0 0 0 1 0 0 0 0
+PASS 144 "block63_swin_body_1" "../assets/spv/6a1e52e7061a4a3ca10a102466a56f67d8aaf1cac2975c98067724a7b81a75ab__f04-8aa2595a969b.spv" 32 8192 7 32 43 25 1
+BIND 0 250 0 107024
+BIND 1 251 0 32784
+BIND 2 246 0 8257536
+BIND 3 252 0 8257536
+BIND 4 253 0 229376
+BIND 5 254 0 8806400
+BIND 6 255 0 8806400
+PUSH 84 48 4294967295 4294967295 43 25 0 0 0 0 0 0 16512 32896 12416 41088 0 53384 12288 0 8192 0 0 0 0 0 0 1 0 0 0 0
+PASS 144 "block63_swin_body_3" "../assets/spv/8e5728f5c1db3ba4d478e6d31ffcf428c7d4d04f7cd589b541e653f83d520564__c64-attention-wo.spv" 32 16384 7 32 43 25 1
+BIND 0 250 0 107024
+BIND 1 251 0 32784
+BIND 2 246 0 8257536
+BIND 3 252 0 8257536
+BIND 4 253 0 229376
+BIND 5 254 0 8806400
+BIND 6 255 0 8806400
+PUSH 84 48 4294967295 4294967295 43 25 0 0 0 0 0 0 16512 32896 12416 41088 0 53384 12288 0 8192 0 0 0 0 0 0 1 0 0 0 0
+PASS 145 "block64_swin_body_1" "../assets/spv/6a1e52e7061a4a3ca10a102466a56f67d8aaf1cac2975c98067724a7b81a75ab__f04-8aa2595a969b.spv" 32 8192 7 32 43 24 1
+BIND 0 256 0 107024
+BIND 1 257 0 32784
+BIND 2 252 0 8257536
+BIND 3 258 0 8257536
+BIND 4 259 0 229376
+BIND 5 260 0 8454144
+BIND 6 261 0 8454144
+PUSH 84 48 4294967295 0 43 24 0 0 0 0 0 0 16512 32896 12416 41088 0 53384 12288 0 8192 0 0 0 0 0 0 1 0 0 0 0
+PASS 145 "block64_swin_body_3" "../assets/spv/8e5728f5c1db3ba4d478e6d31ffcf428c7d4d04f7cd589b541e653f83d520564__c64-attention-wo.spv" 32 16384 7 32 43 24 1
+BIND 0 256 0 107024
+BIND 1 257 0 32784
+BIND 2 252 0 8257536
+BIND 3 258 0 8257536
+BIND 4 259 0 229376
+BIND 5 260 0 8454144
+BIND 6 261 0 8454144
+PUSH 84 48 4294967295 0 43 24 0 0 0 0 0 0 16512 32896 12416 41088 0 53384 12288 0 8192 0 0 0 0 0 0 1 0 0 0 0
+PASS 146 "block65_swin_body_1" "../assets/spv/6a1e52e7061a4a3ca10a102466a56f67d8aaf1cac2975c98067724a7b81a75ab__f04-8aa2595a969b.spv" 32 8192 7 32 42 25 1
+BIND 0 262 0 107024
+BIND 1 263 0 32784
+BIND 2 258 0 8257536
+BIND 3 264 0 8257536
+BIND 4 265 0 229376
+BIND 5 266 0 8601600
+BIND 6 267 0 8601600
+PUSH 84 48 0 4294967295 42 25 0 0 0 0 0 0 16512 32896 12416 41088 0 53384 12288 0 8192 0 0 0 0 0 0 1 0 0 0 0
+PASS 146 "block65_swin_body_3" "../assets/spv/8e5728f5c1db3ba4d478e6d31ffcf428c7d4d04f7cd589b541e653f83d520564__c64-attention-wo.spv" 32 16384 7 32 42 25 1
+BIND 0 262 0 107024
+BIND 1 263 0 32784
+BIND 2 258 0 8257536
+BIND 3 264 0 8257536
+BIND 4 265 0 229376
+BIND 5 266 0 8601600
+BIND 6 267 0 8601600
+PUSH 84 48 0 4294967295 42 25 0 0 0 0 0 0 16512 32896 12416 41088 0 53384 12288 0 8192 0 0 0 0 0 0 1 0 0 0 0
+PASS 147 "f2c32_block66_fused" "../assets/spv/65a6d5efef8c8dce3f64f0a1e1c6538001e64cad86c38caa78dfde2237cfac8e__f19-7f1ad115cb46.spv" 32 8192 7 32 84 48 1
+BIND 0 268 0 33296
+BIND 1 269 0 16400
+BIND 2 466 0 37952
+BIND 3 270 0 16515072
+BIND 4 271 0 50176
+BIND 5 264 0 8257536
+BIND 6 15 0 16515072
+PUSH 168 0 0 0 9344 5248 13440 0 16512 5120 4096 0 0 0 96 0 0 8192 0 84 64 32 18944 0 672 384 336 192 0 0 0 0
+PASS 148 "block67_swin_body_1" "../assets/spv/4e2fe9c74d75a27b98ee2571be2b9696e646feb88359ee9ed5c0afc7708c10cb__f02-4c034a532ce6.spv" 32 8192 5 16 85 49 1
+BIND 0 272 0 33296
+BIND 1 273 0 16400
+BIND 2 270 0 16515072
+BIND 3 274 0 16515072
+BIND 4 275 0 50176
+PUSH 168 4294967295 0 0 9344 5248 13440 0 16512 5120 4096 0 0 0 96 4294967295
+PASS 149 "block68_swin_body_1" "../assets/spv/4e2fe9c74d75a27b98ee2571be2b9696e646feb88359ee9ed5c0afc7708c10cb__f02-4c034a532ce6.spv" 32 8192 5 16 85 48 1
+BIND 0 276 0 33296
+BIND 1 277 0 16400
+BIND 2 274 0 16515072
+BIND 3 278 0 16515072
+BIND 4 279 0 50176
+PUSH 168 4294967295 0 0 9344 5248 13440 0 16512 5120 4096 0 0 0 96 0
+PASS 150 "block69_swin_body_1" "../assets/spv/4e2fe9c74d75a27b98ee2571be2b9696e646feb88359ee9ed5c0afc7708c10cb__f02-4c034a532ce6.spv" 32 8192 5 32 84 49 1
+BIND 0 280 0 33296
+BIND 1 281 0 16400
+BIND 2 278 0 16515072
+BIND 3 282 0 16515072
+BIND 4 283 0 50176
+PUSH 168 0 0 0 9344 5248 13440 0 16512 5120 4096 0 0 0 96 4294967295 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+PASS 151 "s37_fold_body_r1a_v1" "../assets/spv/c204ddbab1a149fcb4334fbb611c56ffccac7d954e311fb8428e29bd688921e6__f20-215aca679aaa.spv" 32 29184 6 32 169 97 1
+BIND 0 468 0 35456
+BIND 1 474 0 16400
+BIND 2 282 0 16515072
+BIND 3 473 0 14745600
+BIND 4 475 0 50176
+BIND 5 446 0 66060288
+PUSH 336 4294967295 0 0 0 4096 8576 15872 17536 16896 4096 0 0 0 192 4294967295 17664 17696 1 0 0 0 0 0 0 0 0 0 672 384 0 0
+PASS 151 "ioport_block70_2" "../assets/spv/5b14b9a3c4e94dc4fdb4c84e43a475a8aacd463998ce40a8322e3b54d21e1c41__f21-b49ee2a8ef02.spv" 32 0 8 32 28800 1 1
+BIND 0 468 0 35456
+BIND 1 471 0 40550480
+BIND 2 473 0 14745600
+BIND 3 469 0 4
+BIND 4 469 0 4
+BIND 5 470 0 4
+BIND 6 469 0 4
+BIND 7 476 0 29491200
+PUSH 1344 768 1280 720 32 16 17024 0 0 0 0 0 0 0 0 0 0 0 0 0 1280 720 0 0 3686400 3686420 7372820 9216020 0 3686400 0 0
+OUTPUT 476 float32 "frame_out.bin"
+POLICY 0 1 1 1 0
+POLICY 1 1 1 1 0
+POLICY 2 0 0 1 0
+POLICY 3 0 1 2 0
+POLICY 4 1 0 226 0
+POLICY 5 1 2 2 0
+POLICY 6 1 2 2 0
+POLICY 7 0 2 3 0
+POLICY 8 1 0 226 0
+POLICY 9 1 3 3 0
+POLICY 10 1 3 3 0
+POLICY 11 0 3 4 0
+POLICY 12 1 0 226 0
+POLICY 13 1 4 4 0
+POLICY 14 1 4 4 0
+POLICY 15 0 4 219 0
+POLICY 16 1 0 226 0
+POLICY 17 1 6 7 0
+POLICY 18 1 7 7 0
+POLICY 19 0 5 6 0
+POLICY 20 0 7 8 0
+POLICY 21 1 0 226 0
+POLICY 22 0 6 6 0
+POLICY 23 0 6 7 0
+POLICY 24 1 8 9 0
+POLICY 25 1 9 9 0
+POLICY 26 0 9 10 0
+POLICY 27 1 0 226 0
+POLICY 28 0 8 8 0
+POLICY 29 0 8 9 0
+POLICY 30 1 10 11 0
+POLICY 31 1 11 11 0
+POLICY 32 0 11 12 0
+POLICY 33 1 0 226 0
+POLICY 34 0 10 10 0
+POLICY 35 0 10 11 0
+POLICY 36 1 12 14 0
+POLICY 37 1 13 13 0
+POLICY 38 0 14 209 0
+POLICY 39 1 0 226 0
+POLICY 40 0 12 12 0
+POLICY 41 0 12 14 0
+POLICY 42 0 13 14 0
+POLICY 43 1 15 17 0
+POLICY 44 1 16 16 0
+POLICY 45 0 14 15 0
+POLICY 46 0 17 18 0
+POLICY 47 1 0 226 0
+POLICY 48 0 15 15 0
+POLICY 49 0 15 17 0
+POLICY 50 0 16 17 0
+POLICY 51 1 18 20 0
+POLICY 52 1 19 19 0
+POLICY 53 0 20 21 0
+POLICY 54 1 0 226 0
+POLICY 55 0 18 18 0
+POLICY 56 0 18 20 0
+POLICY 57 0 19 20 0
+POLICY 58 1 21 23 0
+POLICY 59 1 22 22 0
+POLICY 60 0 23 24 0
+POLICY 61 1 0 226 0
+POLICY 62 0 21 21 0
+POLICY 63 0 21 23 0
+POLICY 64 0 22 23 0
+POLICY 65 1 24 26 0
+POLICY 66 1 25 25 0
+POLICY 67 0 26 27 0
+POLICY 68 1 0 226 0
+POLICY 69 0 24 24 0
+POLICY 70 0 24 26 0
+POLICY 71 0 25 26 0
+POLICY 72 1 27 29 0
+POLICY 73 1 28 28 0
+POLICY 74 0 29 30 0
+POLICY 75 1 0 226 0
+POLICY 76 0 27 27 0
+POLICY 77 0 27 29 0
+POLICY 78 0 28 29 0
+POLICY 79 1 30 32 0
+POLICY 80 1 31 31 0
+POLICY 81 0 32 189 0
+POLICY 82 1 0 226 0
+POLICY 83 0 30 30 0
+POLICY 84 0 30 32 0
+POLICY 85 0 31 32 0
+POLICY 86 1 33 35 0
+POLICY 87 1 34 34 0
+POLICY 88 0 32 33 0
+POLICY 89 0 35 36 0
+POLICY 90 1 0 226 0
+POLICY 91 0 33 33 0
+POLICY 92 0 33 35 0
+POLICY 93 0 34 35 0
+POLICY 94 1 36 38 0
+POLICY 95 1 37 37 0
+POLICY 96 0 38 39 0
+POLICY 97 1 0 226 0
+POLICY 98 0 36 36 0
+POLICY 99 0 36 38 0
+POLICY 100 0 37 38 0
+POLICY 101 1 39 41 0
+POLICY 102 1 40 40 0
+POLICY 103 0 41 42 0
+POLICY 104 1 0 226 0
+POLICY 105 0 39 39 0
+POLICY 106 0 39 41 0
+POLICY 107 0 40 41 0
+POLICY 108 1 42 44 0
+POLICY 109 1 43 43 0
+POLICY 110 0 44 45 0
+POLICY 111 1 0 226 0
+POLICY 112 0 42 42 0
+POLICY 113 0 42 44 0
+POLICY 114 0 43 44 0
+POLICY 115 1 45 47 0
+POLICY 116 1 46 46 0
+POLICY 117 0 47 48 0
+POLICY 118 1 0 226 0
+POLICY 119 0 45 45 0
+POLICY 120 0 45 47 0
+POLICY 121 0 46 47 0
+POLICY 122 1 48 50 0
+POLICY 123 1 49 49 0
+POLICY 124 0 50 51 0
+POLICY 125 1 0 226 0
+POLICY 126 0 48 48 0
+POLICY 127 0 48 50 0
+POLICY 128 0 49 50 0
+POLICY 129 1 51 53 0
+POLICY 130 1 52 52 0
+POLICY 131 0 53 54 0
+POLICY 132 1 0 226 0
+POLICY 133 0 51 51 0
+POLICY 134 0 51 53 0
+POLICY 135 0 52 53 0
+POLICY 136 1 54 56 0
+POLICY 137 1 55 55 0
+POLICY 138 0 56 163 0
+POLICY 139 1 0 226 0
+POLICY 140 0 54 54 0
+POLICY 141 0 54 56 0
+POLICY 142 0 55 56 0
+POLICY 143 1 163 167 0
+POLICY 144 1 166 166 0
+POLICY 145 0 163 165 0
+POLICY 146 0 167 168 0
+POLICY 147 1 0 226 0
+POLICY 148 0 163 165 0
+POLICY 149 0 165 167 0
+POLICY 150 0 166 167 0
+POLICY 151 1 168 170 0
+POLICY 152 1 169 169 0
+POLICY 153 0 170 171 0
+POLICY 154 1 0 226 0
+POLICY 155 0 168 168 0
+POLICY 156 0 168 170 0
+POLICY 157 0 169 170 0
+POLICY 158 1 171 173 0
+POLICY 159 1 172 172 0
+POLICY 160 0 173 174 0
+POLICY 161 1 0 226 0
+POLICY 162 0 171 171 0
+POLICY 163 0 171 173 0
+POLICY 164 0 172 173 0
+POLICY 165 1 174 176 0
+POLICY 166 1 175 175 0
+POLICY 167 0 176 177 0
+POLICY 168 1 0 226 0
+POLICY 169 0 174 174 0
+POLICY 170 0 174 176 0
+POLICY 171 0 175 176 0
+POLICY 172 1 177 179 0
+POLICY 173 1 178 178 0
+POLICY 174 0 179 180 0
+POLICY 175 1 0 226 0
+POLICY 176 0 177 177 0
+POLICY 177 0 177 179 0
+POLICY 178 0 178 179 0
+POLICY 179 1 180 182 0
+POLICY 180 1 181 181 0
+POLICY 181 0 182 183 0
+POLICY 182 1 0 226 0
+POLICY 183 0 180 180 0
+POLICY 184 0 180 182 0
+POLICY 185 0 181 182 0
+POLICY 186 1 183 185 0
+POLICY 187 1 184 184 0
+POLICY 188 0 185 186 0
+POLICY 189 1 0 226 0
+POLICY 190 0 183 183 0
+POLICY 191 0 183 185 0
+POLICY 192 0 184 185 0
+POLICY 193 1 186 188 0
+POLICY 194 1 187 187 0
+POLICY 195 0 188 189 0
+POLICY 196 1 0 226 0
+POLICY 197 0 186 186 0
+POLICY 198 0 186 188 0
+POLICY 199 0 187 188 0
+POLICY 200 1 189 193 0
+POLICY 201 1 192 192 0
+POLICY 202 0 189 191 0
+POLICY 203 0 193 194 0
+POLICY 204 1 0 226 0
+POLICY 205 0 189 191 0
+POLICY 206 0 191 193 0
+POLICY 207 0 192 193 0
+POLICY 208 1 194 196 0
+POLICY 209 1 195 195 0
+POLICY 210 0 196 197 0
+POLICY 211 1 0 226 0
+POLICY 212 0 194 194 0
+POLICY 213 0 194 196 0
+POLICY 214 0 195 196 0
+POLICY 215 1 197 199 0
+POLICY 216 1 198 198 0
+POLICY 217 0 199 200 0
+POLICY 218 1 0 226 0
+POLICY 219 0 197 197 0
+POLICY 220 0 197 199 0
+POLICY 221 0 198 199 0
+POLICY 222 1 200 202 0
+POLICY 223 1 201 201 0
+POLICY 224 0 202 203 0
+POLICY 225 1 0 226 0
+POLICY 226 0 200 200 0
+POLICY 227 0 200 202 0
+POLICY 228 0 201 202 0
+POLICY 229 1 203 205 0
+POLICY 230 1 204 204 0
+POLICY 231 0 205 206 0
+POLICY 232 1 0 226 0
+POLICY 233 0 203 203 0
+POLICY 234 0 203 205 0
+POLICY 235 0 204 205 0
+POLICY 236 1 206 208 0
+POLICY 237 1 207 207 0
+POLICY 238 0 208 209 0
+POLICY 239 1 0 226 0
+POLICY 240 0 206 206 0
+POLICY 241 0 206 208 0
+POLICY 242 0 207 208 0
+POLICY 243 1 209 212 0
+POLICY 244 1 212 212 0
+POLICY 245 0 209 211 0
+POLICY 246 0 212 213 0
+POLICY 247 1 0 226 0
+POLICY 248 0 209 211 0
+POLICY 249 0 211 212 0
+POLICY 250 1 213 214 0
+POLICY 251 1 214 214 0
+POLICY 252 0 214 215 0
+POLICY 253 1 0 226 0
+POLICY 254 0 213 213 0
+POLICY 255 0 213 214 0
+POLICY 256 1 215 216 0
+POLICY 257 1 216 216 0
+POLICY 258 0 216 217 0
+POLICY 259 1 0 226 0
+POLICY 260 0 215 215 0
+POLICY 261 0 215 216 0
+POLICY 262 1 217 218 0
+POLICY 263 1 218 218 0
+POLICY 264 0 218 219 0
+POLICY 265 1 0 226 0
+POLICY 266 0 217 217 0
+POLICY 267 0 217 218 0
+POLICY 268 1 219 219 0
+POLICY 269 1 219 219 0
+POLICY 270 0 219 220 0
+POLICY 271 1 0 226 0
+POLICY 272 1 220 220 0
+POLICY 273 1 220 220 0
+POLICY 274 0 220 221 0
+POLICY 275 1 0 226 0
+POLICY 276 1 221 221 0
+POLICY 277 1 221 221 0
+POLICY 278 0 221 222 0
+POLICY 279 1 0 226 0
+POLICY 280 1 222 222 0
+POLICY 281 1 222 222 0
+POLICY 282 0 222 223 0
+POLICY 283 1 0 226 0
+POLICY 284 1 0 226 0
+POLICY 285 1 0 226 0
+POLICY 286 1 57 60 0
+POLICY 287 1 59 59 0
+POLICY 288 0 57 58 0
+POLICY 289 0 58 60 0
+POLICY 290 0 59 60 1
+POLICY 291 0 60 62 0
+POLICY 292 0 56 58 0
+POLICY 293 1 61 64 0
+POLICY 294 1 63 63 0
+POLICY 295 0 61 62 0
+POLICY 296 0 62 64 0
+POLICY 297 0 63 64 1
+POLICY 298 0 64 66 0
+POLICY 299 1 65 68 0
+POLICY 300 1 67 67 0
+POLICY 301 0 65 66 0
+POLICY 302 0 66 68 0
+POLICY 303 0 67 68 1
+POLICY 304 0 68 70 0
+POLICY 305 1 69 72 0
+POLICY 306 1 71 71 0
+POLICY 307 0 69 70 0
+POLICY 308 0 70 72 0
+POLICY 309 0 71 72 1
+POLICY 310 0 72 74 0
+POLICY 311 1 73 76 0
+POLICY 312 1 75 75 0
+POLICY 313 0 73 74 0
+POLICY 314 0 74 76 0
+POLICY 315 0 75 76 1
+POLICY 316 0 76 78 0
+POLICY 317 1 77 80 0
+POLICY 318 1 79 79 0
+POLICY 319 0 77 78 0
+POLICY 320 0 78 80 0
+POLICY 321 0 79 80 1
+POLICY 322 0 80 82 0
+POLICY 323 1 81 84 0
+POLICY 324 1 83 83 0
+POLICY 325 0 81 82 0
+POLICY 326 0 82 84 0
+POLICY 327 0 83 84 1
+POLICY 328 0 84 86 0
+POLICY 329 1 85 89 0
+POLICY 330 1 87 87 0
+POLICY 331 0 85 86 0
+POLICY 332 0 86 88 0
+POLICY 333 0 87 88 0
+POLICY 334 0 88 130 0
+POLICY 335 0 88 89 1
+POLICY 336 0 89 91 0
+POLICY 337 1 131 134 0
+POLICY 338 1 133 133 0
+POLICY 339 0 131 132 0
+POLICY 340 0 132 134 0
+POLICY 341 0 133 134 1
+POLICY 342 0 134 136 0
+POLICY 343 0 130 132 0
+POLICY 344 1 135 138 0
+POLICY 345 1 137 137 0
+POLICY 346 0 135 136 0
+POLICY 347 0 136 138 0
+POLICY 348 0 137 138 1
+POLICY 349 0 138 140 0
+POLICY 350 1 139 142 0
+POLICY 351 1 141 141 0
+POLICY 352 0 139 140 0
+POLICY 353 0 140 142 0
+POLICY 354 0 141 142 1
+POLICY 355 0 142 144 0
+POLICY 356 1 143 146 0
+POLICY 357 1 145 145 0
+POLICY 358 0 143 144 0
+POLICY 359 0 144 146 0
+POLICY 360 0 145 146 1
+POLICY 361 0 146 148 0
+POLICY 362 1 147 150 0
+POLICY 363 1 149 149 0
+POLICY 364 0 147 148 0
+POLICY 365 0 148 150 0
+POLICY 366 0 149 150 1
+POLICY 367 0 150 152 0
+POLICY 368 1 151 154 0
+POLICY 369 1 153 153 0
+POLICY 370 0 151 152 0
+POLICY 371 0 152 154 0
+POLICY 372 0 153 154 1
+POLICY 373 0 154 156 0
+POLICY 374 1 155 158 0
+POLICY 375 1 157 157 0
+POLICY 376 0 155 156 0
+POLICY 377 0 156 158 0
+POLICY 378 0 157 158 1
+POLICY 379 0 158 160 0
+POLICY 380 1 159 162 0
+POLICY 381 1 161 161 0
+POLICY 382 0 159 160 0
+POLICY 383 0 160 162 0
+POLICY 384 0 161 162 1
+POLICY 385 0 162 163 0
+POLICY 386 1 0 226 0
+POLICY 387 0 94 96 0
+POLICY 388 0 90 91 0
+POLICY 389 0 91 94 0
+POLICY 390 0 92 93 0
+POLICY 391 0 93 94 0
+POLICY 392 1 90 94 0
+POLICY 393 1 92 92 0
+POLICY 394 0 99 101 0
+POLICY 395 0 95 96 0
+POLICY 396 0 96 99 0
+POLICY 397 0 97 98 0
+POLICY 398 0 98 99 0
+POLICY 399 1 95 99 0
+POLICY 400 1 97 97 0
+POLICY 401 0 104 106 0
+POLICY 402 0 100 101 0
+POLICY 403 0 101 104 0
+POLICY 404 0 102 103 0
+POLICY 405 0 103 104 0
+POLICY 406 1 100 104 0
+POLICY 407 1 102 102 0
+POLICY 408 0 109 111 0
+POLICY 409 0 105 106 0
+POLICY 410 0 106 109 0
+POLICY 411 0 107 108 0
+POLICY 412 0 108 109 0
+POLICY 413 1 105 109 0
+POLICY 414 1 107 107 0
+POLICY 415 0 114 116 0
+POLICY 416 0 110 111 0
+POLICY 417 0 111 114 0
+POLICY 418 0 112 113 0
+POLICY 419 0 113 114 0
+POLICY 420 1 110 114 0
+POLICY 421 1 112 112 0
+POLICY 422 0 119 121 0
+POLICY 423 0 115 116 0
+POLICY 424 0 116 119 0
+POLICY 425 0 117 118 0
+POLICY 426 0 118 119 0
+POLICY 427 1 115 119 0
+POLICY 428 1 117 117 0
+POLICY 429 0 124 126 0
+POLICY 430 0 120 121 0
+POLICY 431 0 121 124 0
+POLICY 432 0 122 123 0
+POLICY 433 0 123 124 0
+POLICY 434 1 120 124 0
+POLICY 435 1 122 122 0
+POLICY 436 0 129 130 0
+POLICY 437 0 125 126 0
+POLICY 438 0 126 129 0
+POLICY 439 0 127 128 0
+POLICY 440 0 128 129 0
+POLICY 441 1 125 129 0
+POLICY 442 1 127 127 0
+POLICY 443 1 0 0 0
+POLICY 444 1 0 226 0
+POLICY 445 1 0 0 0
+POLICY 446 0 0 223 0
+POLICY 447 1 0 0 0
+POLICY 448 1 0 226 0
+POLICY 449 1 5 5 0
+POLICY 450 1 0 226 0
+POLICY 451 1 14 14 0
+POLICY 452 1 0 226 0
+POLICY 453 1 32 32 0
+POLICY 454 1 0 226 0
+POLICY 455 1 56 56 0
+POLICY 456 1 0 226 0
+POLICY 457 1 130 130 0
+POLICY 458 1 0 226 0
+POLICY 459 0 130 130 0
+POLICY 460 1 163 163 0
+POLICY 461 1 0 226 0
+POLICY 462 1 189 189 0
+POLICY 463 1 0 226 0
+POLICY 464 1 209 209 0
+POLICY 465 1 0 226 0
+POLICY 466 1 219 219 0
+POLICY 467 1 0 226 0
+POLICY 468 1 223 224 0
+POLICY 469 1 0 226 0
+POLICY 470 1 224 224 0
+POLICY 471 1 224 224 0
+POLICY 472 0 223 224 0
+POLICY 473 0 223 224 0
+POLICY 474 1 223 223 0
+POLICY 475 1 0 226 0
+POLICY 476 1 224 224 0
+POLICY 477 0 209 210 0
+POLICY 478 0 189 190 0
+POLICY 479 0 163 164 0
+POLICY 480 1 0 0 0
+POLICY 481 1 0 0 0
+POLICY 482 1 0 0 0
+POLICY 483 1 0 0 0
+POLICY 484 1 0 0 0
+POLICY 485 1 0 0 0
+POLICY 486 1 0 0 0
+POLICY 487 1 0 0 0
+POLICY 488 1 0 0 0
+POLICY 489 1 0 0 0
+POLICY 490 1 0 0 0
+POLICY 491 1 0 0 0
+POLICY 492 1 0 0 0
+POLICY 493 1 0 0 0
+POLICY 494 1 0 0 0
+HISTORY 476 445 14745600 14745680 14745600 14745600
+HISTORY 476 471 14745600 14745680 14745600 14745600

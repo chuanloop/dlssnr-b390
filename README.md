@@ -1,149 +1,102 @@
-# Intel DLSS-NR for The Witcher 3 — New User Install Guide (v1.3 / `dlssnr-b390`)
+# dlssnr-b390 — Native Intel Xe3 (Arc B390) DLSS-NR Backend (v1.4)
 
-> **Download**: this repository holds sources and docs only, and the
-> [Releases page → v1.3](https://github.com/chuanloop/dlssnr-b390/releases/tag/v1.3) attaches source archives only.
-> **No NVIDIA artifact is redistributed** — not `nvngx_dlssnr.dll`, not the 39 `__small-*.spv` derived from it,
-> not the 70 cold weights.
+[![License: MIT](https://img.shields.io/badge/Core%20License-MIT-blue.svg)](LICENSE)
+[![Overlay License: GPL v3](https://img.shields.io/badge/OptiScaler%20Overlay-GPL%20v3-green.svg)](optiscaler-overlay/LICENSE)
+[![Target GPU](https://img.shields.io/badge/Target-Intel%20Arc%20B390%20(Xe3)-0071C5.svg)](#architecture-overhaul-v13--v14)
 
-You need: The Witcher 3, an Intel Arc B390 (Xe3 iGPU) with a working driver, and **four things you supply yourself** —
-NVIDIA's official `nvngx_dlssnr.dll` runtime, an `OptiScaler` build, your own weight files (`assets\cold`), and the
-shaders reproduced from your own copy of that runtime. This repository ships the NR core, the manifest, the dispatch
-plans, and install/verify scripts. It contains **no NVIDIA runtime, no shaders derived from it, no weights and no model
-data**. Installing needs no compilation; reproducing the shaders once does (`tools\build_assets.py`, Python 3 + glslang,
-see section 5).
+> **Source-Only Repository Notice**: This repository and its GitHub Releases distribute **source code, build scripts, network metadata, and documentation only**. It ships **no NVIDIA runtime (`nvngx_dlssnr.dll`), no NVIDIA-derived shaders, no model weights, and no third-party compiled binaries**. See [ASSETS.md](ASSETS.md) and [LICENSES.md](LICENSES.md).
 
-[中文说明](README.zh-CN.md) · [Release notes](RELEASE-NOTES.md) · [What is bundled](ASSETS.md) · [Source and build](INSTALL.md)
+[简体中文](README.zh-CN.md) · [Changelog](CHANGELOG.md) · [Build Guide](BUILD.md) · [Assets & Policy](ASSETS.md) · [Licenses & Credits](LICENSES.md)
 
-## 1. Before you start
+---
 
-- Windows 10/11 x64. Verified on **Intel Arc B390 (Xe3 iGPU)** with an Intel/OEM release driver.
-- The installer defaults to **The Witcher 3 next-gen**: `...\The Witcher 3\bin\x64_dx12\witcher3.exe`, launched in **DX12**. Tested on The Witcher 3 and Black Myth: Wukong (DX12); other games are for you to test.
-- Quit the game. Extract the whole archive to a normal folder; **do not run scripts from inside the zip**, and do not pull `install.ps1` out on its own.
-- **You must supply (not included):**
+## Major Release: v1.4 Architecture Overhaul
 
-  | Item | Requirement | Where |
-  |---|---|---|
-  | `nvngx_dlssnr.dll` | official 310.9.16.0, exactly **276,162,560 bytes**, SHA-256 `CDFA6C1E…ABF3ED` | `bin\x64_dx12\` |
-  | `OptiScaler` | any recent upstream build (no binary bundled here) | `bin\x64_dx12\` |
-  | weights `assets\cold` | **70** `.bin` files, each must match the corresponding `frozen-files.sha256` cold entry | `<x64_dx12>\dlssnr-b390\assets\cold\` |
-  | shaders `assets\spv` | **42** `.spv` files (39 `__small-*` + 3 `port_network_bridge_*`), each must match its `frozen-files.sha256` spv entry | `<x64_dx12>\dlssnr-b390\assets\spv\` |
+**v1.4 is a ground-up architectural rewrite** compared to `v1.3` (legacy Vulkan backend, preserved on tag [`v1.3`](https://github.com/chuanloop/dlssnr-b390/releases/tag/v1.3)):
 
-  The NVIDIA runtime is copyrighted, and both the weights and those 39 `__small-*.spv` shaders are derived from it, so
-  none of them is redistributed — restore them from your own game folder or backup and reproduce the shaders with your
-  own runtime. **A ~5.3 MB file with that name is a harmful legacy forwarder, not the official runtime**; `install.ps1` removes it.
+| Dimension | v1.3 (Legacy Architecture) | v1.4 (New Native Xe3 Architecture) |
+|---|---|---|
+| **Compute Backend** | Vulkan (`dlssnr_core.dll`) + SPIR-V cooperative matrix | **Intel Level-Zero + ESIMD AOT (`ptl.zebin`)** targeting Xe3 XMX DPAS directly |
+| **Inference Shaders** | Required 39 NVIDIA-derived `__small-*.spv` shaders | **100% original Intel ESIMD kernel source** (`esimd-kernels/`) — zero NVIDIA-derived shaders |
+| **Network Profiles** | Small network only (108 dispatches) | **Both Full (71-layer) & Small networks** with L0–L3 weight optimization levels |
+| **Multi-Pass & Enhancement** | Single-pass fixed pipeline | **Zero-lag synchronous same-frame residual enhancement** & **true synchronous 2-pass inference** |
+| **GPU Telemetry & UI** | External INI / text file tuning only | **Native OptiScaler in-game panel** (2x2 presets, zh-CN/EN) + **real-time Intel NR GPU timing HUD** |
+| **Game Support & Routing** | Primarily The Witcher 3 DX12 | **Multi-game DX12/DX11/Vulkan/RE Engine suite** with GUI manager, ASI whitelist, OptiFG→XeFG fix |
 
-- **About the weights** (deliberately not bundled, to avoid redistribution): the core validates every entry of the frozen list at start-up and fails `init failed` on a missing or mismatched weight, which looks exactly like "NR does nothing".
-  - Take them from a copy you already own: an older release (e.g. v3.7's `dlssnr-amd\assets\cold`), your previous `dlssnr-b390\assets\cold`, or your own backup.
-  - After copying, run `verify.ps1` and require `cold 70 / 0`.
-  - **Re-extraction now matches the frozen list**: the full chain (`extract_model.py` + `pack_b580_weights.py`) reproduces all 70 cold entries byte-for-byte (`--full-model`, or `--blend-scalar` pointing at the 4-byte `ioport_blend_scale` resource, is required). Earlier builds differed on 8 entries (`swin_7/22/23` `*_finaltile`, `swin_8`, `split16_b9/b10/b20/b21`); the packer now writes the consumer layouts directly. See `ASSETS.md`.
-- **About the shaders** (also deliberately not bundled): the 39 `__small-*.spv` files are derivatives of shaders from
-  NVIDIA's runtime. Reproduce them locally with `tools\build_assets.py` (Python 3 + glslang 16.5.0) against your own
-  `nvngx_dlssnr.dll`; `verify.ps1` then compares each file with its `frozen-files.sha256` spv entry. The core only
-  checks hashes, so identical bytes from your own copy are enough.
-- Leftovers from older naming (`dlssnr-amd\`, `intel-b390-dlssnr\`, `dlssnr-amd.ini`) are cleaned up automatically.
-- Do not delete `amd_fidelityfx_loader_dx12.dll`, `amd_fidelityfx_framegeneration_dx12.dll` or `amd_fidelityfx_upscaler_dx12.dll` — the game and the FSR path use them too.
+---
 
-## 2. Install
+## Architecture Overview
 
-1. **Right-click `install.ps1` → Run with PowerShell**, or:
-
-   ```powershell
-   powershell -ExecutionPolicy Bypass -File .\install.ps1
-   ```
-
-2. The script scans Steam libraries for `bin\x64_dx12` and prints the target for you to confirm. Override it if needed:
-
-   ```powershell
-   powershell -ExecutionPolicy Bypass -File .\install.ps1 -GameDir "D:\SteamLibrary\steamapps\common\The Witcher 3\bin\x64_dx12"
-   ```
-
-   `-DryRun` previews without touching files; `-SkipVerify` skips the post-install hash pass.
-
-3. Six steps: locate → validate package (core / manifest / 37 ladder tiers; unbundled `assets\cold` and `assets\spv` are reported explicitly) → copy → clean legacy names → run `verify.ps1` → report `OptiScaler.ini` and official-DLL status. `安装完成` at the end means done.
-4. No write permission? Run the same command in an **administrator** PowerShell. The script never touches drivers, the registry, TDR or saves.
-5. Manual install — copy three things:
-
-   | From | To |
-   |---|---|
-   | `game-files\dlssnr_core.dll` | `<x64_dx12>\dlssnr_core.dll` |
-   | `game-files\dlssnr-b390.ini` | `<x64_dx12>\dlssnr-b390.ini` |
-   | `game-files\dlssnr-b390\` | `<x64_dx12>\dlssnr-b390\` |
-
-6. Point OptiScaler at this core. In `<x64_dx12>\OptiScaler.ini`:
-
-   ```ini
-   NvngxPath=.\dlssnr_core.dll
-   ```
-
-## 3. First launch
-
-- Start from Steam and pick **DX12**.
-- Enable **DLSS / upscaling** in the graphics menu. NR processes at the render resolution the game feeds it ("native" = render resolution, not display resolution).
-- Press **Insert** for the OptiScaler panel; confirm NR is enabled and routed to `dlssnr_core.dll`.
-- After a minute, verify with two files:
-
-  ```
-  <x64_dx12>\dlssnr-b390.log             → port: plan read, 222 buffers and 108 passes
-                                           then network built at <W>x<H>
-  <x64_dx12>\dlssnr-b390\nr_tune_read.txt → created, contains ini=ok tune=ok detail=1.000000 …
-  ```
-
-- **This build ships the Small network only** (108 dispatches / 70 cold resources / 222 buffers). There is no Full-232 profile to switch to.
-- Tune by editing `dlssnr-b390\nr_tune.txt` — saving applies live, no restart. `nr_tune_read.txt` is what the core actually read back.
-- **Ctrl+F11 toggles the int4 mixed path, it is not the NR on/off switch.** The image changes when you toggle it; that does not mean NR was off.
-- No web panel and no custom filter editor: settings live in the ini and `nr_tune.txt`.
-
-## 4. Uninstall / update
-
-- Quit the game and delete four items (nothing is installed outside the game folder):
-
-  ```
-  <x64_dx12>\dlssnr_core.dll
-  <x64_dx12>\dlssnr-b390.ini
-  <x64_dx12>\dlssnr-b390.log
-  <x64_dx12>\dlssnr-b390\
-  ```
-
-  Then restore `NvngxPath` in `OptiScaler.ini` to the official value.
-- This package keeps **no install manifest and no automatic backup** (`install.ps1` overwrites same-named files). Back up `dlssnr_core.dll` and `dlssnr-b390\` before upgrading.
-- To update, uninstall as above, then install the new version. Never stack two versions.
-- `nvngx_dlssnr.dll` and OptiScaler are yours — do not delete them when removing this package, or official DLSS breaks too.
-
-## 5. Troubleshooting
-
-Read the log first; do not stack versions and hope:
-
-| Symptom | Meaning |
-|---|---|
-| `dlssnr-b390.log` empty | Core never loaded: wrong folder, `NvngxPath` not pointing at `dlssnr_core.dll`, or a 5.3 MB fake `nvngx_dlssnr.dll` squatting on the name |
-| `port: init failed … cannot read …__small-<hash>-<hash>.spv` | A frozen shader entry is missing — either the v1.0 stale-entry defect (use the v1.3 core) or you have not reproduced `assets\spv` yet |
-| `port: init failed … requires exact build-frozen manifest/runtime` | Data was regenerated or replaced (e.g. weights re-extracted with newer tools); restore the shipped `dlssnr-b390\manifest` and `assets\cold` |
-| `plan read` but the image is unchanged | OptiScaler is not routing here: check `NvngxPath`, the in-game DLSS preset, and other proxy DLLs |
-| Stutter or NR pauses | Save the log and quit; do not mask it with a larger TDR, overclocking or backend flipping |
-
-Offline integrity check:
-
-```powershell
-powershell -ExecutionPolicy Bypass -File .\verify.ps1 -Path "<x64_dx12>"
+```text
+Game DX12 Render Queue (Pre-SR / Post-SR)
+  │
+  ├──► OptiScaler Host (optiscaler-overlay/, GPL v3)
+  │      ├── CommandListProxy split & state restoration
+  │      ├── nr_input_adapter.hlsl (HDR/SDR scene-linear normalization, MV & depth prep)
+  │      └── Real-time Intel NR GPU timing & in-game control panel
+  │
+  ├──► DX12 ↔ Level-Zero Interop Bridge (bridge/, MIT)
+  │      ├── Zero-copy shared GPU fences (prepared / network_done / output_ready)
+  │      ├── Dedicated side copy/compute queue + frame.hlsl (Prepare / Bilateral Recover / OKLab PostFinish)
+  │      └── Synchronous 1-Pass Residual Enhancement & True 2-Pass Dual-History Execution
+  │
+  └──► Intel Xe3 ESIMD AOT Inference Engine (esimd-kernels/, MIT)
+         ├── Native Xe3 XMX DPAS compute kernels (common/, small/, full/)
+         └── Local user-extracted tensors via extractor/ (no weights redistributed)
 ```
 
-Expect `cold 70/0`, `spv 42/0`, both identities `✔`, and a final `✔ 全部文件与 core 内置身份一致`.
-If the weights or shaders are not in place yet, those two lines read `通过 0 / 失败 0（缺失 N，未随包分发）`;
-that is the expected state for this repository, not a corrupted install. Re-run once you bolted them on.
+## Key Features in v1.4
 
-## 6. What is in v1.3
+- **Native Intel Xe3 (Arc B390 / Panther Lake) ESIMD Engine**:
+  - Written specifically for Intel Xe3 XMX DPAS (`12 Xe3 cores / LPDDR5X-8533 / 35W TDP`).
+  - Supports **Full (71-layer)** and **Small** network profiles, optimization levels **L0–L3**, and bilateral recovery upscaling.
+- **Zero-Lag Synchronous Enhancement Pipeline**:
+  - Eliminates cross-frame feedback lag and camera-pan lighting delay:
+    - **Single-Pass Native**: Baseline neural rendering.
+    - **Same-Frame Residual Enhancement (Default)**: Full-resolution OKLab perceptual lighting/detail boost with zero extra inference cost and zero frame lag.
+    - **True Same-Frame 2-Pass Multi-Pass**: Executes two real neural passes within the same frame using independent dual temporal history buffers.
+  - Native neural styles (`Classic`, `Natural`, `Cinematic`) with highlight-safe soft-shoulder tone curves and responsive CAS sharpening.
+- **Integrated OptiScaler Host & Telemetry (`optiscaler-overlay/`)**:
+  - Real-time `Intel NR: X.XX ms` GPU network & full-chain timing in the top-left performance overlay and main menu plot.
+  - Streamlined 2x2 quick-preset panel (default 100% native scale, Simplified Chinese `zh-CN` / English).
+  - **OptiFG (`FGInput=Upscaler`) → XeFG Fix**: Automatically captures FFX SwapChain creation on UE5 / FidelityFX SDK games so OptiFG + XeFG initializes reliably without being blocked by passive game FSR-FG swapchains.
+  - Throttled, specific missing-DLL notifications for FidelityFX modules.
+- **Unified Multi-Game Installer (`installer/`)**:
+  - PowerShell WPF GUI (`Intel-NR-Manager.ps1`) and CLI (`Install-IntelNR.ps1`) with manifest-tracked clean install/uninstall.
+  - **Strict Opt-In ASI Whitelist**: `AmdSpoofing.asi` is disabled by default (`LoadAsiPlugins=false`) for general games to prevent crashes, and auto-enabled only for whitelisted titles that require it.
+  - Optional user-supplied FSR4 XMX & FidelityFX DLL deployment (checked by default in the manager; never overwrites a game's native `amd_fidelityfx_dx12.dll`).
 
-- `dlssnr_core.dll` 5,437,700 bytes, carrying the first-frame-cut crash fix; embedded identity manifest `83ded71e…` / runtime `2a0ed57d…`, 112 frozen entries (70 cold + 42 spv), 37 dispatch ladder tiers (up to 1280x800).
-- Fully renamed: `dlssnr-b390\`, `dlssnr-b390.ini`, `dlssnr-b390.log`; `dlssnr-b390` ×29 and the old name ×0 inside the binary.
-- v1.3 fixes "first frame cut → `0xC0000005` / device removed": replaying the recorded command-list state no longer replays `SetDescriptorHeaps`. That moves the working range from "the few scenarios that never cut frames" to every DX12 game that does. Details in [RELEASE-NOTES.md](RELEASE-NOTES.md).
-- Image baseline is still V3.7's Small network (108 dispatches): **neither the 70 weights nor the 42 shaders are bundled**; hashes are in `frozen-files.sha256`. Since v1.3 nothing distributed here comes from NVIDIA.
-- "New user" means no developer environment required, not universal compatibility with every Intel GPU or game.
+## Repository Layout
 
-## Credits and licensing
+| Directory | Description | License |
+|---|---|---|
+| [`bridge/`](bridge/) | DX12 + Level-Zero interop bridge (`engine.cpp`, `processor.cpp`, `frame.hlsl`, generated headers, build scripts) | MIT |
+| [`esimd-kernels/`](esimd-kernels/) | Intel Xe3 ESIMD XMX DPAS inference kernels (`common/`, `small/`, `full/`) | MIT |
+| [`extractor/`](extractor/) | Offline local weight extractor operating on user-supplied `nvngx_dlssnr.dll` | MIT |
+| [`manifests/`](manifests/) | Network dispatch plans, pool tables, and matrix metadata (`full/`, `small/`) | MIT |
+| [`installer/`](installer/) | PowerShell GUI manager, CLI installer, compatibility rules, and clean INI templates | MIT |
+| [`launcher/`](launcher/) | Optional C#/.NET WPF launcher source code | MIT |
+| [`optiscaler-overlay/`](optiscaler-overlay/) | Modified/added OptiScaler host integration files (apply over upstream OptiScaler) | GNU GPL v3 |
+| [`tools/`](tools/) | Automated source-only release guard (`check_no_nv.ps1`) | MIT |
 
-- **mochizuki0323 / DLSSNR-AMD** (MIT, copyright 2026 mochizuki0323): the Vulkan NR backend, producer/consumer scheduling and generic input hookup draw heavily on that project and its OptiScaler integration. Upstream notices are retained in `LICENSE`, `LICENSES.md` and `third_party/dlssnr_amd_model_tools/LICENSE`.
-- Community project **dlssnr on intel**: reference for porting and integrating DLSS-NR on Intel platforms.
-- **灰葉白鸠 (Bilibili)**: for technical support.
-- Not redistributed: NVIDIA `nvngx_dlssnr.dll`, **the weights and model data extracted from it (`assets\cold`)**, **the shaders derived from it (the 39 `__small-*.spv` under `assets\spv`)**, OptiScaler binaries, FSR XMX / XeSS FG components, The Witcher 3 game files. Any public release must follow each component's own distribution terms.
-- Release guard: `tools\check_no_nv.ps1 -Path .` (tree) or `-Path xxx.zip` (archive); it exits 1 on any of the above.
-- VC++ redistributable (only if your system lacks it): https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist
+## Getting Started
+
+1. Review [ASSETS.md](ASSETS.md) to understand which runtime files and weights must be supplied locally.
+2. Follow [BUILD.md](BUILD.md) to compile `nrvk_bridge.dll`, ESIMD AOT kernels, `intel_nr_extract.exe`, and the OptiScaler host overlay.
+3. Verify repository cleanliness before redistributing forks or source archives:
+
+   ```powershell
+   powershell -ExecutionPolicy Bypass -File .\tools\check_no_nv.ps1 -Path .
+   ```
+
+## Credits, References & Licensing
+
+- **[OptiScaler](https://github.com/cdozdil/OptiScaler)** & **OptiScaler-DLSSNR-PreSR-Multipass** (GNU GPL v3): Upstream upscaler/frame-generation host and Pre-SR multi-pass hook architecture. All derivative files in [`optiscaler-overlay/`](optiscaler-overlay/) are licensed under **GNU GPL v3** with full license text retained.
+- **[mochizuki0323 / DLSSNR-AMD](https://github.com/mochizuki0323/DLSSNR-AMD)** (MIT, © 2026 mochizuki0323): Foundational DLSS-NR backend design, producer/consumer scheduling, network graph structure, and model extraction methodology.
+- **[RenoDX](https://github.com/clshortfuse/renodx)** (MIT, © 2025 Carlos Lopez Jr.): Scene-linear HDR color-space adapter conventions.
+- **dlssnr on intel** (community project): Early Intel platform DLSS-NR porting and integration concepts.
+- **灰葉白鸠 (Bilibili)**: Technical support and testing assistance.
+- **External ecosystems referenced (not bundled)**: Intel oneAPI / Level-Zero / XeSS SDK, AMD FidelityFX SDK (MIT), ReShade SDK (BSD-3-Clause), [OptiCaptureHost](https://github.com/tegraultra/OptiCaptureHost) (GPL v3), and [Magpie](https://github.com/Blinue/Magpie) (GPL v3).
+
+See [LICENSES.md](LICENSES.md) for the full license breakdown and non-endorsement notice.
+**Disclaimer**: This is an independent community open-source project and is not affiliated with, endorsed by, or an official SDK of Intel Corporation, NVIDIA Corporation, or Advanced Micro Devices, Inc.

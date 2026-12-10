@@ -1,0 +1,54 @@
+{
+  "960x540": {
+    "stripes": 2,
+    "default_launches": 107,
+    "stripe_launches": 111,
+    "plan_dir": "E:\\NR-Workspaces-20261015\\vulkan\\cache\\EXP-L0-ESIMD-SMALL-20261127-GPU\\960x540",
+    "log_sha256": "fb48180e2b7d4687cad372cd4537168c81bc713c2d1682487117951cb5603ac9",
+    "sha256": {
+      "route-plan.tsv": "f006d4bd4220b4a300866d08f56d8b417fb96088936689528e87a4500a596fef",
+      "graph.json": "daa34e9ef2b5af03880d26cc50ac870088eeee391e74eda74d8ebf45306d72f7",
+      "matrices.tsv": "cd7412bd69bd40f300bf6fc2ea3c159c252b15e6a92756ac7e02227572b289b4",
+      "pool.tsv": "343f8ffa726b7fb63964711d5ea6428b78df92c497599611783c09bbfd940d4e"
+    }
+  },
+  "1280x720": {
+    "stripes": 3,
+    "default_launches": 107,
+    "stripe_launches": 115,
+    "plan_dir": "E:\\NR-Workspaces-20261015\\vulkan\\cache\\EXP-L0-ESIMD-SMALL-20261127-GPU\\1280x720",
+    "log_sha256": "dc07c09aeff976a22f6c51f6ceccf7bdcae84c0519a36bfd16d4ae0f7bfab8b1",
+    "sha256": {
+      "route-plan.tsv": "a7ec0aa6d2141158794668c7826ae31062f2c507f4067edf8f998f522e20315b",
+      "graph.json": "42d860cbcae3a037b893eb8a8e744c64f51553e41fa84e697a3a6a08a169a997",
+      "matrices.tsv": "cd7412bd69bd40f300bf6fc2ea3c159c252b15e6a92756ac7e02227572b289b4",
+      "pool.tsv": "89626b788af3528932b8e3a252426adeb901237ad689530ac0b18537fe725e69"
+    }
+  },
+  "1920x1080": {
+    "stripes": 6,
+    "default_launches": 107,
+    "stripe_launches": 127,
+    "plan_dir": "E:\\NR-Workspaces-20261015\\vulkan\\cache\\EXP-L0-ESIMD-SMALL-20261127-GPU\\1920x1080",
+    "log_sha256": "1003b86971fa4267439957c1b20b0df1ecfa74fc18f890c982663dc29552d465",
+    "sha256": {
+      "route-plan.tsv": "1fcc3b75c9c42a6c83b0120cf7c300db6f82d7621fb1f032b9701e109d02abdb",
+      "graph.json": "4b41bb6e94884252e0cd5695e6947f000bcbc8a039d832848a927e626c5a7735",
+      "matrices.tsv": "cd7412bd69bd40f300bf6fc2ea3c159c252b15e6a92756ac7e02227572b289b4",
+      "pool.tsv": "72b387034a615bb9f5f2b5a74800baaaee6e22b252fbb1043a373569a0c0b0ce"
+    }
+  },
+  "2560x1440": {
+    "stripes": 11,
+    "default_launches": 107,
+    "stripe_launches": 147,
+    "plan_dir": "E:\\NR-Workspaces-20261015\\vulkan\\cache\\EXP-L0-ESIMD-SMALL-20261127-GPU\\2560x1440",
+    "log_sha256": "4bb9330b1d343aa5a8db342c01daf6913f52041b5817ddaafc5fb394805f4c75",
+    "sha256": {
+      "route-plan.tsv": "c31b3834363ffaf5db16325a873f9004a99834c971517419614d23b3f4572d9f",
+      "graph.json": "5b58b4a021cb7302afbbb50f48401ac6b7e8b63a9d7c91000df0e386db592348",
+      "matrices.tsv": "cd7412bd69bd40f300bf6fc2ea3c159c252b15e6a92756ac7e02227572b289b4",
+      "pool.tsv": "3cb62685d0d215ccf7f63ad970b927dd04f1ad1cbf2f651493fce07a23ace8d4"
+    }
+  }
+}

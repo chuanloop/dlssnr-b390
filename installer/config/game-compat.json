@@ -1,0 +1,255 @@
+{
+  "schema": 1,
+  "docs": {
+    "optiscaler_wiki": "https://github.com/optiscaler/OptiScaler/wiki",
+    "optiscaler_compat": "https://github.com/optiscaler/OptiScaler/wiki/Compatibility-List",
+    "optiscaler_compat_raw": "https://raw.githubusercontent.com/wiki/optiscaler/OptiScaler/Compatibility-List.md",
+    "reshade_home": "https://reshade.me/",
+    "reshade_official_compat": "https://reshade.me/compatibility",
+    "reshade_compat": "https://www.pcgamingwiki.com/wiki/ReShade",
+    "reshade_compat_api": "https://www.pcgamingwiki.com/w/api.php?action=parse&page=ReShade&prop=wikitext&format=json"
+  },
+  "anti_cheat_patterns": [
+    "EasyAntiCheat",
+    "BattlEye",
+    "BEService",
+    "Bedaisy",
+    "vgc.exe",
+    "vgk.sys",
+    "ACE-Base",
+    "SGuard",
+    "GameGuard",
+    "nProtect",
+    "XIGNCODE",
+    "RICOCHET",
+    "EAAntiCheat",
+    "HoYoKProtect",
+    "mhyprot",
+    "Wellbia",
+    "equ8"
+  ],
+  "upscaler_dlls": [
+    {
+      "pattern": "nvngx_dlss.dll",
+      "label": "DLSS"
+    },
+    {
+      "pattern": "nvngx_dlssd.dll",
+      "label": "DLSS-RR"
+    },
+    {
+      "pattern": "nvngx_dlssg.dll",
+      "label": "DLSS"
+    },
+    {
+      "pattern": "sl.interposer.dll",
+      "label": "Streamline"
+    },
+    {
+      "pattern": "sl.dlss.dll",
+      "label": "DLSS"
+    },
+    {
+      "pattern": "libxess.dll",
+      "label": "XeSS"
+    },
+    {
+      "pattern": "libxess_fg.dll",
+      "label": "XeSS"
+    },
+    {
+      "pattern": "amd_fidelityfx_dx12.dll",
+      "label": "FSR3/4"
+    },
+    {
+      "pattern": "amd_fidelityfx_loader_dx12.dll",
+      "label": "FSR3/4"
+    },
+    {
+      "pattern": "amd_fidelityfx_vk.dll",
+      "label": "FSR-VK"
+    },
+    {
+      "pattern": "amd_fidelityfx_upscaler_dx12.dll",
+      "label": "FSR4"
+    },
+    {
+      "pattern": "ffx_fsr2_api_x64.dll",
+      "label": "FSR2"
+    },
+    {
+      "pattern": "ffx_fsr3upscaler_x64.dll",
+      "label": "FSR3"
+    }
+  ],
+  "mod_residue_files": [
+    "OptiScaler.ini",
+    "OptiScaler.dll",
+    "fakenvapi.dll",
+    "dlssg_to_fsr3_amd_is_better.dll",
+    "nrvk_bridge.dll",
+    "intel-nr-install.json",
+    "intel-nr-universal-install.txt",
+    "OptiReshadeFeeder.ini"
+  ],
+  "mod_bundled_upscaler_dlls": [
+    "nvngx_dlss.dll",
+    "libxess.dll",
+    "libxess_dx11.dll",
+    "libxess_fg.dll",
+    "igxess.dll",
+    "amd_fidelityfx_dx12.dll",
+    "amd_fidelityfx_vk.dll",
+    "amd_fidelityfx_upscaler_dx12.dll",
+    "amd_fidelityfx_loader_dx12.dll",
+    "amd_fidelityfx_denoiser_dx12.dll",
+    "amd_fidelityfx_framegeneration_dx12.dll"
+  ],
+  "skip_exe_patterns": [
+    "unins",
+    "crashreport",
+    "crashhandler",
+    "prereq",
+    "redist",
+    "dxsetup",
+    "vcredist",
+    "setup",
+    "updater",
+    "cleanup",
+    "touchup",
+    "optihost",
+    "redprelauncher",
+    "bootstrap",
+    "eac_launcher",
+    "start_protected_game",
+    "activationui",
+    "ealink",
+    "webhelper",
+    "cefprocess",
+    "unitycrashhandler",
+    "ue4prereq",
+    "ueprereq"
+  ],
+  "video_players": [
+    "mpc-hc64.exe",
+    "mpc-hc.exe",
+    "mpc-hc-x64.exe",
+    "PotPlayerMini64.exe",
+    "PotPlayerMini.exe",
+    "mpv.exe"
+  ],
+  "special_rules": [
+    {
+      "exe": "Cyberpunk2077.exe",
+      "display_name": "赛博朋克 2077",
+      "route": "optiscaler",
+      "proxy": "dxgi.dll",
+      "dxgi_spoofing": "false",
+      "fg_input": "dlssg",
+      "note": "Cyberpunk 2077 需 Dxgi=false + StreamlineSpoofing=true，避免与 XeFG/XeLL 冲突导致 DEP 崩溃（安装器已自动设置）"
+    },
+    {
+      "exe": "Client-Win64-Shipping.exe",
+      "display_name": "鸣潮 (DX12)",
+      "route": "optiscaler",
+      "proxy": "winmm.dll",
+      "dxgi_spoofing": "auto",
+      "fg_input": "dlssg",
+      "use_ntdll_hooks": false,
+      "preserve_swapchain": false,
+      "disable_asi": true,
+      "note": "鸣潮 DX12：自动定位 Client/Binaries/Win64/Client-Win64-Shipping.exe，使用 winmm.dll + UseNtdllHooks=false + PreserveSwapChain=false + 签名版 FSR4（不覆盖原版 amd_fidelityfx_dx12.dll）"
+    },
+    {
+      "exe": "yysls.exe",
+      "display_name": "燕云十六声 (国服)",
+      "route": "optiscaler",
+      "proxy": "winmm.dll",
+      "dxgi_spoofing": "true",
+      "fg_input": "dlssg",
+      "asi_registry": true,
+      "asi_user32": true,
+      "asi_target_vendor": "0x8086",
+      "note": "燕云十六声国服：自动 winmm.dll + Dxgi=true + AmdSpoofing.asi + fakenvapi.dll + 补齐 nvngx_dlss.dll；进游戏选 DLSS",
+      "asi_required": true
+    },
+    {
+      "exe": "wwm.exe",
+      "display_name": "燕云十六声 (国际服)",
+      "route": "optiscaler",
+      "proxy": "winmm.dll",
+      "dxgi_spoofing": "true",
+      "fg_input": "dlssg",
+      "asi_registry": true,
+      "asi_user32": true,
+      "asi_target_vendor": "0x8086",
+      "note": "燕云十六声国际服：自动 winmm.dll + Dxgi=true + AmdSpoofing.asi + fakenvapi.dll + 补齐 nvngx_dlss.dll；进游戏选 DLSS",
+      "asi_required": true
+    },
+    {
+      "exe": "witcher3.exe",
+      "display_name": "巫师 3：狂猎 (DX12)",
+      "route": "optiscaler",
+      "proxy": "dxgi.dll",
+      "fg_input": "dlssg",
+      "note": "巫师三 DX12：自动定位 bin/x64_dx12/witcher3.exe，支持 XeFG 2X~6X"
+    },
+    {
+      "exe": "ds.exe",
+      "route": "optiscaler",
+      "proxy": "winhttp.dll",
+      "fg_input": "upscaler",
+      "note": "Death Stranding 需使用 winhttp.dll 代理且无原生 DLSS-G，自动设置 FGInput=upscaler"
+    },
+    {
+      "exe": "re2.exe",
+      "route": "re-engine-presenter",
+      "re_profile": "re2",
+      "proxy": "dxgi.dll",
+      "dxgi_spoofing": "false",
+      "fg_input": "upscaler",
+      "note": "RE2 Remake DX12 无原生时间超分：推荐 REFramework pd-upscaler + 统一 DX12 管线。按 Insert 在 REFramework 中启用 Intel NR Presenter，Ctrl+Insert 调参。"
+    },
+    {
+      "exe": "re3.exe",
+      "route": "re-engine-presenter",
+      "re_profile": "re3",
+      "proxy": "dxgi.dll",
+      "dxgi_spoofing": "false",
+      "fg_input": "upscaler",
+      "note": "RE3 Remake DX12 无原生时间超分：推荐 REFramework pd-upscaler + 统一 DX12 管线。按 Insert 在 REFramework 中启用 Intel NR Presenter，Ctrl+Insert 调参。"
+    },
+    {
+      "exe": "re7.exe",
+      "route": "re-engine-presenter",
+      "re_profile": "re7",
+      "proxy": "dxgi.dll",
+      "dxgi_spoofing": "false",
+      "fg_input": "upscaler",
+      "note": "RE7 DX12 RT 版无原生时间超分：推荐 REFramework pd-upscaler + 统一 DX12 管线。按 Insert 在 REFramework 中启用 Intel NR Presenter，Ctrl+Insert 调参。"
+    },
+    {
+      "exe": "re8.exe",
+      "route": "re-engine-presenter",
+      "re_profile": "re8",
+      "proxy": "dxgi.dll",
+      "dxgi_spoofing": "false",
+      "fg_input": "upscaler",
+      "note": "RE8 村庄仅自带 FSR1：推荐 REFramework pd-upscaler + 统一 DX12 管线。按 Insert 在 REFramework 中启用 Intel NR Presenter，Ctrl+Insert 调参。"
+    },
+    {
+      "exe": "DevilMayCry5.exe",
+      "route": "re-engine-presenter",
+      "re_profile": "dmc5",
+      "proxy": "dxgi.dll",
+      "dxgi_spoofing": "false",
+      "fg_input": "upscaler",
+      "note": "鬼泣 5 DX12 无原生超分：推荐 REFramework pd-upscaler + 统一 DX12 管线。按 Insert 在 REFramework 中启用 Intel NR Presenter，Ctrl+Insert 调参。"
+    },
+    {
+      "exe": "ForzaHorizon4.exe",
+      "route": "reshade",
+      "note": "Forza Horizon 4 无原生 DLSS/FSR/XeSS，推荐统一 DX12 管线（ReShade + AMD 光流）或外部捕获"
+    }
+  ]
+}

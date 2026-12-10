@@ -1,0 +1,23 @@
+{
+  "stage2_small.exe": "bace579f9f30198b0f8a76d000026deb8ce9cfb07ba5465a6df67f16b9cdba5d",
+  "native/bmg.zebin": "a419135d37848f8e12a0172704483fbf90c782e4d7b9c4010fdb4ece3b4aeaf8",
+  "graph.json": "42d860cbcae3a037b893eb8a8e744c64f51553e41fa84e697a3a6a08a169a997",
+  "pool.tsv": "89626b788af3528932b8e3a252426adeb901237ad689530ac0b18537fe725e69",
+  "route-plan.tsv": "a7ec0aa6d2141158794668c7826ae31062f2c507f4067edf8f998f522e20315b",
+  "matrices.tsv": "cd7412bd69bd40f300bf6fc2ea3c159c252b15e6a92756ac7e02227572b289b4",
+  "capture-plan.tsv": "618849739621993264f66bdee360ce5e1e58df27c70fbe073af683c2b89a1e27",
+  "CAPTURE-SCHEMA.json": "7f212c4bfbdb1c69f643307b0ef73b0bcad5fb9e4e40a9dc9f056343cd40654d",
+  "native/stripe-plans.json": "3ef861c828992e164f20c1d1b513c663f4392c8c209a4fe05ac6607a9fe61753",
+  "native/receipt.json": "1e4f94ffdf81f545b27f1960b80a9e77720f8a25d5ccaad654327116f1de0f1d",
+  "CARBON-ASM.sha256": "ff81d83c810658bea6674d2a971b40a0a328e0bebc4d7198dc9a8bf4db627f46",
+  "Run.ps1": "9b43f8f12ba05ea534aefe5c3e06f5c80567646c922fd1a80cb9e454aa298bd4",
+  "WithSmallSlot.ps1": "95a4a15828d91169207c572440e3b1456de6548ef3833b99d565216a4034c26d",
+  "slot_worker.py": "d765481fe9b2b1ed85dbdfd3350cb38658f38f594992a063e483ea6ceb82d73a",
+  "capture_prepare.py": "5869e1b4e04891f9680e13fd40171be96a7afe02f5a49b5710d4a8c30f204362",
+  "capture_run.py": "25c942cb069574e70a36bd2895b191a543b8eb59dd4e7ccf1ebc807707cdaf9b",
+  "fixtures.py": "b075bf33287eff3d1404c82bfb346aace153e6fa893d1df4d973ffc3bc3957d0",
+  "boundary_cpu.py": "c7926357894135e89f96bf3a0e1518f6d5e79b19dbed09ba7415e928a0cbe002",
+  "make_route.py": "194c64360ed41af9d2d9dc17ff25d8eea572ef7fbe9b560bd790b0d79a8622aa",
+  "static.log": "15ea5bc99bdc8541b83200907af9917c34ffaedd59112fca51ec9dfa5ba91717",
+  "boundary-cpu.log": "f572064fd0bb1abfe98f9028e2a040090f006ced6f83c985813678cdaa19aee5"
+}
